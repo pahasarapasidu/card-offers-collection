@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T07:48:45Z",
- "offer_count": 3170,
+ "generated_at": "2026-11-28T20:10:00Z",
+ "offer_count": 3161,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -1242,29 +1242,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-10-30T08:32:40.000Z",
    "end_date": "2026-11-29",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3467",
-   "bank": "Sampath Bank",
-   "merchant": "Cargills Food City",
-   "discount": "Up to 25% Discount",
-   "description": "Offer 01: 25% Discount on fresh Vegetables, Fruits, Seafood on Saturdays - 14th & 28th November 2026 for all Sampath Mastercard and Visa Credit Cardholders. Offer 02: 10% Discount on fresh Vegetables, Fruits, Seafood on Saturdays - 14th & 28th November 2026 for all Sampath Debit Cardholders.",
-   "category": "Supermarkets",
-   "city": "All Cargills Outlets",
-   "period": "2026-10-30 to 2026-11-28",
-   "card_types": [
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "· Promotion Period : Valid on 14th & 28th November 2026. · Valid for the bills over Rs.4,000/- and Maximum discount offered will be limited to Rs.1,000/- per Cardholder per day.",
-   "terms": "1. This offer is valid only for Sampath Mastercard, Visa Credit Cardholders and Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled using a Sampath Mastercard Credit, Visa Credit Card or Sampath Debit Card. 3. The Cardholder may enjoy the discount on fresh Vegetables, Fruits & Seafood for Supermarket bills totaling above Rs.4,000/- (prior to the discount) at all Cargills Food City outlets during the promotional dates. 4. Maximum discount offered will be limited to Rs.1,000/- per Cardholder per day. 5. The offer is valid only for fresh Vegetables, Fruits & Seafood. 6. This offer is not valid for online transaction. 7. This offer cannot be used in conjunction with other promotional offers & cannot be exchanged for cash. 8. The discount will be extended for goods purchased for personal use, therefore purchases in large quantities for commercial purpose will not be allowed Maximum Quantities per bill , · Vegetables - 5Kg or 5 units from each item · Fruits - 5Kg or 5 units from each item · Seafood - 5Kg or 5 units from each item 9. Multiple and Split Transactions per single Customer will not be qualified for the offer. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Partner and any claim by the Cardholder against the Partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. The Bank reserves the right to modify or change the Terms, Conditions & Regulations applicable for the offer. 12. Sampath Bank reserves the right to amend/withdraw this offer at its sole discretion. 13. In the event of any dispute, the decision of the Bank shall be final. 14. Other general Terms and Conditions of Sampath Bank PLC and Cargills Retail (Pvt) Ltd shall apply.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_cc4c7a9d83_9a851ee12e_22d490a3de",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-10-30T08:01:13.000Z",
-   "end_date": "2026-11-28",
    "first_seen": ""
   },
   {
@@ -4047,26 +4024,6 @@
    "first_seen": ""
   },
   {
-   "id": "combank-enjoy-the-best-supermarket-deals-at-keells-with-combank-credit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy the best supermarket deals at Keells with ComBank Credit Cards",
-   "discount": "Up to 25% Off",
-   "description": "Enjoy the best supermarket deals at Keells with ComBank Credit Cards",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Offer valid on every Saturday till 28th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/Keels-Super-Credit-card-offers-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-deals-at-keells-with-combank-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": ""
-  },
-  {
    "id": "combank-enjoy-the-best-supermarket-deals-at-glomark-with-combank-credit-and-debit-cards",
    "bank": "Commercial Bank",
    "merchant": "Enjoy the best supermarket deals at Glomark with ComBank Credit and Debit Cards",
@@ -4568,26 +4525,6 @@
    "source_url": "https://www.combank.lk/rewards-promotion/premium-card-offers/enjoy-exclusive-supermarket-deals-at-arpico-with-combank-premium-credit-cards",
    "updated_at": "",
    "end_date": "2026-12-17",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "combank-black-friday-cashback-reward-with-combank-lankapay-jcb-debit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Black Friday Cashback Reward with ComBank LankaPay JCB Debit Cards",
-   "discount": "Up to 25% Off",
-   "description": "Black Friday Cashback Reward with ComBank LankaPay JCB Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "Offer valid on 27th and 28th November 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/Black-Friday-JCB-Card-Offer-Nov-26.jpg-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/other-offers/black-friday-cashback-reward-with-combank-lankapay-jcb-debit-cards",
-   "updated_at": "",
-   "end_date": "2026-11-28",
    "first_seen": "2026-11-28"
   },
   {
@@ -33623,60 +33560,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-15-savings-47",
-   "bank": "Nations Trust",
-   "merchant": "Envoy Mansion",
-   "discount": "15% savings",
-   "description": "15% savings at Envoy Mansion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 28 November 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4125/New-Project-(15).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/15-savings-47",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ntb-15-savings-45",
-   "bank": "Nations Trust",
-   "merchant": "H Sports",
-   "discount": "15% savings",
-   "description": "15% savings at H Sports",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 28 November 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4126/New-Project-(16).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/15-savings-45",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "ntb-15-savings-46",
-   "bank": "Nations Trust",
-   "merchant": "Signature",
-   "discount": "15% savings",
-   "description": "15% savings at Signature",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 28 November 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4127/New-Project-(17).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/15-savings-46",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "ntb-up-to-25-savings-6",
    "bank": "Nations Trust",
    "merchant": "Tony Pelle",
@@ -34971,24 +34854,6 @@
    "updated_at": "",
    "end_date": "2026-12-27",
    "first_seen": ""
-  },
-  {
-   "id": "ntb-15-savings-44",
-   "bank": "Nations Trust",
-   "merchant": "Hameedia",
-   "discount": "15% savings",
-   "description": "15% savings at Hameedia",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 28 November 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4124/Hameedia_new.jpg",
-   "source_url": "https://www.nationstrust.com/promotions/15-savings-44",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "ntb-up-to-20-savings-23",
@@ -40967,26 +40832,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ndb-10634",
-   "bank": "NDB",
-   "merchant": "Palliyaguruge Jewellers",
-   "discount": "Up to 25% Savings",
-   "description": "Up to 25% Savings with Up to 36 months 0% installment plans",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "27th & 28th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ec2bd2c1-c1b3-4bc9-81ce-72060d6e0f11-palliyaguruge-jewellers.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10634",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "ndb-25",
    "bank": "NDB",
    "merchant": "Special IPP Promotions",
@@ -42956,27 +42801,6 @@
    "updated_at": "",
    "end_date": "2026-12-22",
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "ndb-230",
-   "bank": "NDB",
-   "merchant": "Kandygs",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "25th -28th November 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/103ea685-f9fc-40ef-9fda-4650d7eef330_whatsapp-image-2024-11-20-at-10.23.49-am-(3).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/230",
-   "updated_at": "",
-   "end_date": "2026-11-28",
-   "first_seen": ""
   },
   {
    "id": "ndb-213",
