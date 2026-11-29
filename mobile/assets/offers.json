@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T07:26:08Z",
- "offer_count": 3161,
+ "generated_at": "2026-11-29T20:38:03Z",
+ "offer_count": 3115,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -1219,29 +1219,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-11-03T07:22:31.000Z",
    "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3470",
-   "bank": "Sampath Bank",
-   "merchant": "Softlogic GLOMARK",
-   "discount": "Up to 30% Discount",
-   "description": "Offer 01: 30% Discount on fresh Vegetables, Fruits, Seafood & Meat EVERY SUNDAY at Softlogic GLOMARK and www.glomark.lk for all Sampath Mastercard and Visa Credit Cardholders. Offer 02: 20% Discount on fresh Vegetables, Fruits, Seafood & Meat EVERY SUNDAY at Softlogic GLOMARK and www.glomark.lk for all Sampath Debit Cardholders.",
-   "category": "Supermarkets",
-   "city": "All Softlogic GLOMARK Outlets",
-   "period": "2026-10-30 to 2026-11-29",
-   "card_types": [
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "* Valid on Every Sunday till 29th November 2026. * Valid for the bills over Rs.4,000/- and maximum discount offered will be limited to Rs.3,000/- per Credit Cardholder and Rs.2,000/- per Debit Cardholder per day.",
-   "terms": "1. This offer is valid only for Sampath Mastercard, Visa Credit Cardholders and Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled using a Sampath Mastercard Credit, Visa Credit Card or Sampath Debit Card. 3. In order to enjoy the promotion, the total supermarket bill value should exceed Rs.4,000/- (prior to the discount) at all Softlogic Glomark supermarkets and www.glomark.lk during the promotional dates. 4. Maximum discount offered will be limited to Rs.3,000/- per Credit Cardholder and Rs. 2,000/- per Debit Cardholder per day. 5. The offer is not valid for packeted/processed Vegetables, Fruit, Seafood & Meat. 6. Multiple and Split Transactions per single Customer will not be qualified for the offer. 7. This offer cannot be used in conjunction with other promotional offers & cannot be exchanged for cash. 8. The discount will be extended for goods purchased for personal use, therefore purchases in large quantities for commercial purpose will not be allowed. Maximum Quantities per bill, · Vegetables - 5Kg or 5 units from each item · Fruits - 5Kg or 5 units from each item · Seafood - 5Kg or 5 units from each item · Meat - 5Kg or 5 units from each item 9. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Partner and any claim by the Cardholder against the Partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 10. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty point. 11. The Bank reserves the right to modify or change the Terms, Conditions & Regulations applicable for the offer. 12. Sampath Bank reserves the right to amend/withdraw this offer at its sole discretion. 13. In the event of any dispute, the decision of the Bank shall be final. 14. The general Terms and Conditions of Sampath Bank PLC and Softlogic Supermarkets (Pvt) Ltd shall apply.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_bdfbc1a944_edd2d7452d_b7cb5e575a",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-10-30T08:32:40.000Z",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -3006,24 +2983,6 @@
    "first_seen": ""
   },
   {
-   "id": "sampath-3811",
-   "bank": "Sampath Bank",
-   "merchant": "Regal Réseau Hotel & Spa, Negombo",
-   "discount": "Card Member Dines Free",
-   "description": "Enjoy Card Member Dines Free at Celestia Restaurant (All-Day Dining) - Regal Réseau Hotel & Spa, Negombo",
-   "category": "Hotels",
-   "city": "Negombo",
-   "period": "2026-11-26 to 2026-11-30",
-   "card_types": [],
-   "details": "Enjoy Card Member Dines Free at Celestia Restaurant (All-Day Dining) - Regal Réseau Hotel & Spa, Negombo for All Sampath Bank Visa Infinite Credit Cardholders",
-   "terms": "1. The offer will be valid only for Sampath Bank Visa Infinite Credit Cardholders 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Bank Visa Infinite Credit Card. 3. The promotions are valid for dine-in guests only, with a minimum of two guests per transaction. 4. The promotions are valid on all 7 days of the week, throughout the promotional period. 5. The offers are exclusively available to Sampath Bank Visa Infinite Credit Cardholders. 6. This offer cannot be exchanged for cash or used in conjunction with other promotional programs or offers conducted by the Bank or the Hotel or to acquire gift vouchers. 7. The offer is not valid for corporate events / functions. 8. 100% of payment is required at point of booking to confirm the reservation. 9. The general terms & conditions of Sampath Bank PLC & Regal Réseau Hotel & Spa, Negombo shall apply. 10. Discounts /Offer will not be applicable for extras & meals other than those entitled for on the basis booked, child or other supplements. 11. The offer cannot be combined with any other existing discounts/offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. In the event of any dispute, the decision of the Bank shall be final. 15. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_8c5d4229c2_0c46b3b5e8_d060d13919",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-26T09:11:03.000Z",
-   "end_date": "2026-11-30",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "sampath-3749",
    "bank": "Sampath Bank",
    "merchant": "The Grand Hotel",
@@ -3303,29 +3262,6 @@
    "updated_at": "2026-08-21T10:32:32.000Z",
    "end_date": "2027-06-30",
    "first_seen": ""
-  },
-  {
-   "id": "sampath-3805",
-   "bank": "Sampath Bank",
-   "merchant": "Gourmet Market By MA's Kitchen",
-   "discount": "20% Discount",
-   "description": "Offer 01 20% discount at MA's Kitchen Outlets for all Sampath Mastercard and Visa Credit Cardholders. Offer 02 15% discount at MA's Kitchen Outlets for all Sampath Debit Cardholders.",
-   "category": "Dining",
-   "city": "",
-   "period": "2026-11-23 to 2026-11-29",
-   "card_types": [
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "*The offer is valid for bills above Rs. 4,000 and valid up to a maximum bill value of Rs. 20,000/- per cardholder. Each cardholder may purchase up to a maximum of five 5 units per transaction. *This promotion will apply only to in-store transactions and will not be applicable for online, Uber Eats, or PickMe orders.",
-   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card or Sampath Debit Card. 3. The offer is valid for bills above Rs. 4,000 and valid up to a maximum bill value of Rs. 20,000/- per cardholder. Each cardholder may purchase up to a maximum of five 5 units per transaction. 4. This promotion will apply only to in-store transactions and will not be applicable for online, Uber Eats, or PickMe orders. 5. Discount will not be applicable on gift voucher purchases and already discounted items. 6. Offer(s) cannot be combined with any other existing offers. 7. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 8. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 9. The general terms & conditions of Sampath Bank & Gourmet Market By MA's Kitchen shall apply. 10. In the event of any dispute, the decision of the Bank shall be final. 11. The Bank reserves the right to modify or change the terms & conditions of the offers. 12. The Bank reserves the right to amend/ withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_b927209a2b_01b2346e16_f30eebd522",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-20T15:44:24.000Z",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-23"
   },
   {
    "id": "sampath-3752",
@@ -3860,27 +3796,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "combank-enjoy-unbeatable-black-friday-deals-at-singer-with-combank-credit-and-debit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy unbeatable Black Friday deals at Singer with ComBank Credit and Debit Cards",
-   "discount": "Up to 60% Off",
-   "description": "Enjoy unbeatable Black Friday deals at Singer with ComBank Credit and Debit Cards",
-   "category": "Electronics & Furniture",
-   "city": "",
-   "period": "Offer valid from 25th to 29th November 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/Singer-Black-Friday-Offer-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/mobile-electronic-equipment/enjoy-unbeatable-black-friday-deals-at-singer-with-combank-credit-and-debit-cards",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "combank-unwrap-the-seasonal-magic-at-keells-hampers-with-combank-credit-cards",
@@ -4528,26 +4443,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "combank-buy-now-and-pay-later-with-combank-credit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Buy now and pay later with ComBank Credit Cards",
-   "discount": "Best Offer",
-   "description": "Buy now and pay later with ComBank Credit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "Offer valid on 27th to 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/Flexi-Week-EDM-NOV-4th-Week-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/other-offers/buy-now-and-pay-later-with-combank-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "combank-make-every-space-extraordinary-with-lanka-tiles-using-combank-credit-cards",
    "bank": "Commercial Bank",
    "merchant": "Make every space extraordinary with Lanka Tiles using ComBank Credit Cards",
@@ -5134,26 +5029,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4328",
    "updated_at": "",
    "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4392",
-   "bank": "HNB",
-   "merchant": "CINNAMON GRAND COLOMBO",
-   "discount": "20% off",
-   "description": "20% off on dine-in at Cinnamon Grand Colombo",
-   "category": "Premium",
-   "city": "",
-   "period": "Valid From 2026-11-26 to 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/CINNAMON%20GRAND%20COLOMBO/CINNAMONGRANDCOLOMBO.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4392",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -18289,106 +18164,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4553",
-   "bank": "HNB",
-   "merchant": "Down Town",
-   "discount": "20% off",
-   "description": "20% off at Down Town",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Down%20Town/DownTown.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4553",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4554",
-   "bank": "HNB",
-   "merchant": "Diliganz",
-   "discount": "20% off",
-   "description": "20% off at Diliganz",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Diliganz/Diliganz.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4554",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4555",
-   "bank": "HNB",
-   "merchant": "Diliganz",
-   "discount": "10% off",
-   "description": "10% off at Diliganz",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Diliganz/Diliganz.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4555",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4556",
-   "bank": "HNB",
-   "merchant": "Dirali",
-   "discount": "20% off",
-   "description": "20% off at Dirali",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Dirali/Dirali.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4556",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4557",
-   "bank": "HNB",
-   "merchant": "Dirali",
-   "discount": "10% off",
-   "description": "10% off at Dirali",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Dirali/Dirali.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4557",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "hnb-4538",
    "bank": "HNB",
    "merchant": "design club",
@@ -18526,86 +18301,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4552",
    "updated_at": "",
    "end_date": "2026-12-13",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4543",
-   "bank": "HNB",
-   "merchant": "Comfort",
-   "discount": "20% off",
-   "description": "20% off at Comfort",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Comfort/Comfort.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4543",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4544",
-   "bank": "HNB",
-   "merchant": "Comfort",
-   "discount": "10% off",
-   "description": "10% off at Comfort",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Comfort/Comfort.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4544",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4545",
-   "bank": "HNB",
-   "merchant": "La Vivente",
-   "discount": "15% off",
-   "description": "15% off at La Vivente",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/La%20Vivente/LaVivente.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4545",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4546",
-   "bank": "HNB",
-   "merchant": "La Vivente",
-   "discount": "10% off",
-   "description": "10% off at La Vivente",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-11-28 & 2026-11-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/La%20Vivente/LaVivente.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4546",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": "2026-11-25"
   },
   {
@@ -20205,27 +19900,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4575",
-   "bank": "HNB",
-   "merchant": "Softlogic",
-   "discount": "",
-   "description": "Softlogic Black Friday Offers",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-11-26 to 2026-11-29",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/softlogic-main.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4575",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "hnb-4576",
@@ -22069,26 +21743,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4196",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4335",
-   "bank": "HNB",
-   "merchant": "Bullion Exchange Jeweller",
-   "discount": "Up to 60% off",
-   "description": "Up to 60% off on selected diamond and gem studded Jewellery + Up to 12 months 0% installments at Bullion Exchange Jeweller",
-   "category": "Jewellery",
-   "city": "",
-   "period": "Valid From 2026-11-23 to 2026-11-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/bullion-exchange-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4335",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -25872,128 +25526,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-molly-boulevard-1_",
-   "bank": "Seylan Bank",
-   "merchant": "MOLLY BOULEVARD",
-   "discount": "20% off",
-   "description": "20% off with your Seylan Credit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-01 to 2026-12-03",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/MOLLY-BOULEVARD.jpg",
-   "source_url": "https://www.seylan.lk/molly-boulevard-1_",
-   "updated_at": "",
-   "end_date": "2026-12-03",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-crocodile",
-   "bank": "Seylan Bank",
-   "merchant": "CROCODILE",
-   "discount": "30% off",
-   "description": "Upto 30% off for all other Seylan Credit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-05 to 2026-12-06",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1791951452_6acf025c91632_New-Project---2026-10-14T094639.878.jpg",
-   "source_url": "https://www.seylan.lk/promotions/cards/style/crocodile",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-swx-1_",
-   "bank": "Seylan Bank",
-   "merchant": "SWX",
-   "discount": "Up to 30% off",
-   "description": "Up to 30% off with your Seylan Credit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-05 to 2026-12-06",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1791951286_6acf01b6aea4c_New-Project---2026-10-14T094311.215.jpg",
-   "source_url": "https://www.seylan.lk/swx-1_",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-midnight-divas-1",
-   "bank": "Seylan Bank",
-   "merchant": "MIDNIGHTDIVAS",
-   "discount": "15% off",
-   "description": "Enjoy 15% off for Seylan Credit & Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-01 to 2026-12-06",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/midnight-divas.png",
-   "source_url": "https://www.seylan.lk/midnight-divas-1",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-jezza-1",
-   "bank": "Seylan Bank",
-   "merchant": "JEZZA",
-   "discount": "20% off",
-   "description": "20% off for Credit & Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-05 to 2026-12-06",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/jezza.png",
-   "source_url": "https://www.seylan.lk/jezza-1",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-emerald_",
-   "bank": "Seylan Bank",
-   "merchant": "EMERALD",
-   "discount": "30% off",
-   "description": "Enjoy upto 30% off for Seylan Credit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-05 to 2026-12-06",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1791951786_6acf03aa75e15_New-Project---2026-10-14T095227.799.jpg",
-   "source_url": "https://www.seylan.lk/promotions/cards/style/emerald_",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-zigzag",
    "bank": "Seylan Bank",
    "merchant": "Zigzag",
@@ -28451,138 +27983,6 @@
    "source_url": "https://www.seylan.lk/oak-ray-hotels-resorts-1",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-balinese-ayu-spas-1",
-   "bank": "Seylan Bank",
-   "merchant": "Balinese Ayu Spas",
-   "discount": "Up to 30% off",
-   "description": "Up to 30% off with your Seylan Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-08-25 to 2026-11-30",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1787637269_6a8d2e1531827_New-Project---2026-08-25T112332.106.jpg",
-   "source_url": "https://www.seylan.lk/balinese-ayu-spas-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-zie-fashion-1",
-   "bank": "Seylan Bank",
-   "merchant": "ZIE FASHION",
-   "discount": "15% off",
-   "description": "Enjoy 15% off with your Seylan Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-11-15 to 2026-11-30",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/ZIE.jpg",
-   "source_url": "https://www.seylan.lk/zie-fashion-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-muhuda-coastal-boutique-villas-1",
-   "bank": "Seylan Bank",
-   "merchant": "Muhuda Coastal Boutique Villas",
-   "discount": "25% off",
-   "description": "25% off with your Seylan Credit & Debit Cards...",
-   "category": "Hotels",
-   "city": "",
-   "period": "2026-10-15 to 2026-11-30",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1792045477_6ad071a5bee00_New-Project---2026-10-15T115244.869.jpg",
-   "source_url": "https://www.seylan.lk/muhuda-coastal-boutique-villas-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-hilton-yala-resort-1",
-   "bank": "Seylan Bank",
-   "merchant": "Hilton Yala Resort",
-   "discount": "Up to 40% off",
-   "description": "Up to 40% off on Full Board and Half Board basis with Easy Payment Plans for your Seylan Cards...",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "2026-05-01 to 2026-11-30",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1774511818_69c4e6ca326a3_New-Project-(54).jpg",
-   "source_url": "https://www.seylan.lk/hilton-yala-resort-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-mosh-1",
-   "bank": "Seylan Bank",
-   "merchant": "MOSH",
-   "discount": "Up to 20% off",
-   "description": "Up to 20% off for Seylan Credit & Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-11-14 to 2026-11-30",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1781505852_6a2f9f3c36743_New-Project-(82).jpg",
-   "source_url": "https://www.seylan.lk/mosh-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-mintpay-cashback-1",
-   "bank": "Seylan Bank",
-   "merchant": "MINTPAY",
-   "discount": "Up to 30% off",
-   "description": "Up to 30% off on Mintpay Black Friday for selected merchants with Seylan Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-11-25 to 2026-11-30",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/MINT-PAY.jpg",
-   "source_url": "https://www.seylan.lk/mintpay-cashback-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "seylan-the-fishery-restaurant-at-pegasus-reef-hotel-1",
-   "bank": "Seylan Bank",
-   "merchant": "Pegasus Reef Hotel",
-   "discount": "20% off",
-   "description": "Upto 20% off on room rates with your Seylan Cards...",
-   "category": "Hotels",
-   "city": "",
-   "period": "2026-10-13 to 2026-11-30",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/PEGASUS-REEF.jpg",
-   "source_url": "https://www.seylan.lk/the-fishery-restaurant-at-pegasus-reef-hotel-1",
-   "updated_at": "",
-   "end_date": "2026-11-30",
    "first_seen": ""
   },
   {
@@ -39475,47 +38875,6 @@
    "first_seen": ""
   },
   {
-   "id": "boc-cargills-food-city",
-   "bank": "BOC",
-   "merchant": "Cargills Food City",
-   "discount": "25% OFF*",
-   "description": "25% off on Fresh Vegetables, Fruits & Seafood for BOC Credit Cardholders On Wednesdays & Sundays (01st - 29th November 2026)",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Until 29 Nov 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8591/media-260326111125.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/cargills-food-city/product",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": ""
-  },
-  {
-   "id": "boc-softlogic-glomark",
-   "bank": "BOC",
-   "merchant": "Softlogic Glomark",
-   "discount": "25% OFF*",
-   "description": "25% off on Total Bill for BOC Credit Cards & 15% off for Debit Cards On 01st, 15th & 29th November 2026 | In-Stores & Online",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Until 29 Nov 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4595/media-230429121625.JPG",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/softlogic-glomark/product",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": ""
-  },
-  {
    "id": "boc-clove-republic",
    "bank": "BOC",
    "merchant": "Clove Republic",
@@ -40812,26 +40171,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "ndb-10633",
-   "bank": "NDB",
-   "merchant": "Special IPP Promotions",
-   "discount": "0%",
-   "description": "Up to 36-month 0% installment plans on any purchase, anywhere.",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "27th, 28th & 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/55260300-c528-4b96-b8d2-ec9daed7dddd-any-purchase-any-where.jfif",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10633",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "ndb-25",
    "bank": "NDB",
    "merchant": "Special IPP Promotions",
@@ -40951,26 +40290,6 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10628",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-105",
-   "bank": "NDB",
-   "merchant": "Softlogic Glomark",
-   "discount": "20% Savings",
-   "description": "20% Savings on total bill above Rs.7,500",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "15th & 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5bb17c2a-7766-4724-84df-fea2f2179cc0_taux21728809049.webp",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/105",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -42312,27 +41631,6 @@
    "updated_at": "",
    "end_date": "2026-12-16",
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "ndb-223",
-   "bank": "NDB",
-   "merchant": "Velona",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "28th & 29th November 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/8dcf61f4-25be-4258-b465-0b5facc0d827_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/223",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": ""
   },
   {
    "id": "ndb-248",
@@ -45100,26 +44398,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-softlogic-black-friday-offer-40-off-cerdit-4",
-   "bank": "Peoples Bank",
-   "merchant": "Softlogic Black Friday Offer",
-   "discount": "40% off",
-   "description": "40% off at Softlogic Black Friday Offer with Peoples Bank credit cards",
-   "category": "Dining",
-   "city": "",
-   "period": "From November 26, 2026 to November 29, 2026 (Open 10 A.M - Till Late)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Black-Friday-Offer.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/softlogic-black-friday-offer-40-off-cerdit-4/",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "peoples-colombo-steak-house-30-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Colombo Steak House",
@@ -46758,26 +46036,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/super-kids-30-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-thilakma-fashion-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Thilakma Fashion",
-   "discount": "30% off",
-   "description": "30% off at Thilakma Fashion with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(29th November 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/Thilakma_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/thilakma-fashion-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -52309,26 +51567,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-softlogic-black-friday-offer-40-off-cerdit-3",
-   "bank": "Peoples Bank",
-   "merchant": "Softlogic Black Friday Offer",
-   "discount": "25%(Up to) off",
-   "description": "25%(Up to) off at Softlogic Black Friday Offer with Peoples Bank credit cards",
-   "category": "Electronics & Furniture",
-   "city": "",
-   "period": "From November 26, 2026 to November 29, 2026 (Open 9 A.M - 10.00 P.M)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Black-Friday-Offer.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/softlogic-black-friday-offer-40-off-cerdit-3/",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "peoples-quantum-fitness-15-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Quantum Fitness",
@@ -52533,27 +51771,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-singer-lk-singer-retail-outlets-singer-mega-outlets-black-friday-offer-up-to-60-",
-   "bank": "Peoples Bank",
-   "merchant": "Singer.lk | Singer Retail Outlets & Singer Mega Outlets - Black Friday offer",
-   "discount": "Up to 60% off",
-   "description": "Up to 60% off at Singer.lk | Singer Retail Outlets & Singer Mega Outlets - Black Friday offer with Peoples Bank credit & debit cards",
-   "category": "Electronics & Furniture",
-   "city": "",
-   "period": "From November 25, 2026 to November 29, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Singer.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/singer-lk-singer-retail-outlets-singer-mega-outlets-black-friday-offer-up-to-60-credit/",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "peoples-quantum-fitness-15-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Quantum Fitness",
@@ -52592,26 +51809,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-21"
-  },
-  {
-   "id": "peoples-softlogic-black-friday-offer-40-off-cerdit",
-   "bank": "Peoples Bank",
-   "merchant": "Softlogic Black Friday Offer",
-   "discount": "40%(up to) off",
-   "description": "40%(up to) off at Softlogic Black Friday Offer with Peoples Bank credit cards",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "From November 26, 2026 to November 29, 2026 (Open 7 A.M - 11.00 P.M)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Black-Friday-Offer.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/softlogic-black-friday-offer-40-off-cerdit/",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "peoples-cargills-25-off-credit",
@@ -55214,26 +54411,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-thilakawardhana-com",
-   "bank": "DFCC",
-   "merchant": "thilakawardhana.com for bills above Rs. 5,000/-",
-   "discount": "10%",
-   "description": "10% Savings at thilakawardhana.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "28th & 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0792dd2d-07f5-4d4c-975a-8ac29f80ecad/ThilakaText.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thilakawardhana-com",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-la-vivente-2",
    "bank": "DFCC",
    "merchant": "La Vivente outlets for bills above Rs. 5,000/-",
@@ -55736,46 +54913,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/yarn-and-darn",
    "updated_at": "",
    "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-thilakawardhana-textiles",
-   "bank": "DFCC",
-   "merchant": "Thilakawardhana Textiles and thilakawardhana.com for bills above Rs. 5,000/-",
-   "discount": "10%",
-   "description": "10% Savings at Thilakawardhana Textiles and thilakawardhana.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0792dd2d-07f5-4d4c-975a-8ac29f80ecad/ThilakaText.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thilakawardhana-textiles",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-thilakawardhana-blossoms",
-   "bank": "DFCC",
-   "merchant": "Thilakawardhana Blossoms and thilakawardhana.com for bills above Rs. 5,000/-",
-   "discount": "10%",
-   "description": "10% Savings at Thilakawardhana Blossoms and thilakawardhana.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0792dd2d-07f5-4d4c-975a-8ac29f80ecad/Thilakablossam.JPG",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thilakawardhana-blossoms",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -59838,26 +58975,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-the-parfumerie",
-   "bank": "DFCC",
-   "merchant": "The Parfumerie Showrooms",
-   "discount": "20%",
-   "description": "20% Savings at The Parfumerie Showrooms. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Shopping",
-   "city": "",
-   "period": "28th & 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d0038be9-b691-47dc-aafb-54c1ba1a7406/parf.svg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-parfumerie",
-   "updated_at": "",
-   "end_date": "2026-11-29",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-exclusive-lines",
    "bank": "DFCC",
    "merchant": "Exclusive Lines",
@@ -60635,26 +59752,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/vision-line-opticals",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-vision-care-2",
-   "bank": "DFCC",
-   "merchant": "Vision Care",
-   "discount": "15%",
-   "description": "15% Savings on Selected complete spectacles and sunglasses at Vision Care. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank",
-   "category": "Health",
-   "city": "",
-   "period": "16th to 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1add902a-8d13-4196-a378-a8f85b5d22bf/Vision-Care.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/vision-care-2",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": ""
   },
   {
@@ -63302,26 +62399,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/green-solar",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "dfcc-softlogic-black-friday-offer",
-   "bank": "DFCC",
-   "merchant": "Softlogic Restaurants, Softlogic Brands, Softlogic Max and Softlogic Supermarkets",
-   "discount": "Up to 50%",
-   "description": "Up to 50% Savings at Softlogic Restaurants, Softlogic Brands, Softlogic Max and Softlogic Supermarkets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "26th to 29th November 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/22f9a299-3857-4e91-907e-6a79dac2c9fe/SoftlogicFriday.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/softlogic-black-friday-offer",
-   "updated_at": "",
-   "end_date": "2026-11-29",
    "first_seen": "2026-11-28"
   }
  ]
