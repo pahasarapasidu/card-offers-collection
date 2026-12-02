@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T16:05:29Z",
- "offer_count": 3069,
+ "generated_at": "2026-12-02T11:01:56Z",
+ "offer_count": 3073,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -13,6 +13,75 @@
   "Seylan Bank"
  ],
  "offers": [
+  {
+   "id": "sampath-3839",
+   "bank": "Sampath Bank",
+   "merchant": "Oceanfront Condos",
+   "discount": "20% Discount",
+   "description": "20% Discount at Ocean Front Condos, Nilaveli for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmember",
+   "category": "Hotels",
+   "city": "Nilaveli",
+   "period": "2026-12-01 to 2027-03-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period - Valid from 11th Janury 2027 to 31st March 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Cards or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. A payment of 25% should be made to secure the reservation. 4. Name changes will not be accepted once the payment is made. 5. Reservations to be made by way of making a call to the reservation numbers. 6. Blackout Dates may apply. 7. This offer is only applicable for apartment bookings. 8. The offer will not be applicable for reservations made through any other platforms. 9. Reservations will be confirmed subject to availability. 10. Cardholder must be present at the duration of booked stay period for the offer to be valid. 11. Cardholder is required to submit the credit card & NIC/passport upon arrival at the Hotel for verification purposes, otherwise the ‘Best Available Rate’ of the day will be applied. 12. The Partner Hotel may restrict certain services/facilities as per the health guidelines and protocols. 13. Offer will not be applicable on upgrades, extras and supplements. 14. The offer is not valid for corporate events / functions. 15. The offer cannot be combined with any other existing offers. 16. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the hotel and any claim by the Cardholder against the hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 17. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 18. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 19. In the event of any dispute, the decision of the Bank shall be final. 20. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 21. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_6748c1ff12_b71470367b_e55a341391",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-02T09:12:46.000Z",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "sampath-3838",
+   "bank": "Sampath Bank",
+   "merchant": "Oceanfront Condos",
+   "discount": "20% Discount",
+   "description": "20% Discount at Ocean Front Condos, Galle for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmember",
+   "category": "Hotels",
+   "city": "Galle",
+   "period": "2026-12-01 to 2027-03-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period - Valid from 11th Janury 2027 to 31st March 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Cards or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. A payment of 25% should be made to secure the reservation. 4. Name changes will not be accepted once the payment is made. 5. Reservations to be made by way of making a call to the reservation numbers. 6. Blackout Dates may apply. 7. This offer is only applicable for apartment bookings. 8. The offer will not be applicable for reservations made through any other platforms. 9. Reservations will be confirmed subject to availability. 10. Cardholder must be present at the duration of booked stay period for the offer to be valid. 11. Cardholder is required to submit the credit card & NIC/passport upon arrival at the Hotel for verification purposes, otherwise the ‘Best Available Rate’ of the day will be applied. 12. The Partner Hotel may restrict certain services/facilities as per the health guidelines and protocols. 13. Offer will not be applicable on upgrades, extras and supplements. 14. The offer is not valid for corporate events / functions. 15. The offer cannot be combined with any other existing offers. 16. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the hotel and any claim by the Cardholder against the hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 17. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 18. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 19. In the event of any dispute, the decision of the Bank shall be final. 20. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 21. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_b4d22dd71f_0ac559a3c5_446bfc5220",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-02T09:12:39.000Z",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "sampath-3835",
+   "bank": "Sampath Bank",
+   "merchant": "Breeze Pasikudah",
+   "discount": "Up to 42% Discount",
+   "description": "Up to 42% Discount on double and triple room bookings on bed and breakfast, half board and full board at Breeze Pasikudah for Sampath Mastercard and Visa Credit/Debit Cardholders.",
+   "category": "Hotels",
+   "city": "Pasikuda",
+   "period": "2026-12-02 to 2026-12-17",
+   "card_types": [
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period - Valid till 17th December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard and Visa Credit/Debit Cardholders(Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard and Visa Credit/Debit Card. 3. Full deposit is required to guarantee the reservation and is non-refundable. 4. Reservations to be made via website or by way of making a call to the reservation numbers. 5. 50% advance payment is required at the time of reservation. 6. The offer will not be applicable for reservations made through any other platforms. 7. Reservations will be confirmed subject to availability. 8. Cardholder must be present at the duration of booked stay period for the offer to be valid. 9. Cardholder is required to submit the credit card & NIC/passport upon arrival at the Hotel for verification purposes, otherwise the ‘Best Available Rate’ of the day will be applied. 10. The Partner Hotel may restrict certain services/facilities as per the health guidelines and protocols. 11. Offer will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer cannot be combined with any other existing offers. 14. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with Hotels and any claim by the Cardholder against Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 15. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 16. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 17. In the event of any dispute, the decision of the Bank shall be final. 18. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 19. The Bank reserves the right to amend/withdraw this offer at its sole discretion",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_a6aaad95f3_fbc551465f_bc49edf9de",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-02T09:11:38.000Z",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "sampath-3793",
    "bank": "Sampath Bank",
@@ -1388,6 +1457,29 @@
    "updated_at": "2026-08-04T10:37:36.000Z",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "sampath-3832",
+   "bank": "Sampath Bank",
+   "merchant": "Cool Planet, Nick Nack, exbit, moonstone outlets & www.coolplanet.lk",
+   "discount": "Up to 25% Discount",
+   "description": "Offer 01 : 25% Discount at Cool Planet, Nick Nack, exbit by cool planet, moonstone outlets & www.coolplanet.lk for all Sampath Mastercard & Visa Credit Cardholders. Offer 02 : 10% Discount at Cool Planet, Nick Nack, exbit by cool planet, moonstone outlets & www.coolplanet.lk for all Sampath Debit Cardholders.",
+   "category": "Fashion",
+   "city": "",
+   "period": "2026-12-02 to 2026-12-06",
+   "card_types": [
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Discount is applicable only up to a maximum bill value of Rs.35,000/- per cardholder during the promotional period. Discount will be applicable for selected brands and products. Certain brands will be excluded from the promotion. Non Discounted List GIFT WRAPPERS, GIFT ACCESSORIES, GREETING CARDS, MAGAZINES, Fully Open Department Branded Group Bag Jewellery Baby Gift & Home Ladies MENS DEPARTMENT DSI (D.SAMSON & SONS LTD) PUMA, ARROW, US POLO WIJEWEERA GARMENTS (PVT) LTD WEARWELL EBONY HOLDINGS (PVT) LTD. EBONY UNDEGARMENT ROYAL LANKA AGENCIES (PVT) LTD BENETON KIDS DEPARTMENT EBONY HOLDINGS (PVT) LTD EBONY UNDEGARMENT SHOE DEPARTMENT DSI (D.SAMSON & SONS LTD) DSI Toys Department RAINCO (PVT) LTD RAINCO SOFTLOGIC RETAIL (PVT) LTD. PANASONIC BATTERIES ECO STATIONERY (PVT) LTD. NEW BATTERIES COSMETIC DEPARTMENT JANET LANKA (PVT) LTD JANET JANET LANKA (PVT) LTD (NV) LUVESSENCE WATCH DEPARTMENT WIMALADARMA & SONS C-ROYAL LANKA AGENCIES (PVT) LTD C-WIMALADHARMA & SONS (PVT) LTD STATIONARY DEPARTMENT ATLAS AXILLIA COMPANY (PVT) LTD",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard , Visa Credit Cardholders and Sampath Debit Cardholders (excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard , Visa Credit Card or Sampath Debit Card. 3. Discount is applicable only up to a maximum bill value of Rs.35,000/- per cardholder during the promotional period. Discount will be applicable for selected brands and products. Certain brands will be excluded from the promotion. 4. Offer will not applicable for gift vouchers and already discounted items. 5. Offers cannot be combined with any other existing offers. 6. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 7. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 8. The general terms & conditions of Sampath Bank & Cool Planet shall apply. 9. In the event of any dispute, the decision of the Bank shall be final. 10. The Bank reserves the right to modify or change the terms & conditions of the offers.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_54a9777b37_5c4cd60487_40626d798a",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-01T13:44:04.000Z",
+   "end_date": "2026-12-06",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "sampath-3829",
@@ -2926,6 +3018,27 @@
    "first_seen": ""
   },
   {
+   "id": "combank-sip-the-freshness-taste-the-life-at-colombo-coffee-company-with-combank-credit-and-debit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Sip the freshness, taste the life at Colombo Coffee Company with ComBank Credit and Debit Cards",
+   "discount": "Up to 10% Off",
+   "description": "Sip the freshness, taste the life at Colombo Coffee Company with ComBank Credit and Debit Cards",
+   "category": "Dining",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Colombo-Coffee-company-card-offers-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/food-restaurants/sip-the-freshness-taste-the-life-at-colombo-coffee-company-with-combank-credit-and-debit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "combank-enjoy-the-art-of-dining-at-segafredo-cafe-or-subway-with-combank-credit-and-debit-cards",
    "bank": "Commercial Bank",
    "merchant": "Enjoy the art of dining at Segafredo Cafe or Subway with ComBank Credit and Debit Cards",
@@ -3187,7 +3300,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/Hotel-Offers-for-credit-and-debit-cards-thumb.jpg",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/Common-Hotel-Offer-Dec-thumb.jpg",
    "source_url": "https://www.combank.lk/rewards-promotion/leisure/relax-at-your-favourite-holiday-destination-with-combank-credit-and-debit-cards",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -3275,6 +3388,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "combank-get-10-cashback-at-selected-supermarkets-with-combank-lankapay-jcb-credit-and-debit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Get 10% Cashback at selected Supermarkets with ComBank LankaPay JCB Credit and Debit Cards",
+   "discount": "Up to 10% Off",
+   "description": "Get 10% Cashback at selected Supermarkets with ComBank LankaPay JCB Credit and Debit Cards",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/supermarket-offer-JCB-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/get-10-cashback-at-selected-supermarkets-with-combank-lankapay-jcb-credit-and-debit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "combank-unwrap-the-seasonal-magic-at-keells-hampers-with-combank-credit-cards",
@@ -3416,6 +3550,26 @@
    "updated_at": "",
    "end_date": "2026-12-27",
    "first_seen": ""
+  },
+  {
+   "id": "combank-enjoy-the-best-supermarket-deals-at-keells-with-combank-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy the best supermarket deals at Keells with ComBank Credit Cards",
+   "discount": "Up to 25% Off",
+   "description": "Enjoy the best supermarket deals at Keells with ComBank Credit Cards",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Offer valid on every Saturday till 26th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/Keels-Super-Credit-card-offers-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-deals-at-keells-with-combank-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-26",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "combank-enjoy-the-best-supermarket-deals-at-glomark-with-combank-credit-and-debit-cards",
@@ -3721,6 +3875,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "combank-reliable-power-to-your-journey-at-green-ev-with-combank-credit-and-debit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Reliable power to your journey at Green EV with ComBank Credit and Debit Cards",
+   "discount": "Up to 20% Off",
+   "description": "Reliable power to your journey at Green EV with ComBank Credit and Debit Cards",
+   "category": "Auto",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/August/Green-EV-offer-for-combank-premium-credit-cards-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/auto/reliable-power-to-your-journey-at-green-ev-with-combank-credit-and-debit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "combank-fuel-your-journey-with-savings-on-mobil-engine-oil-with-combank-credit-and-debit-cards",
@@ -4123,6 +4298,24 @@
    "first_seen": ""
   },
   {
+   "id": "combank-enjoy-a-20-cashback-at-arpico-supermarket-with-q-payment-app",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy a 20% Cashback at Arpico Supermarket with Q+ Payment App",
+   "discount": "Up to 20% Off",
+   "description": "Enjoy a 20% Cashback at Arpico Supermarket with Q+ Payment App",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Offer valid on 02nd,09th,16th,23rd and 30th December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Q%2B-Arpico-Offer_cashback-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/q-payment-app-offers/enjoy-a-20-cashback-at-arpico-supermarket-with-q-payment-app",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "combank-enjoy-a-10-cashback-at-keells-with-q-payment-app",
    "bank": "Commercial Bank",
    "merchant": "Enjoy a 10% Cashback at Keells with Q+ Payment App",
@@ -4157,6 +4350,64 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "combank-enjoy-20-cashback-for-your-new-combank-anagi-debit-card",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy 20% Cashback for Your New ComBank Anagi Debit Card",
+   "discount": "Up to 20% Off",
+   "description": "Enjoy 20% Cashback for Your New ComBank Anagi Debit Card",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid till 15th December 2026",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/Anagi-Debitcard-cashback-offer-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/product-promotions/enjoy-20-cashback-for-your-new-combank-anagi-debit-card",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "combank-complete-5-transactions-on-combank-digital-this-festive-season-and-win-the-latest-iphone-18-pro-series",
+   "bank": "Commercial Bank",
+   "merchant": "Complete 5+ Transactions on ComBank Digital this festive season and win the latest iPhone 18 Pro series",
+   "discount": "Best Offer",
+   "description": "Complete 5+ Transactions on ComBank Digital this festive season and win the latest iPhone 18 Pro series",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid from 01st to 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/ComBank-5-Campaign-EDM-Dec-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/product-promotions/complete-5-transactions-on-combank-digital-this-festive-season-and-win-the-latest-iphone-18-pro-series",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "combank-refer-your-friend-for-an-anagi-credit-card-and-get-rewarded",
+   "bank": "Commercial Bank",
+   "merchant": "Refer Your Friend for an Anagi Credit Card and Get Rewarded",
+   "discount": "Best Offer",
+   "description": "Refer Your Friend for an Anagi Credit Card and Get Rewarded",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid till 15th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/November/Anagi-Introduce-a-friend-Promotion-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/product-promotions/refer-your-friend-for-an-anagi-credit-card-and-get-rewarded",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "combank-enjoy-up-to-50-off-exclusive-for-anagi-credit-and-debit-cards",
@@ -7751,6 +8002,447 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "hnb-4373",
+   "bank": "HNB",
+   "merchant": "Pullman Colombo Downtown",
+   "discount": "20% off",
+   "description": "20% off on dine-in for dinner at Pullman Colombo Downtown",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-30",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Pullman%20Colombo%20Downtown%20%20/PullmanColomboDowntown.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4373",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-60",
+   "bank": "HNB",
+   "merchant": "THE MANGO TREE",
+   "discount": "20% Off",
+   "description": "20% Off ON FOOD FOR DINE-IN & TAKE-AWAY AT THE MANGO TREE",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/THE%20MANGO%20TREE/THEMANGOTREE.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=60",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-1280",
+   "bank": "HNB",
+   "merchant": "PappaRich",
+   "discount": "20% off",
+   "description": "20% off on food and beverages at PappaRich",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/PappaRich/PappaRich.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1280",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-51",
+   "bank": "HNB",
+   "merchant": "ISSO Restaurant",
+   "discount": "20% off",
+   "description": "20% off on dine-in at ISSO Restaurant",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/isso-restaurant-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=51",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-1367",
+   "bank": "HNB",
+   "merchant": "Solo Bowl",
+   "discount": "20% off",
+   "description": "20% off on take-away at Solo Bowl (Every Tuesday)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid (Every Tuesday) Until 2026-12-29",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/solo-bowl.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1367",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-856",
+   "bank": "HNB",
+   "merchant": "Indian Affair",
+   "discount": "20% off",
+   "description": "20% off on take-away at Indian Affair (Every Thursday)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid (Every Thursday) Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/indian-affair-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=856",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-1366",
+   "bank": "HNB",
+   "merchant": "Full'r Burgers",
+   "discount": "20% off",
+   "description": "20% off on dine-in & take-away at Full'r Burgers (Every Monday)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid (Every Monday) Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/fullr-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1366",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3856",
+   "bank": "HNB",
+   "merchant": "Burger King",
+   "discount": "20% off",
+   "description": "20% off at Burger King outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/burger-king-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3856",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3857",
+   "bank": "HNB",
+   "merchant": "Burger King",
+   "discount": "10% off",
+   "description": "10% off at Burger King outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/burger-king-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3857",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3861",
+   "bank": "HNB",
+   "merchant": "Popeyes",
+   "discount": "10% off",
+   "description": "10% off at Popeyes outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/popeyes-new-logos.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3861",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3860",
+   "bank": "HNB",
+   "merchant": "Popeyes",
+   "discount": "20% off",
+   "description": "20% off at Popeyes outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/popeyes-new-logos.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3860",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3851",
+   "bank": "HNB",
+   "merchant": "Baskin Robbins",
+   "discount": "20% off",
+   "description": "20% off at Baskin Robbins outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/baskin-robbins-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3851",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3852",
+   "bank": "HNB",
+   "merchant": "Baskin Robbins",
+   "discount": "10% off",
+   "description": "10% off at Baskin Robbins outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/baskin-robbins-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3852",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3849",
+   "bank": "HNB",
+   "merchant": "Delifrance",
+   "discount": "20% off",
+   "description": "20% off at Delifrance outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Delifrance/Delifrance.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3849",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3850",
+   "bank": "HNB",
+   "merchant": "Delifrance",
+   "discount": "10% off",
+   "description": "10% off at Delifrance outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Delifrance/Delifrance.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3850",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3847",
+   "bank": "HNB",
+   "merchant": "Crystal Jade",
+   "discount": "20% off",
+   "description": "20% off at Crystal Jade - OGF (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/crystal-jade-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3847",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3848",
+   "bank": "HNB",
+   "merchant": "Crystal Jade",
+   "discount": "10% off",
+   "description": "10% off at Crystal Jade - OGF (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/crystal-jade-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3848",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3858",
+   "bank": "HNB",
+   "merchant": "Subway",
+   "discount": "20% off",
+   "description": "20% off at Subway outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/subway-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3858",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-3859",
+   "bank": "HNB",
+   "merchant": "Subway",
+   "discount": "10% off",
+   "description": "10% off at Subway outlets (Fridays)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/subway-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3859",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4169",
+   "bank": "HNB",
+   "merchant": "Foody.lk by Softlogic",
+   "discount": "20% off",
+   "description": "20% off at Foody.lk by Softlogic (Every Friday)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Foody.lk%20by%20Softlogic/Foody.lkbySoftlogic.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4169",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4170",
+   "bank": "HNB",
+   "merchant": "Foody.lk by Softlogic",
+   "discount": "10% off",
+   "description": "10% off at Foody.lk by Softlogic (Every Friday)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until (Every Friday) 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Foody.lk%20by%20Softlogic/Foody.lkbySoftlogic.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4170",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4788",
+   "bank": "HNB",
+   "merchant": "Chinese Lotus Lux",
+   "discount": "15% off",
+   "description": "15% off on dine-in at Chinese Lotus Lux",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/chinese-lotus-lux-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4788",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "hnb-1365",
    "bank": "HNB",
    "merchant": "CARGILLS FOOD CITY",
@@ -11195,7 +11887,7 @@
   {
    "id": "hnb-861",
    "bank": "HNB",
-   "merchant": "Eser Marketing Fitness Pvt Ltd NEW",
+   "merchant": "Eser Marketing Fitness",
    "discount": "0%",
    "description": "Up to 06 months 0% installments at Eser Marketing Fitness Pvt Ltd",
    "category": "Instalment Plans",
@@ -14236,27 +14928,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4446",
-   "bank": "HNB",
-   "merchant": "Mintpay",
-   "discount": "Up to 45% discount",
-   "description": "Up to 45% discounts on selected merchants via Mintpay",
-   "category": "Online",
-   "city": "",
-   "period": "Valid From 2026-11-25 to 2026-12-01",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Mintpay/Mintpay.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4446",
-   "updated_at": "",
-   "end_date": "2026-12-01",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4515",
    "bank": "HNB",
    "merchant": "Vantage",
@@ -16868,6 +17539,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "hnb-4735",
+   "bank": "HNB",
+   "merchant": "Hair Avenue",
+   "discount": "10% off",
+   "description": "10% off on Ladies Hair Services at Hair Avenue",
+   "category": "Other",
+   "city": "",
+   "period": "Valid Until (Weekdays) 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hair%20Avenue/HairAvenue.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4735",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "hnb-4480",
    "bank": "HNB",
    "merchant": "Hameedia Envoy Mansion Signature H-Sports",
@@ -16926,6 +17617,46 @@
    "updated_at": "",
    "end_date": "2026-12-06",
    "first_seen": ""
+  },
+  {
+   "id": "hnb-4736",
+   "bank": "HNB",
+   "merchant": "INFINITY",
+   "discount": "25% off",
+   "description": "25% off at INFINITY",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-05 & 2026-12-06",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/infinity-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4736",
+   "updated_at": "",
+   "end_date": "2026-12-06",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4737",
+   "bank": "HNB",
+   "merchant": "INFINITY",
+   "discount": "10% off",
+   "description": "10% off at INFINITY",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-05 & 2026-12-06",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/infinity-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4737",
+   "updated_at": "",
+   "end_date": "2026-12-06",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "hnb-4606",
@@ -19590,7 +20321,7 @@
   {
    "id": "hnb-4621",
    "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
+   "merchant": "sanka fashion",
    "discount": "10% off",
    "description": "10% off at Sanka Fashion",
    "category": "Fashion",
@@ -19601,7 +20332,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sanka-fashion.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4621",
    "updated_at": "",
    "end_date": "2026-12-13",
@@ -19831,7 +20562,7 @@
   {
    "id": "hnb-4644",
    "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
+   "merchant": "Nadiyas",
    "discount": "20% off",
    "description": "20% off at Nadiya's Textile",
    "category": "Fashion",
@@ -19842,7 +20573,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/nadiyas.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4644",
    "updated_at": "",
    "end_date": "2026-12-25",
@@ -19872,7 +20603,7 @@
   {
    "id": "hnb-4647",
    "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
+   "merchant": "the perfume store",
    "discount": "10% off",
    "description": "10% off at The Perfume Store",
    "category": "Fashion",
@@ -19883,7 +20614,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/the-perfume-store.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4647",
    "updated_at": "",
    "end_date": "2026-12-10",
@@ -19892,7 +20623,7 @@
   {
    "id": "hnb-4648",
    "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
+   "merchant": "the perfume store",
    "discount": "5% off",
    "description": "5% off at The Perfume Store",
    "category": "Fashion",
@@ -19903,7 +20634,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/the-perfume-store.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4648",
    "updated_at": "",
    "end_date": "2026-12-10",
@@ -19912,7 +20643,7 @@
   {
    "id": "hnb-4649",
    "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
+   "merchant": "la perfumerie lk",
    "discount": "30% off",
    "description": "30% off at La.Perfumerie",
    "category": "Fashion",
@@ -19923,7 +20654,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/la-perfumerie-lk.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4649",
    "updated_at": "",
    "end_date": "2026-12-23",
@@ -19932,7 +20663,7 @@
   {
    "id": "hnb-4650",
    "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
+   "merchant": "la perfumerie lk",
    "discount": "20% off",
    "description": "20% off at La.Perfumerie",
    "category": "Fashion",
@@ -19943,7 +20674,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/la-perfumerie-lk.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4650",
    "updated_at": "",
    "end_date": "2026-12-23",
@@ -21072,6 +21803,890 @@
    "updated_at": "",
    "end_date": "2026-12-25",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-4734",
+   "bank": "HNB",
+   "merchant": "Thilakawardhana Textiles | Thilakawardhana Shoes | Thilakawardhana Blossoms",
+   "discount": "10% off",
+   "description": "10% off at Thilakawardhana Textiles, Shoes & Blossoms",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/thilakawardhana-textiles-shoes-blossoms.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4734",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4738",
+   "bank": "HNB",
+   "merchant": "ASB Glamour gate",
+   "discount": "20% off",
+   "description": "20% off at ASB Glamour Gate",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ASB%20Glamour%20gate/ASBGlamourgate.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4738",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4739",
+   "bank": "HNB",
+   "merchant": "ASB Glamour gate",
+   "discount": "10% off",
+   "description": "10% off at ASB Glamour Gate",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ASB%20Glamour%20gate/ASBGlamourgate.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4739",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4740",
+   "bank": "HNB",
+   "merchant": "Nirmani Dress Point",
+   "discount": "20% off",
+   "description": "20% off at Nirmani Dress Point",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Nirmani%20Dress%20Point/NirmaniDressPoint.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4740",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4741",
+   "bank": "HNB",
+   "merchant": "Nirmani Dress Point",
+   "discount": "10% off",
+   "description": "10% off at Nirmani Dress Point",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Nirmani%20Dress%20Point/NirmaniDressPoint.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4741",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4742",
+   "bank": "HNB",
+   "merchant": "Rich Look",
+   "discount": "20% off",
+   "description": "20% off at Rich Look",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Rich%20Look/RichLook.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4742",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4743",
+   "bank": "HNB",
+   "merchant": "Rich Look",
+   "discount": "10% off",
+   "description": "10% off at Rich Look",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Rich%20Look/RichLook.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4743",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4744",
+   "bank": "HNB",
+   "merchant": "Piyara Fashion",
+   "discount": "20% off",
+   "description": "20% off at Piyara Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Piyara%20Fashion/PiyaraFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4744",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4745",
+   "bank": "HNB",
+   "merchant": "Piyara Fashion",
+   "discount": "10% off",
+   "description": "10% off at Piyara Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-13 & 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Piyara%20Fashion/PiyaraFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4745",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4746",
+   "bank": "HNB",
+   "merchant": "Hemantha Textiles",
+   "discount": "20% off",
+   "description": "20% off at Hemantha Textiles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hemantha%20Textiles/HemanthaTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4746",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4747",
+   "bank": "HNB",
+   "merchant": "Hemantha Textiles",
+   "discount": "10% off",
+   "description": "10% off at Hemantha Textiles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hemantha%20Textiles/HemanthaTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4747",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4748",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "20% off",
+   "description": "20% off at OPAL Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4748",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4749",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "10% off",
+   "description": "10% off at OPAL Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4749",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4750",
+   "bank": "HNB",
+   "merchant": "The Cult Original",
+   "discount": "15% off",
+   "description": "15% off at The Cult Original",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-14 to 2026-12-16",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Cult%20Original/TheCultOriginal.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4750",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4752",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "10% off",
+   "description": "10% off at Welcome Textile",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-14 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4752",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4753",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "15% off",
+   "description": "15% off at Evolve Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-15",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4753",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4754",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "10% off",
+   "description": "10% off at Evolve Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-15",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4754",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4755",
+   "bank": "HNB",
+   "merchant": "Tofo",
+   "discount": "20% off",
+   "description": "20% off at TOFO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4755",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4756",
+   "bank": "HNB",
+   "merchant": "Tofo",
+   "discount": "15% off",
+   "description": "15% off at TOFO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4756",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4757",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "20% off",
+   "description": "20% off at House of Gifts",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4757",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4758",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "15% off",
+   "description": "15% off at House of Gifts",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4758",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4759",
+   "bank": "HNB",
+   "merchant": "Stripes & Checks",
+   "discount": "10% off",
+   "description": "10% off at Stripes & Checks",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Stripes%20%26%20Checks/Stripes%26Checks.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4759",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4761",
+   "bank": "HNB",
+   "merchant": "Jenitas",
+   "discount": "15% off",
+   "description": "15% off at Jenitas",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-15 & 2026-12-16",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Jenitas/Jenitas.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4761",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4762",
+   "bank": "HNB",
+   "merchant": "Jenitas",
+   "discount": "10% off",
+   "description": "10% off at Jenitas",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-15 & 2026-12-16",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Jenitas/Jenitas.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4762",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4763",
+   "bank": "HNB",
+   "merchant": "Kanthisiri",
+   "discount": "20% off",
+   "description": "20% off at Kanthisiri Trade Centre",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Kanthisiri/Kanthisiri.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4763",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4764",
+   "bank": "HNB",
+   "merchant": "Kanthisiri",
+   "discount": "10% off",
+   "description": "10% off at Kanthisiri Trade Centre",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Kanthisiri/Kanthisiri.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4764",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4765",
+   "bank": "HNB",
+   "merchant": "ScentsOn",
+   "discount": "20% off",
+   "description": "20% off at ScentsOn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-16 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4765",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4766",
+   "bank": "HNB",
+   "merchant": "ScentsOn",
+   "discount": "Up to 15% off",
+   "description": "Up to 15% off at ScentsOn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-16 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4766",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4767",
+   "bank": "HNB",
+   "merchant": "KUMARA ARCADE NEW",
+   "discount": "20% off",
+   "description": "20% off at Kumara Arcade",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-17",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4767",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4768",
+   "bank": "HNB",
+   "merchant": "KUMARA ARCADE NEW",
+   "discount": "10% off",
+   "description": "10% off at Kumara Arcade",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-17",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4768",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4769",
+   "bank": "HNB",
+   "merchant": "Panthera Styles",
+   "discount": "25% off",
+   "description": "25% off at Panthera Styles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 2026-12-18",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Panthera%20Styles/PantheraStyles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4769",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4771",
+   "bank": "HNB",
+   "merchant": "Piyarathna Tex",
+   "discount": "20% off",
+   "description": "20% off at Piyarathna Tex",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Piyarathna%20Tex/PiyarathnaTex.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4771",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4772",
+   "bank": "HNB",
+   "merchant": "Piyarathna Tex",
+   "discount": "10% off",
+   "description": "10% off at Piyarathna Tex",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Piyarathna%20Tex/PiyarathnaTex.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4772",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4773",
+   "bank": "HNB",
+   "merchant": "DEEDAT",
+   "discount": "20% off",
+   "description": "20% off at DEEDAT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4773",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4774",
+   "bank": "HNB",
+   "merchant": "DEEDAT",
+   "discount": "10% off",
+   "description": "10% off at DEEDAT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4774",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4775",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "20% off",
+   "description": "20% off at Sirasa Garments",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4775",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4776",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "10% off",
+   "description": "10% off at Sirasa Garments",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4776",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4779",
+   "bank": "HNB",
+   "merchant": "Samanmal",
+   "discount": "25% off",
+   "description": "25% off at Samanmal",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-27",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Samanmal/Samanmal.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4779",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4780",
+   "bank": "HNB",
+   "merchant": "Samanmal",
+   "discount": "10% off",
+   "description": "10% off at Samanmal",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-27",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Samanmal/Samanmal.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4780",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4781",
+   "bank": "HNB",
+   "merchant": "Outfit",
+   "discount": "20% off",
+   "description": "20% off at Outfit",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Outfit/Outfit.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4781",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4782",
+   "bank": "HNB",
+   "merchant": "Outfit",
+   "discount": "10% off",
+   "description": "10% off at Outfit",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Outfit/Outfit.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4782",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4783",
+   "bank": "HNB",
+   "merchant": "Isira Fashion",
+   "discount": "20% off",
+   "description": "20% off at Isira Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Isira%20Fashion/IsiraFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4783",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4784",
+   "bank": "HNB",
+   "merchant": "Isira Fashion",
+   "discount": "10% off",
+   "description": "10% off at Isira Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Isira%20Fashion/IsiraFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4784",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4785",
+   "bank": "HNB",
+   "merchant": "The Bella Clothing Gallery | Bella Boutique",
+   "discount": "15% off",
+   "description": "15% off at The Bella Clothing Gallery",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-20",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Bella%20Clothing%20Gallery%20%7C%20Bella%20Boutique/TheBellaClothingGallery%7CBellaBoutique.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4785",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "hnb-3640",
@@ -28774,26 +30389,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-arienti-1",
-   "bank": "Seylan Bank",
-   "merchant": "ARIENTI",
-   "discount": "20% off",
-   "description": "20% off for Seylan Credit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-02 to 2026-12-02",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/arienti.jpg",
-   "source_url": "https://www.seylan.lk/arienti-1",
-   "updated_at": "",
-   "end_date": "2026-12-02",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-kingsman-perennial-1_",
    "bank": "Seylan Bank",
    "merchant": "Kingsman Perennial",
@@ -29659,6 +31254,26 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": ""
+  },
+  {
+   "id": "seylan-design-club-1",
+   "bank": "Seylan Bank",
+   "merchant": "Design Club",
+   "discount": "25% off",
+   "description": "Enjoy 25% off on Total Bill wth your Seylan Credit Cards....",
+   "category": "Other",
+   "city": "",
+   "period": "2026-12-17 to 2026-12-21",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.seylan.lk/uploads/1796188118_6b0fa7d6e18a7_New-Project---2026-12-02T103541.443.jpg",
+   "source_url": "https://www.seylan.lk/design-club-1",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "seylan-kandygs-1",
@@ -31258,6 +32873,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "seylan-ceylon-isle-harvest-1",
+   "bank": "Seylan Bank",
+   "merchant": "Ceylon Isle Harvest’",
+   "discount": "20% off",
+   "description": "20% off store wide for purchases above 2,000 LKR for Seylan Credit & Debit Cards...",
+   "category": "Other",
+   "city": "",
+   "period": "2026-12-02 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.seylan.lk/uploads/1796188491_6b0fa94b6ea7a_New-Project---2026-12-02T103610.891.jpg",
+   "source_url": "https://www.seylan.lk/ceylon-isle-harvest-1",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "seylan-n-connection-pvt-ltd-2",
@@ -33374,6 +35010,24 @@
    "first_seen": ""
   },
   {
+   "id": "seylan-mintpay-cashback-1",
+   "bank": "Seylan Bank",
+   "merchant": "MINTPAY",
+   "discount": "Up to 25% off",
+   "description": "Up to 25% off on Mintpay for selected merchants with Seylan Cards...",
+   "category": "Other",
+   "city": "",
+   "period": "2026-11-05 to 2026-12-31",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.seylan.lk/uploads/MINT-PAY.jpg",
+   "source_url": "https://www.seylan.lk/mintpay-cashback-1",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "seylan-radisson-hotels-1",
    "bank": "Seylan Bank",
    "merchant": "RADISSON HOTELS",
@@ -33751,29 +35405,29 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/4136/New-Project-(3).jpg",
+   "image_url": "https://assets.nationstrust.com/4144/New-Project-(3).jpg",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-39",
    "updated_at": "",
    "end_date": "2026-12-30",
    "first_seen": "2026-11-28"
   },
   {
-   "id": "ntb-25-savings-4",
+   "id": "ntb-up-to-25-savings-11",
    "bank": "Nations Trust",
    "merchant": "Keells",
-   "discount": "25% Savings",
-   "description": "25% Savings at Keells",
+   "discount": "Up to 25% Savings",
+   "description": "Up to 25% Savings at Keells",
    "category": "Supermarkets",
    "city": "",
    "period": "Valid every Sunday till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3480/d18cc271-dd2c-48e2-b508-64b1d8b22bc6.jpg",
-   "source_url": "https://www.nationstrust.com/promotions/25-savings-4",
+   "image_url": "https://assets.nationstrust.com/4160/d18cc271-dd2c-48e2-b508-64b1d8b22bc6.jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-11",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-25-savings-7",
@@ -35126,6 +36780,24 @@
    "first_seen": ""
   },
   {
+   "id": "ntb-10-savings-20",
+   "bank": "Nations Trust",
+   "merchant": "K.L.P. Heaven City",
+   "discount": "10% Savings",
+   "description": "10% Savings at K.L.P. Heaven City",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 23 to 27 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4175/New-Project-(9).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/10-savings-20",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "ntb-up-to-20-savings-23",
    "bank": "Nations Trust",
    "merchant": "Molly Boulevard",
@@ -35144,22 +36816,22 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "ntb-25-savings-5",
+   "id": "ntb-up-to-25-savings-2",
    "bank": "Nations Trust",
    "merchant": "Crystal Jade",
-   "discount": "25% Savings",
-   "description": "25% Savings at Crystal Jade",
+   "discount": "Up to 25% Savings",
+   "description": "Up to 25% Savings at Crystal Jade",
    "category": "Dining",
    "city": "",
    "period": "Valid every Sunday till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3484/New-Project-(25).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/25-savings-5",
+   "image_url": "https://assets.nationstrust.com/4161/New-Project-(25).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-2",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-20-savings-34",
@@ -35198,22 +36870,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-off-with-mastercard-credit-cards-10-off-with-mastercard-debit-cards-3",
+   "id": "ntb-up-to-20-saving-1",
    "bank": "Nations Trust",
    "merchant": "Baskin Robbins",
-   "discount": "20% off with Mastercard Credit Cards & 10% off with Mastercard Debit Cards",
-   "description": "20% off with Mastercard Credit Cards & 10% off with Mastercard Debit Cards at Baskin Robbins",
+   "discount": "Up to 20% saving",
+   "description": "Up to 20% saving at Baskin Robbins",
    "category": "Dining",
    "city": "",
    "period": "Valid every Sunday till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3068/New-Project-(1).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-10-off-with-mastercard-debit-cards-3",
+   "image_url": "https://assets.nationstrust.com/4140/New-Project-(1).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-20-saving-1",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-20-savings-11",
@@ -35612,24 +37284,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-10-savings-4",
-   "bank": "Nations Trust",
-   "merchant": "Amudham Restaurant",
-   "discount": "10% Savings",
-   "description": "10% Savings at Amudham Restaurant",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid till 30 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3420/New-Project-(55).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/10-savings-4",
-   "updated_at": "",
-   "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-up-to-15-savings-2",
    "bank": "Nations Trust",
    "merchant": "Tilapiya Restaurant",
@@ -35918,22 +37572,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-off-with-mastercard-credit-cards-10-off-with-mastercard-debit-cards",
+   "id": "ntb-up-to-20-savings-24",
    "bank": "Nations Trust",
    "merchant": "Burger King",
-   "discount": "20% off with Mastercard Credit Cards & 10% off with Mastercard Debit Cards",
-   "description": "20% off with Mastercard Credit Cards & 10% off with Mastercard Debit Cards at Burger King",
+   "discount": "Up to 20% savings",
+   "description": "Up to 20% savings at Burger King",
    "category": "Dining",
    "city": "",
    "period": "Valid till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/2805/New-Project-(50).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-10-off-with-mastercard-debit-cards",
+   "image_url": "https://assets.nationstrust.com/4163/New-Project-(50).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-20-savings-24",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-20-savings-19",
@@ -35954,22 +37608,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-savings-62",
+   "id": "ntb-up-to-20-savings-25",
    "bank": "Nations Trust",
    "merchant": "Delifrance",
-   "discount": "20% Savings",
-   "description": "20% Savings at Delifrance",
+   "discount": "Up to 20% Savings",
+   "description": "Up to 20% Savings at Delifrance",
    "category": "Dining",
    "city": "",
    "period": "Valid till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3999/New-Project-(24).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-62",
+   "image_url": "https://assets.nationstrust.com/4162/New-Project-(24).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-20-savings-25",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-15-savings",
@@ -35990,22 +37644,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-off-with-mastercard-credit-cards-10-off-with-mastercard-debit-cards-1",
+   "id": "ntb-up-to-20-saving",
    "bank": "Nations Trust",
    "merchant": "Popeyes",
-   "discount": "20% off with Mastercard Credit Cards & 10% off with Mastercard Debit Cards",
-   "description": "20% off with Mastercard Credit Cards & 10% off with Mastercard Debit Cards at Popeyes",
+   "discount": "Up to 20% saving",
+   "description": "Up to 20% saving at Popeyes",
    "category": "Dining",
    "city": "",
    "period": "Valid till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/2806/New-Project-(28).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-off-with-mastercard-credit-cards-10-off-with-mastercard-debit-cards-1",
+   "image_url": "https://assets.nationstrust.com/4164/New-Project-(28).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-20-saving",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-15-savings-10",
@@ -36782,6 +38436,24 @@
    "first_seen": ""
   },
   {
+   "id": "ntb-up-to-25-savings-12",
+   "bank": "Nations Trust",
+   "merchant": "EKHO Hotels & Resorts",
+   "discount": "Up to 25% savings",
+   "description": "Up to 25% savings at EKHO Hotels & Resorts",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid from 3 to 5 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4173/New-Project-(44).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-12",
+   "updated_at": "",
+   "end_date": "2026-12-05",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "ntb-20-off-with-mastercard-credit-cards-52",
    "bank": "Nations Trust",
    "merchant": "The Thinnai - Jaffna",
@@ -37140,6 +38812,24 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "ntb-special-savings-10",
+   "bank": "Nations Trust",
+   "merchant": "Happy Smiles",
+   "discount": "Special savings",
+   "description": "Special savings at Happy Smiles",
+   "category": "Health",
+   "city": "",
+   "period": "Valid till 31 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4180/New-Project-(11).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/special-savings-10",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-30-savings-4",
@@ -37927,7 +39617,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3431/New-Project-(74).jpg",
+   "image_url": "https://assets.nationstrust.com/4171/New-Project-(74).jpg",
    "source_url": "https://www.nationstrust.com/promotions/up-to-35-savings-2",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -38040,6 +39730,42 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "ntb-up-to-35-savings",
+   "bank": "Nations Trust",
+   "merchant": "Multilac Paints",
+   "discount": "Up to 35% savings",
+   "description": "Up to 35% savings at Multilac Paints",
+   "category": "Electronics & Furniture",
+   "city": "",
+   "period": "Valid till 31 Dec 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4166/Multilac.jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-35-savings",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ntb-up-to-65-savings",
+   "bank": "Nations Trust",
+   "merchant": "Macktiles",
+   "discount": "Up to 65% savings",
+   "description": "Up to 65% savings at Macktiles",
+   "category": "Electronics & Furniture",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4167/macktiles-lk-logo.png",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-65-savings",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-5-off-with-mastercard-credit-cards-1-1",
@@ -38161,7 +39887,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3675/New-Project---2026-11-08T214639.764.jpg",
+   "image_url": "https://assets.nationstrust.com/4174/New-Project---2026-11-08T214639.764.jpg",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-61",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -38341,7 +40067,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/4141/Installment.png",
+   "image_url": "https://assets.nationstrust.com/4182/Installment.png",
    "source_url": "https://www.nationstrust.com/promotions/enjoy-installment-plans-at-a-range-of-merchant-partners-9",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -38525,6 +40251,24 @@
    "source_url": "https://www.nationstrust.com/promotions/15-savings-39",
    "updated_at": "",
    "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "ntb-20-savings-62",
+   "bank": "Nations Trust",
+   "merchant": "The Pickle Lab (Pvt) Limited",
+   "discount": "20% Savings",
+   "description": "20% Savings at The Pickle Lab (Pvt) Limited",
+   "category": "Other",
+   "city": "",
+   "period": "Valid till 26 February 2027",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4179/New-Project-(10).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/20-savings-62",
+   "updated_at": "",
+   "end_date": "2027-02-26",
    "first_seen": ""
   },
   {
@@ -38737,6 +40481,27 @@
    "first_seen": ""
   },
   {
+   "id": "boc-centauria-wild-udawalawa",
+   "bank": "BOC",
+   "merchant": "Centauria Wild Udawalawa",
+   "discount": "20% OFF*",
+   "description": "Reservations - 047 763 4630 / 076 360 0965 20% off for BOC Credit & Debit Cardholders",
+   "category": "Travel",
+   "city": "Udawalawa, Sri Lanka",
+   "period": "Until 20 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7251/media-250130101507.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/centauria-wild-udawalawa/product",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": ""
+  },
+  {
    "id": "boc-uppuveli-beach-by-dsk",
    "bank": "BOC",
    "merchant": "Uppuveli Beach By DSK",
@@ -38776,27 +40541,6 @@
    "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/era-beach-thalpe/product",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "boc-centauria-wild-udawalawa",
-   "bank": "BOC",
-   "merchant": "Centauria Wild Udawalawa",
-   "discount": "20% OFF*",
-   "description": "Reservations - 047 763 4630 / 076 360 0965 20% off for BOC Credit & Debit Cardholders",
-   "category": "Travel",
-   "city": "Udawalawa, Sri Lanka",
-   "period": "Until 20 Dec 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7251/media-250130101507.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/centauria-wild-udawalawa/product",
-   "updated_at": "",
-   "end_date": "2026-12-20",
    "first_seen": ""
   },
   {
@@ -38924,6 +40668,148 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": ""
+  },
+  {
+   "id": "boc-cargills-food-city",
+   "bank": "BOC",
+   "merchant": "Cargills Food City",
+   "discount": "25% OFF*",
+   "description": "25% off on Fresh Vegetables, Fruits & Seafood for BOC Credit Cardholders On 02nd, 06th, 09th, 23rd, 27th & 30th December 2026",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Until 30 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8591/media-260326111125.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/cargills-food-city/product",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-softlogic-glomark",
+   "bank": "BOC",
+   "merchant": "Softlogic Glomark",
+   "discount": "25% OFF*",
+   "description": "25% off on Total Bill for BOC Credit Cards & 15% off for Debit Cards On 13th & 27th December 2026 | In-Stores & Online",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Until 27 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4595/media-230429121625.JPG",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/softlogic-glomark/product",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-keells",
+   "bank": "BOC",
+   "merchant": "Keells",
+   "discount": "25% OFF*",
+   "description": "25% off on Fresh Vegetables, Fruits, Seafood & Meat for BOC Credit Cardholders On Thursdays from 03rd to 31st December 2026",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6232/media-240403094135.JPG",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/keells/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-arpico-supermarket",
+   "bank": "BOC",
+   "merchant": "Arpico Supermarket",
+   "discount": "20% OFF*",
+   "description": "20% off on Total Bill for BOC Credit Cardholders On 08th & 22nd December 2026",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Until 22 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4593/media-230429120049.JPG",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/arpico-supermarket/product",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-spar-supermarket",
+   "bank": "BOC",
+   "merchant": "SPAR Supermarket",
+   "discount": "20% OFF*",
+   "description": "20% off on Selected Dairy Products for BOC Credit Cardholders On Thursdays until 24th December 2026",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Until 24 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8737/media-260429110804.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/spar-supermarket/product",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-laugfs-supermarket",
+   "bank": "BOC",
+   "merchant": "Laugfs Supermarket",
+   "discount": "10% OFF*",
+   "description": "10% off on Total Bill for BOC Credit Cardholders On Fridays until 25th December 2026",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Until 25 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4597/media-230429122158.JPG",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/laugfs-supermarket/product",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-mart-77",
+   "bank": "BOC",
+   "merchant": "Mart 77",
+   "discount": "7.5% OFF*",
+   "description": "7.5% off on selected items for BOC Credit & Debit Cardholders",
+   "category": "Supermarkets",
+   "city": "Nawaloka Hospital, Colombo",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6169/media-240322105557.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/mart-77/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "boc-clove-republic",
@@ -39324,28 +41210,8 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8624/media-260407034254.jpg",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9718/media-261201083541.jpg",
    "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-korea-in-style-exclusive-offers-on-iconic-attractions/product",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "boc-discover-singapore-with-visa-exclusive-june-privileges-awaits",
-   "bank": "BOC",
-   "merchant": "Discover Singapore with Visa: Exclusive June Privileges Awaits",
-   "discount": "UP TO 20% OFF*",
-   "description": "Up to 20% off for BOC Visa Cardholders",
-   "category": "Other",
-   "city": "",
-   "period": "Until 31 Dec 2026",
-   "card_types": [
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8845/media-260605010017.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-singapore-with-visa-exclusive-june-privileges-awaits/product",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -39364,8 +41230,108 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/8739/media-260429033923.jpg",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9720/media-261201083732.jpg",
    "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/experience-thailand-an-iconic-visa-destination/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "boc-tap-into-a-treat-for-yourself-with-your-boc-visa-card",
+   "bank": "BOC",
+   "merchant": "Tap into a treat for yourself with your BOC Visa Card",
+   "discount": "UP TO 25% OFF*",
+   "description": "Up to 25% off for BOC Visa Cardholders",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31 Jan 2027",
+   "card_types": [
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9710/media-261130055534.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-a-treat-for-yourself-with-your-boc-visa-card/product",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-tap-into-something-delicious-with-your-boc-visa-card",
+   "bank": "BOC",
+   "merchant": "Tap into something delicious with your BOC Visa Card",
+   "discount": "UP TO 25% OFF*",
+   "description": "Up to 25% off for BOC Visa Cardholders",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31 Jan 2027",
+   "card_types": [
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9708/media-261130055449.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-something-delicious-with-your-boc-visa-card/product",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-tap-into-feeling-your-best-with-your-boc-visa-card",
+   "bank": "BOC",
+   "merchant": "Tap into feeling your best with your BOC Visa Card",
+   "discount": "UP TO 25% OFF*",
+   "description": "Up to 25% off for BOC Visa Cardholders",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31 Jan 2027",
+   "card_types": [
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9714/media-261130055641.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-feeling-your-best-with-your-boc-visa-card/product",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-tap-into-your-next-getaway-with-your-boc-visa-card",
+   "bank": "BOC",
+   "merchant": "Tap into your next getaway with your BOC Visa Card",
+   "discount": "UP TO 20% OFF*",
+   "description": "Up to 20% off for BOC Visa Cardholders",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31 Jan 2027",
+   "card_types": [
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9712/media-261130055605.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/tap-into-your-next-getaway-with-your-boc-visa-card/product",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "boc-discover-singapore-with-visa-exclusive-june-privileges-awaits",
+   "bank": "BOC",
+   "merchant": "Discover Singapore with Visa: Exclusive June Privileges Awaits",
+   "discount": "UP TO 20% OFF*",
+   "description": "Up to 20% off for BOC Visa Cardholders",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9722/media-261201083855.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-singapore-with-visa-exclusive-june-privileges-awaits/product",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -39384,7 +41350,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9368/media-261012103343.jpg",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9724/media-261201083940.png",
    "source_url": "https://www.boc.lk/personal-banking/card-offers/visa-offers/discover-taiwans-finest-with-visa/product",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -41885,2063 +43851,6 @@
    "terms": "",
    "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3e8fb4d3-96b5-416a-ab4a-e9bc0d1b911b_cib-curtains.jpg",
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/213",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-seerock-the-kings-domain-hotel-50-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Seerock The King's Domain Hotel",
-   "discount": "50% off",
-   "description": "50% off at Seerock The King's Domain Hotel with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 20, 2026 to December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/03/kings_domains-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/seerock-the-kings-domain-hotel-50-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "peoples-uga-bay-passikudah-45-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Uga Bay - Passikudah",
-   "discount": "45% off",
-   "description": "45% off at Uga Bay - Passikudah with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From March 15, 2026 to June 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/uga_bay.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/uga-bay-passikudah-45-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-06-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-uga-jungle-beach-45-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Uga Jungle Beach",
-   "discount": "45% off",
-   "description": "45% off at Uga Jungle Beach with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to June 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/Uga_Jungle_Beach.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/uga-jungle-beach-45-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-06-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sungreen-resort-spa-habarana-40-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sungreen Resort & Spa - Habarana",
-   "discount": "40% off",
-   "description": "40% off at Sungreen Resort & Spa - Habarana with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Sungreen.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sungreen-resort-spa-habarana-40-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaara-sky-hotel-kandy-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaara Sky Hotel - Kandy",
-   "discount": "40% off",
-   "description": "40% off at Amaara Sky Hotel - Kandy with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/amaara_sky.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaara-sky-hotel-kandy-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaara-forest-hotel-sigiriya-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaara Forest Hotel- Sigiriya",
-   "discount": "40% off",
-   "description": "40% off at Amaara Forest Hotel- Sigiriya with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/amaara_forest.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaara-forest-hotel-sigiriya-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-inidi-leisure-wadduwa-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Inidi Leisure - Wadduwa",
-   "discount": "40% off",
-   "description": "40% off at Inidi Leisure - Wadduwa with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/03/Inidi_Leisure.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/inidi-leisure-wadduwa-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sennya-resorts-belihuloya-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sennya Resorts - Belihuloya",
-   "discount": "35% off",
-   "description": "35% off at Sennya Resorts - Belihuloya with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/02/sennya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sennya-resorts-belihuloya-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tropical-life-resort-spa-dambulla-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Tropical Life Resort & Spa - Dambulla",
-   "discount": "35% off",
-   "description": "35% off at Tropical Life Resort & Spa - Dambulla with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Tropical_Life.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tropical-life-resort-spa-dambulla-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-trio-lodge-habarana-35-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Trio Lodge - Habarana",
-   "discount": "35% off",
-   "description": "35% off at Trio Lodge - Habarana with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/02/Trio-Lodge.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/trio-lodge-habarana-35-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sun-siyam-pasikudah-up-to-20-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sun Siyam - Pasikudah",
-   "discount": "35% off",
-   "description": "35% off at Sun Siyam - Pasikudah with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till January 31, 2027",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Sun_Siyam_Pasikudah.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sun-siyam-pasikudah-up-to-20-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-hotel-sudu-araliya-polonnaruwa-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Hotel Sudu Araliya- Polonnaruwa",
-   "discount": "35% off",
-   "description": "35% off at Hotel Sudu Araliya- Polonnaruwa with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/05/Sudu_Araliya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/hotel-sudu-araliya-polonnaruwa-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-the-royal-peak-resort-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "The Royal Peak Resort - Rathnapura",
-   "discount": "35% off",
-   "description": "35% off at The Royal Peak Resort - Rathnapura with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/the-royal-peak-resort-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sigiriya-kings-resort-by-araliya-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sigiriya King's Resort By Araliya",
-   "discount": "35% off",
-   "description": "35% off at Sigiriya King's Resort By Araliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to December 18, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Sigiriya_Kings_Resort.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sigiriya-kings-resort-by-araliya-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "peoples-elephas-resort-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Elephas Resort - Sigiriya",
-   "discount": "30% off",
-   "description": "30% off at Elephas Resort - Sigiriya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 30, 2026 (Blackout Dates: 24th December)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/05/Elephas.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/elephas-resort-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-malala-retreat-hambantota-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Malala Retreat - Hambantota",
-   "discount": "30% off",
-   "description": "30% off at Malala Retreat - Hambantota with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/malala-retreat-hambantota-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-araliya-red-nuwaraeliya-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Araliya Red - Nuwaraeliya",
-   "discount": "30% off",
-   "description": "30% off at Araliya Red - Nuwaraeliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Araliya_Red_Nuwaraeliya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/araliya-red-nuwaraeliya-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "peoples-araliya-beach-resort-unawatuna-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Araliya Beach Resort - Unawatuna",
-   "discount": "30% off",
-   "description": "30% off at Araliya Beach Resort - Unawatuna with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to December 25, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Araliya_Beach_Resort.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/araliya-beach-resort-unawatuna-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "peoples-araliya-green-city-nuwaraeliya-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Araliya Green City- Nuwaraeliya",
-   "discount": "30% off",
-   "description": "30% off at Araliya Green City- Nuwaraeliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Araliya_Green_City.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/araliya-green-city-nuwaraeliya-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "peoples-araliya-green-hills-nuwaraeliya-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Araliya Green Hills - Nuwaraeliya",
-   "discount": "30% off",
-   "description": "30% off at Araliya Green Hills - Nuwaraeliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Araliya_Green_Hills.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/araliya-green-hills-nuwaraeliya-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "peoples-south-lake-resort-koggala-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "South Lake Resort - Koggala",
-   "discount": "25% off",
-   "description": "25% off at South Lake Resort - Koggala with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/The-South-Lake.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/south-lake-resort-koggala-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-the-south-beach-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "The South Beach",
-   "discount": "25% off",
-   "description": "25% off at The South Beach with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/South-Beach.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/the-south-beach-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-villa-indrasiriya-ahangama-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Villa Indrasiriya - Ahangama",
-   "discount": "25% off",
-   "description": "25% off at Villa Indrasiriya - Ahangama with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/indrasiriya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/villa-indrasiriya-ahangama-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sathmin-villa-ahangama-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sathmin Villa - Ahangama",
-   "discount": "25% off",
-   "description": "25% off at Sathmin Villa - Ahangama with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/sathmin.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sathmin-villa-ahangama-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-gedara-villa-kalutara-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Gedara Villa - Kalutara",
-   "discount": "25% off",
-   "description": "25% off at Gedara Villa - Kalutara with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/gedara.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/gedara-villa-kalutara-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-birds-park-hotel-polgahawela-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Birds Park Hotel - Polgahawela",
-   "discount": "25% off",
-   "description": "25% off at Birds Park Hotel - Polgahawela with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Birds_Park.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/birds-park-hotel-polgahawela-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-cottage-42-nuwara-eliya-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Cottage 42 - Nuwara Eliya",
-   "discount": "25% off",
-   "description": "25% off at Cottage 42 - Nuwara Eliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Cottage_42.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/cottage-42-nuwara-eliya-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-villa-wijesiriya-ahangama-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Villa Wijesiriya- Ahangama",
-   "discount": "25% off",
-   "description": "25% off at Villa Wijesiriya- Ahangama with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/09/Villa-Wijesiriya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/villa-wijesiriya-ahangama-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-earls-regent-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Earl’s Regent",
-   "discount": "25% off",
-   "description": "25% off at Earl’s Regent with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 15, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/08/earls_regent.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/earls-regent-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sooriya-resort-tangalle-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sooriya Resort & Spa - Tangalle",
-   "discount": "25% off",
-   "description": "25% off at Sooriya Resort & Spa - Tangalle with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 10, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Sooriya-Tangalle.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sooriya-resort-tangalle-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-10",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sheraton-kosgoda-turtle-beach-resort-25-off-credit-2",
-   "bank": "Peoples Bank",
-   "merchant": "Sheraton Kosgoda Turtle Beach Resort",
-   "discount": "25% off",
-   "description": "25% off at Sheraton Kosgoda Turtle Beach Resort with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/09/Sheraton-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sheraton-kosgoda-turtle-beach-resort-25-off-credit-2/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-orient-hotel-bandarawela-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Orient Hotel Bandarawela",
-   "discount": "25% off",
-   "description": "25% off at Orient Hotel Bandarawela with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/04/Orient-Hotel-Bandarawela.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/orient-hotel-bandarawela-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-aprota-villas-whiskey-point-arugambay-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Aprota Villas Whiskey Point - Arugambay",
-   "discount": "25% off",
-   "description": "25% off at Aprota Villas Whiskey Point - Arugambay with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Aprota_Villas.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/aprota-villas-whiskey-point-arugambay-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaara-forest-hotel-sigiriya-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaara Forest Hotel- Sigiriya",
-   "discount": "25% off",
-   "description": "25% off at Amaara Forest Hotel- Sigiriya with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From December 20, 2026 to December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/amaara_forest.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaara-forest-hotel-sigiriya-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaara-sky-hotel-kandy-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaara Sky Hotel - Kandy",
-   "discount": "25% off",
-   "description": "25% off at Amaara Sky Hotel - Kandy with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From December 20, 2026 to December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/amaara_sky.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaara-sky-hotel-kandy-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-pigeon-island-beach-resort-nilaveli-trincomalee-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Pigeon Island Beach Resort - Nilaveli, Trincomalee",
-   "discount": "25% off",
-   "description": "25% off at Pigeon Island Beach Resort - Nilaveli, Trincomalee with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 15, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/03/Pigeon_Island.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/pigeon-island-beach-resort-nilaveli-trincomalee-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sea-horse-hotel-and-spa-negombo-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sea Horse Hotel and Spa - Negombo",
-   "discount": "20% off",
-   "description": "20% off at Sea Horse Hotel and Spa - Negombo with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Sea-Horse-Hotel.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sea-horse-hotel-and-spa-negombo-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-apa-villa-thalpe-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Apa Villa (Thalpe)",
-   "discount": "20% off",
-   "description": "20% off at Apa Villa (Thalpe) with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/apa_villa_Thalpe.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/apa-villa-thalpe-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-era-beach-thalpe-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Era Beach (Thalpe)",
-   "discount": "20% off",
-   "description": "20% off at Era Beach (Thalpe) with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/Era_Beach.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/era-beach-thalpe-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-joes-resort-unawatuna-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Joe's Resort ( Unawatuna )",
-   "discount": "20% off",
-   "description": "20% off at Joe's Resort ( Unawatuna ) with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/Joes_Unawatuna.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/joes-resort-unawatuna-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-joes-resort-bentota-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Joe's Resort (Bentota)",
-   "discount": "20% off",
-   "description": "20% off at Joe's Resort (Bentota) with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/Joes_Bentota.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/joes-resort-bentota-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-centauria-wild-udawalawa-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Centauria Wild - Udawalawa",
-   "discount": "20% off",
-   "description": "20% off at Centauria Wild - Udawalawa with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/06/Centauria-wild.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/centauria-wild-udawalawa-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-lotus-estate-colombo-hokandara-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Lotus Estate Colombo - Hokandara",
-   "discount": "20% off",
-   "description": "20% off at Lotus Estate Colombo - Hokandara with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/01/Lotus-Estate-Colombo.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/lotus-estate-colombo-hokandara-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-suriya-resorts-waikkal-15-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Suriya Resorts - Waikkal",
-   "discount": "20% off",
-   "description": "20% off at Suriya Resorts - Waikkal with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 23, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Suriya-Resort.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/suriya-resorts-waikkal-15-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-23",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-joes-resorts-bentota-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Joes Resorts Bentota",
-   "discount": "20% off",
-   "description": "20% off at Joes Resorts Bentota with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/Joes_Bentota.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/joes-resorts-bentota-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-agni-beach-villa-by-tonik-balapitiya-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Agni Beach Villa by TONIK - Balapitiya",
-   "discount": "20% off",
-   "description": "20% off at Agni Beach Villa by TONIK - Balapitiya with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/agni-beach-villa-by-tonik-balapitiya-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oba-samage-by-tonik-boossa-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oba Samage by TONIK - Unawatuna",
-   "discount": "20% off",
-   "description": "20% off at Oba Samage by TONIK - Unawatuna with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/oba-samage-by-tonik-boossa-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-villa-sayura-by-tonik-boossa-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Villa Sayura by TONIK - Boossa",
-   "discount": "20% off",
-   "description": "20% off at Villa Sayura by TONIK - Boossa with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/villa-sayura-by-tonik-boossa-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-kaha-by-tonik-thalpe-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "KAHA by TONIK - Thalpe",
-   "discount": "20% off",
-   "description": "20% off at KAHA by TONIK - Thalpe with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/kaha-by-tonik-thalpe-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-garfield-bungalow-by-tonik-haputale-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Garfield Bungalow by TONIK - Haputale",
-   "discount": "20% off",
-   "description": "20% off at Garfield Bungalow by TONIK - Haputale with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/garfield-bungalow-by-tonik-haputale-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-garfield-cottage-by-tonik-haputale-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Garfield Cottage by TONIK - Haputale",
-   "discount": "20% off",
-   "description": "20% off at Garfield Cottage by TONIK - Haputale with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 15, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/garfield-cottage-by-tonik-haputale-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-club-kurumba-negombo-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Club Kurumba - Negombo",
-   "discount": "20% off",
-   "description": "20% off at Club Kurumba - Negombo with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/club-kurumba-negombo-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-andriyala-haputale-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Andriyala, Haputale",
-   "discount": "20% off",
-   "description": "20% off at Andriyala, Haputale with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till March 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/andriyala-haputale-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-03-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-thaala-bentota-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Thaala Bentota",
-   "discount": "15% off",
-   "description": "15% off at Thaala Bentota with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/06/Thaala-Bentota.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/thaala-bentota-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-club-hotel-dolphin-negombo-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Club Hotel Dolphin -Negombo",
-   "discount": "15% off",
-   "description": "15% off at Club Hotel Dolphin -Negombo with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/06/Club-Hotel-Dolphin.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/club-hotel-dolphin-negombo-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-dickwella-resort-spa-dickwella-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Dickwella Resort & Spa - Dickwella",
-   "discount": "15% off",
-   "description": "15% off at Dickwella Resort & Spa - Dickwella with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/06/Dickwella-Resort-Spa.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/dickwella-resort-spa-dickwella-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-occidental-eden-beruwala-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Occidental Eden - Beruwala",
-   "discount": "15% off",
-   "description": "15% off at Occidental Eden - Beruwala with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/11/Occidental-Eden.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/occidental-eden-beruwala-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-occidental-paradise-dambulla-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Occidental Paradise - Dambulla",
-   "discount": "15% off",
-   "description": "15% off at Occidental Paradise - Dambulla with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/11/Occidental-Paradise-Dambulla.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/occidental-paradise-dambulla-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-centauria-lake-embilipitiya-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Centauria Lake - Embilipitiya",
-   "discount": "15% off",
-   "description": "15% off at Centauria Lake - Embilipitiya with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/03/Centauria-Lake.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/centauria-lake-embilipitiya-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-centauria-hill-ratnapura-10-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Centauria Hill - Ratnapura",
-   "discount": "15% off",
-   "description": "15% off at Centauria Hill - Ratnapura with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 20, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/03/Centauria-Hill.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/centauria-hill-ratnapura-10-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sigiriya-kingdom-resort-dambulla-10-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sigiriya Kingdom Resort - Dambulla",
-   "discount": "15% off",
-   "description": "15% off at Sigiriya Kingdom Resort - Dambulla with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/09/Sigiriya-Kingdom-new-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sigiriya-kingdom-resort-dambulla-10-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-hotel-sigiriya-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Hotel Sigiriya",
-   "discount": "15% off",
-   "description": "15% off at Hotel Sigiriya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Hotel-Sigiriya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/hotel-sigiriya-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-newburgh-ella-up-to-20-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Newburgh Ella - The Tea Factory Resort",
-   "discount": "15% off",
-   "description": "15% off at Newburgh Ella - The Tea Factory Resort with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/New-Burg.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/newburgh-ella-up-to-20-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tembo-cottage-15-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Tembo Cottage",
-   "discount": "15% off",
-   "description": "15% off at Tembo Cottage with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From December 1, 2026 to February 28, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/tembo-cottage-15-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-the-calm-resort-spa-15-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "The Calm Resort & Spa",
-   "discount": "15% off",
-   "description": "15% off at The Calm Resort & Spa with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 19, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/02/calm-1.png",
-   "source_url": "https://www.peoplesbank.lk/promotion/the-calm-resort-spa-15-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-rajarata-hotel-anuradhapura-40-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Rajarata Hotel Anuradhapura",
-   "discount": "10% off",
-   "description": "10% off at Rajarata Hotel Anuradhapura with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 15, 2026 to December 30, 2026 (Excluding 24, 25 December 2026)",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/05/Rajarata_Hotel.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/rajarata-hotel-anuradhapura-40-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaya-beach-pasikuda-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaya Beach - Pasikuda",
-   "discount": "Up to 38% off",
-   "description": "Up to 38% off at Amaya Beach - Pasikuda with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to January 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/10/Amaya-Beach.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaya-beach-pasikuda-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "peoples-oak-ray-regency-kandy-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Regency - Kandy",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Regency - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Regency.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-regency-kandy-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-serene-garden-kandy-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Serene Garden - Kandy",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Serene Garden - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/04/Oak-Ray-Serene-Garden.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-serene-garden-kandy-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-senani-hotel-kandy-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Senani Hotel - Kandy",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Senani Hotel - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/10/Senani-Hotel.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/senani-hotel-kandy-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-summer-hill-breeze-nuwara-eliya-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Summer Hill Breeze - Nuwara Eliya",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Summer Hill Breeze - Nuwara Eliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Summer_Hill_Breeze.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-summer-hill-breeze-nuwara-eliya-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-heritage-kandy-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Heritage - Kandy",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Heritage - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Oak-Ray-Heritage.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-heritage-kandy-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-pelwehera-village-resort-dambulla-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Pelwehera Village Resort - Dambulla",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Pelwehera Village Resort - Dambulla with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Pelwehera_Cillage_Resort.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/pelwehera-village-resort-dambulla-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-fresco-water-villa-sigiriya-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Fresco Water Villa - Sigiriya",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Fresco Water Villa - Sigiriya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Fresco_Water_Villa.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/fresco-water-villa-sigiriya-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaya-hills-kandy-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaya Hills - Kandy",
-   "discount": "Up to 38% off",
-   "description": "Up to 38% off at Amaya Hills - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to January 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/10/Amaya-Hills.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaya-hills-kandy-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "peoples-oak-ray-elephant-lake-habarana-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Elephant Lake - Habarana",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Elephant Lake - Habarana with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Elephant_Lake.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-elephant-lake-habarana-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-tea-bush-ramboda-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Tea Bush - Ramboda",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Tea Bush - Ramboda with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Tea_Bush.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-tea-bush-ramboda-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-wild-yala-thissamaramaya-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Wild Yala - Thissamaharama",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Wild Yala - Thissamaharama with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Wild_Yala.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-wild-yala-thissamaramaya-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-ella-gap-ella-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Ella Gap - Ella",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Ella Gap - Ella with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Ella_Gap.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-ella-gap-ella-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-la-ella-breeze-ella-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray La Ella Breeze- Ella",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray La Ella Breeze- Ella with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/La-Ella-Breeze.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-la-ella-breeze-ella-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-rain-tree-by-oak-ray-thissamaramaya-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Rain Tree by Oak Ray - Thissamaharama",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Rain Tree by Oak Ray - Thissamaharama with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/11/Rain-Tree-by-Oak-Ray.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/rain-tree-by-oak-ray-thissamaramaya-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-oak-ray-misty-hills-nuwara-eliya-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Misty Hills - Nuwara Eliya",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Oak Ray Misty Hills - Nuwara Eliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Misty-Hills.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-misty-hills-nuwara-eliya-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-liyya-water-villa-dambulla-up-to-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Liyya Water Villa - Dambulla",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Liyya Water Villa - Dambulla with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Liyya-Water-Villa.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/liyya-water-villa-dambulla-up-to-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-amaya-lake-dambulla-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaya Lake - Dambulla",
-   "discount": "Up to 32% off",
-   "description": "Up to 32% off at Amaya Lake - Dambulla with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to January 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/10/Amaya-Lake.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaya-lake-dambulla-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "peoples-oak-ray-sky-terrace-up-to-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oak Ray Sky Terrace - Kandy",
-   "discount": "Up to 35% off off",
-   "description": "Up to 35% off off at Oak Ray Sky Terrace - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till April 30, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/03/Oak_Ray_Sky_Terrace.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-sky-terrace-up-to-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-anantaya-resort-spa-pasikudah-up-to-60-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Anantaya Resort & Spa - Pasikudah",
-   "discount": "Up to 40% off",
-   "description": "Up to 40% off at Anantaya Resort & Spa - Pasikudah with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/09/Anantaya_Pasikudah.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/anantaya-resort-spa-pasikudah-up-to-60-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-anantaya-resort-spa-chilaw-up-to-60-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Anantaya Resort & Spa - Chilaw",
-   "discount": "Up to 40% off",
-   "description": "Up to 40% off at Anantaya Resort & Spa - Chilaw with Peoples Bank credit & debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/08/Anantaya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/anantaya-resort-spa-chilaw-up-to-60-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tribe-yala-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Tribe Yala",
-   "discount": "",
-   "description": "Tribe Yala with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till January 31, 2027 (Not valid during 20th December to 10th January 2027)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/03/tribe-yala.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tribe-yala-credit/",
-   "updated_at": "",
-   "end_date": "2027-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-kalus-hideaway-udawalawa-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Kalu’s Hideaway Udawalawa",
-   "discount": "",
-   "description": "Kalu’s Hideaway Udawalawa with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till January 31, 2027 (Not valid during 20th December to 10th January 2027)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Kalus_Hideaway.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/kalus-hideaway-udawalawa-credit/",
-   "updated_at": "",
-   "end_date": "2027-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-the-other-corner-habarana-credit",
-   "bank": "Peoples Bank",
-   "merchant": "The Other Corner Habarana",
-   "discount": "",
-   "description": "The Other Corner Habarana with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till January 31, 2027 (Not valid during 20th December to 10th January 2027)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/The-Other-Corner-Galaha.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/the-other-corner-habarana-credit/",
-   "updated_at": "",
-   "end_date": "2027-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-earls-regent-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Earl’s Regent Hotel - Kandy",
-   "discount": "25% off",
-   "description": "25% off at Earl’s Regent Hotel - Kandy with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 15, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/08/earls_regent.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/earls-regent-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-elephas-resort-20-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Elephas - Sigiriya",
-   "discount": "25% off",
-   "description": "25% off at Elephas - Sigiriya with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 30, 2026 (Blackout Dates: 24th December)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/05/Elephas.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/elephas-resort-20-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-south-lake-resort-koggala-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "South Lake Resort - Koggala",
-   "discount": "20% off",
-   "description": "20% off at South Lake Resort - Koggala with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/The-South-Lake.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/south-lake-resort-koggala-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-the-south-beach-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "The South Beach",
-   "discount": "20% off",
-   "description": "20% off at The South Beach with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/South-Beach.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/the-south-beach-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-villa-indrasiriya-ahangama-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Villa Indrasiriya - Ahangama",
-   "discount": "20% off",
-   "description": "20% off at Villa Indrasiriya - Ahangama with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/indrasiriya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/villa-indrasiriya-ahangama-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sathmin-villa-ahangama-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Sathmin Villa - Ahangama",
-   "discount": "20% off",
-   "description": "20% off at Sathmin Villa - Ahangama with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/sathmin.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sathmin-villa-ahangama-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-cottage-42-nuwara-eliya-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Cottage 42 - Nuwara Eliya",
-   "discount": "20% off",
-   "description": "20% off at Cottage 42 - Nuwara Eliya with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Cottage_42.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/cottage-42-nuwara-eliya-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-gedara-villa-kalutara-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Gedara Villa - Kalutara",
-   "discount": "20% off",
-   "description": "20% off at Gedara Villa - Kalutara with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/gedara.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/gedara-villa-kalutara-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-birds-park-hotel-polgahawela-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Birds Park Hotel - Polgahawela",
-   "discount": "20% off",
-   "description": "20% off at Birds Park Hotel - Polgahawela with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/12/Birds_Park.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/birds-park-hotel-polgahawela-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-villa-wijesiriya-ahangama-25-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Villa Wijesiriya- Ahangama",
-   "discount": "20% off",
-   "description": "20% off at Villa Wijesiriya- Ahangama with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/09/Villa-Wijesiriya.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/villa-wijesiriya-ahangama-25-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-sigiriya-kingdom-resort-dambulla-10-off-credit-2",
-   "bank": "Peoples Bank",
-   "merchant": "Sigiriya Kingdom Resort - Dambulla",
-   "discount": "10% off",
-   "description": "10% off at Sigiriya Kingdom Resort - Dambulla with Peoples Bank debit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/09/Sigiriya-Kingdom-new-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sigiriya-kingdom-resort-dambulla-10-off-credit-2/",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -53939,6 +53848,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "dfcc-www-vantage-lk",
+   "bank": "DFCC",
+   "merchant": "www.vantage.lk",
+   "discount": "20%",
+   "description": "20% Savings at www.vantage.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "15th to 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b0110830-4995-4d6f-b917-6e41af4886b4/image2.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-vantage-lk",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "dfcc-06-and-12-months-0-easy-payment-plans-on-hospital-payments-over-rs-25-000-with-dfcc-and-standard-chartered-credit-cards",
    "bank": "DFCC",
    "merchant": "06 & 12 Months 0% Easy Payment Plans on Hospital payments ov",
@@ -54197,7 +54126,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4e3b0769-b09f-4968-b1b7-8c3691660db2/NewZIElogo.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d6fb2b0d-ea44-489b-8491-df63c35d1e2e/ZieFashion.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/zie-fashion",
    "updated_at": "",
    "end_date": "2026-12-25",
@@ -54377,7 +54306,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3dba3052-4012-488a-9794-dbcdeec66971/Nithijaya-Saree-Logo-Banner-400-X-225.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/99e86ee7-7c70-44e9-bacd-9c93db64839e/NithijayaSaree.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/nithijaya-saree-2",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -54397,7 +54326,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3dba3052-4012-488a-9794-dbcdeec66971/Queen-Nithijaya-Logo-Banners-760-X-600.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/062fda72-b92a-41e1-9a0b-487c6b8ddd06/Queennititjayasaree.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/queen-nithijaya-saree",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -56784,6 +56713,126 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "dfcc-ama-dresspoint",
+   "bank": "DFCC",
+   "merchant": "AMA DressPoint",
+   "discount": "10%",
+   "description": "10% Savings at AMA DressPoint. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "23rd & 24th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ed9c277d-e82f-400d-b5a9-3272d4002652/AmaDressPoint.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ama-dresspoint",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dfcc-chenara-dodge",
+   "bank": "DFCC",
+   "merchant": "Chenara Dodge outlets",
+   "discount": "15%",
+   "description": "15% Savings at Chenara Dodge outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "16th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/aa93d057-52d6-4141-b597-da554827f345/chenaradodge.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/chenara-dodge",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dfcc-front-line-clothing",
+   "bank": "DFCC",
+   "merchant": "Front Line Clothing",
+   "discount": "15%",
+   "description": "15% Savings at Front Line Clothing. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "13th & 16th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2e5b3eca-cc18-4056-8e2a-7755632fb035/Frontlinelogo1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/front-line-clothing",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dfcc-the-factory-outlet",
+   "bank": "DFCC",
+   "merchant": "The Factory Outlet for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at The Factory Outlet for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c7867352-f132-49cb-84ac-43e26eee7167/TFO.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-factory-outlet",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dfcc-zigzag",
+   "bank": "DFCC",
+   "merchant": "Zigzag outlets and www.zigzag.lk. for bills above Rs. 5,000/-",
+   "discount": "25%",
+   "description": "25% Savings at Zigzag outlets and www.zigzag.lk. for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "04th to 06th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a7c1e9e5-f038-4cbc-9017-65ee4b66b5a0/zigzag.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/zigzag",
+   "updated_at": "",
+   "end_date": "2026-12-06",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "dfcc-selyn",
+   "bank": "DFCC",
+   "merchant": "Selyn outlets for bills above Rs. 25,000/-",
+   "discount": "Up to 20%",
+   "description": "Up to 20% Savings at Selyn outlets for bills above Rs. 25,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th and 23rd & 24th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9bc126ad-3ed0-4cdb-aa18-8d66ee1712d8/Selyn.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/selyn",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "dfcc-radisson-blu-resort-galle-2461",
    "bank": "DFCC",
    "merchant": "Radisson Blu Resort Galle",
@@ -58943,9 +58992,9 @@
   {
    "id": "dfcc-aminra-jewellers",
    "bank": "DFCC",
-   "merchant": "Up to 40% Savings and 12 & 24 Months 0% Easy Payment Plans w",
-   "discount": "Up to 40%",
-   "description": "Up to 40% Savings and 12 & 24 Months 0% Easy Payment Plans with DFCC Credit Cards.",
+   "merchant": "Up to 45% Savings and 12 & 24 Months 0% Easy Payment Plans w",
+   "discount": "Up to 45%",
+   "description": "Up to 45% Savings and 12 & 24 Months 0% Easy Payment Plans with DFCC Credit Cards. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Jewellery",
    "city": "",
    "period": "Valid until 31st December 2026",
