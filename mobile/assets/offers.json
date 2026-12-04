@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:10:22Z",
- "offer_count": 3259,
+ "generated_at": "2026-12-04T01:07:52Z",
+ "offer_count": 3258,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -1550,6 +1550,29 @@
    "first_seen": ""
   },
   {
+   "id": "sampath-3856",
+   "bank": "Sampath Bank",
+   "merchant": "ODEL and Softlogic Brand Stores",
+   "discount": "30% Discount",
+   "description": "Offer 01 30% discount on total bill at below listed brand outlets and www.Odel.lk for all Sampath Mastercard & Visa Credit Cardholders. (ODEL,Cotton Collection - Col 02 / Col 07,COCO - Col 02 / Col 07,ODEL Brands Outlet Store - Kohuwala,ODEL Sports - Havelock City Mall,Luv SL,Levi’s - OGF Mall, Havelock City Mall,Tommy Hilfiger - OGF Mall,Calvin Klein - OGF Mall,Armani Exchange - OGF Mall,Mango - OGF Mall,Charles & Keith - OGF Mall,Adidas - OGF Mall,Arrow - ODEL OGF Mall,Samsonite - Havelock City Mall,Giordano - ODEL OGF Mall,US Polo - ODEL OGF Mall) Offer 02 10% discount on below listed brand outlets and www.Odel.lk for all Sampath Debit Cardholders. (ODEL,Cotton Collection - Col 02 / Col 07,COCO - Col 02 / Col 07,ODEL Brands Outlet Store - Kohuwala,ODEL Sports - Havelock City Mall,Luv SL,Levi’s - OGF Mall, Havelock City Mall,Tommy Hilfiger - OGF Mall,Calvin Klein - OGF Mall,Armani Exchange - OGF Mall,Mango - OGF Mall,Charles & Keith - OGF Mall,Adidas - OGF Mall,Arrow - ODEL OGF Mall,Samsonite - Havelock City Mall,Giordano - ODEL OGF Mall,US Polo - ODEL OGF Mall)",
+   "category": "Fashion",
+   "city": "",
+   "period": "2026-12-03 to 2026-12-06",
+   "card_types": [
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Discount will be applicable only up to a maximum bill value of Rs.100,000/- per cardholder during the promotional period.",
+   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit Cardholders & Debit Cardholders. (excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card & Debit Card. 3. Discount will be applicable only up to a maximum bill value of Rs.100,000/- per cardholder during the promotional period. 4. Offer will not applicable for gift voucher purchases and already discounted items. 5. Offer(s) cannot be combined with any other existing offers. 6. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 7. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 8. The general terms & conditions of Sampath Bank & ODEL PLC shall apply. 9. In the event of any dispute, the decision of the Bank shall be final. 10. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_2bd3740437_9cfef34097_071d28ea26",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-03T15:07:28.000Z",
+   "end_date": "2026-12-06",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "sampath-3832",
    "bank": "Sampath Bank",
    "merchant": "Cool Planet, Nick Nack, exbit, moonstone outlets & www.coolplanet.lk",
@@ -2776,6 +2799,24 @@
    "first_seen": ""
   },
   {
+   "id": "sampath-3820",
+   "bank": "Sampath Bank",
+   "merchant": "Emperor’s Wok - Hilton Colombo",
+   "discount": "Enjoy 25% Discount",
+   "description": "Enjoy 25% Discount on dine in at Emperor’s Wok - Hilton Colombo",
+   "category": "Dining",
+   "city": "",
+   "period": "2026-12-01 to 2026-12-30",
+   "card_types": [],
+   "details": "Enjoy 25% Discount on dine in at Emperor’s Wok - Hilton Colombo for all Sampath Bank Visa Infinite Metal, Visa Infinite, COYLE Mastercard World Metal, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
+   "terms": "1. This offer is valid only for all Sampath Bank Visa Infinite Metal, Visa Infinite, COYLE Mastercard World Metal, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers. 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Bank Visa Infinite Metal, Visa Infinite, COYLE Mastercard World Metal, Visa Signature, Mastercard World credit card or Sampath Bank American Express® Platinum Ultramiles credit card. 3. Prior reservations must be made. 4. Blackout dates apply. The offer is not valid on 24 December, 25 December, and 31 December. 5. Offer valid only for Dine-in and applicable to Food & non-alcoholic beverages only. 6. Offer not valid on alcoholic beverages or tobacco products. 7. Offers are not valid for corporate events/functions. 8. Offers cannot be combined with any other existing offers. 9. Offer valid only for one transaction per cardholder per day. Bill splitting is not permitted. One bill per table. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. Spending made under the above promotion will not qualify for the accumulation of Ultra Rewards Loyalty points. 12. The general terms & conditions of Sampath Bank PLC & Hotel Developers Lanka d/b/a Hilton Colombo shall apply. 13. In the event of any dispute, the decision of the Bank shall be final. 14. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_350781bc00_08082da953_53526c43a3",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-03T15:06:20.000Z",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "sampath-3822",
    "bank": "Sampath Bank",
    "merchant": "Maalu By Fresh Harvest",
@@ -2809,24 +2850,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-12-01T13:40:48.000Z",
    "end_date": "2026-12-19",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "sampath-3820",
-   "bank": "Sampath Bank",
-   "merchant": "Emperor’s Wok - Hilton Colombo",
-   "discount": "Enjoy 25% Discount",
-   "description": "Enjoy 25% Discount on dine in at Emperor’s Wok - Hilton Colombo",
-   "category": "Dining",
-   "city": "",
-   "period": "2026-12-01 to 2026-12-30",
-   "card_types": [],
-   "details": "Enjoy 25% Discount on dine in at Emperor’s Wok - Hilton Colombo for all Sampath Bank Visa Infinite Metal, Visa Infinite, COYLE Mastercard World Metal, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers",
-   "terms": "1. This offer is valid only for all Sampath Bank Visa Infinite Metal, Visa Infinite, COYLE Mastercard World Metal, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers. 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Bank Visa Infinite Metal, Visa Infinite, COYLE Mastercard World Metal, Visa Signature, Mastercard World credit card or Sampath Bank American Express® Platinum Ultramiles credit card. 3. Prior reservations must be made. 4. Offer applicable up to a maximum bill value Rs.50,000/- per cardholder per day. 5. Offer valid only for Dine-in and applicable to Food & non-alcoholic beverages only. 6. Offer not valid on alcoholic beverages or tobacco products. 7. Offers are not valid for corporate events/functions. 8. Offers cannot be combined with any other existing offers. 9. Offer valid only for one transaction per cardholder per day. Bill splitting is not permitted. One bill per table. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. Spending made under the above promotion will not qualify for the accumulation of Ultra Rewards Loyalty points. 12. The general terms & conditions of Sampath Bank PLC & Hotel Developers Lanka d/b/a Hilton Colombo shall apply. 13. In the event of any dispute, the decision of the Bank shall be final. 14. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_350781bc00_08082da953_53526c43a3",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-01T13:40:38.000Z",
-   "end_date": "2026-12-30",
    "first_seen": "2026-12-01"
   },
   {
@@ -31501,24 +31524,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-kingsman-perennial-1_",
-   "bank": "Seylan Bank",
-   "merchant": "Kingsman Perennial",
-   "discount": "20% off",
-   "description": "Enjoy upto 20% off with your Seylan Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-11-14 to 2026-12-04",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/KINGSMAN.jpg",
-   "source_url": "https://www.seylan.lk/kingsman-perennial-1_",
-   "updated_at": "",
-   "end_date": "2026-12-04",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-mangala-tex-1",
    "bank": "Seylan Bank",
    "merchant": "MANGALA TEX",
@@ -45405,27 +45410,6 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/122",
    "updated_at": "",
    "end_date": "2026-12-20",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ndb-229",
-   "bank": "NDB",
-   "merchant": "Joey Clothing",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "1st - 3rd December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/fe0e7154-4fff-43db-9417-74e3b12d7fc0_whatsapp-image-2024-11-20-at-10.23.49-am-(4).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/229",
-   "updated_at": "",
-   "end_date": "2026-12-03",
    "first_seen": "2026-11-27"
   },
   {
