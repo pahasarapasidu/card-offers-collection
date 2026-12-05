@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:56:58Z",
+ "generated_at": "2026-12-05T07:45:00Z",
  "offer_count": 3312,
  "banks": [
   "BOC",
@@ -56918,6 +56918,26 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-the-emperor-s-den",
+   "bank": "DFCC",
+   "merchant": "Emperor's Den - Colombo 03 for bills above Rs. 5,000/-",
+   "discount": "15%",
+   "description": "15% Savings on dine-in at Emperor's Den - Colombo 03 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ea9d983a-7f76-4b74-a1b0-0699aff11d43/TheEmperorsDen-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-emperor-s-den",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-cafe-kinross",
    "bank": "DFCC",
    "merchant": "Cafe Kinross for bills above Rs. 2,500/-",
@@ -56973,27 +56993,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c3d15766-d243-4f8e-9c9d-915a69c90a5e/Image3.jpg",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/allstar-sports-lounge",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-the-emperor-s-den-2",
-   "bank": "DFCC",
-   "merchant": "The Emperor's Den with DFCC Mastercard Credit Cards",
-   "discount": "10%",
-   "description": "10% Savings dine-in at The Emperor's Den with DFCC Mastercard Credit Cards.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid till 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a09a7fd5-92ec-4ded-9a4b-3f200eff9f39/TheEmperorsDen-Logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-emperor-s-den-2",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -57589,6 +57588,27 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-the-emperor-s-den-2",
+   "bank": "DFCC",
+   "merchant": "The Emperor's Den with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at The Emperor's Den with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a09a7fd5-92ec-4ded-9a4b-3f200eff9f39/TheEmperorsDen-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-emperor-s-den-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-the-love-bar-at-flamingo-house",
    "bank": "DFCC",
    "merchant": "The Love Bar Flamingo House",
@@ -57830,26 +57850,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/eff71cb4-ea30-478a-91f1-0f24ec4c4865/FortYardCafebyYara-Logo1.jpg",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/fortyard-cafe-by-yara-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-the-emperor-s-den",
-   "bank": "DFCC",
-   "merchant": "Emperor's Den - Colombo 03 for bills above Rs. 3,000/-",
-   "discount": "15%",
-   "description": "15% Savings on dine-in at Emperor's Den - Colombo 03 for bills above Rs. 3,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "15th November to 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ea9d983a-7f76-4b74-a1b0-0699aff11d43/TheEmperorsDen-Logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-emperor-s-den",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
