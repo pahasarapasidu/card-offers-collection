@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T07:45:00Z",
- "offer_count": 3312,
+ "generated_at": "2026-12-05T20:36:08Z",
+ "offer_count": 3289,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -17755,27 +17755,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "hnb-4660",
-   "bank": "HNB",
-   "merchant": "The Skinfinity Aesthetic Medical and Health Care (Pvt) Ltd",
-   "discount": "15% off",
-   "description": "15% off on selected treatments at The Skinfinity Medical Aesthetics & Wellness Clinic",
-   "category": "Health",
-   "city": "",
-   "period": "Valid Until 2026-12-05",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Skinfinity%20Aesthetic%20Medical%20and%20Health%20Care%20%28Pvt%29%20Ltd/TheSkinfinityAestheticMedicalandHealthCare%28Pvt%29Ltd.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4660",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "hnb-4730",
    "bank": "HNB",
    "merchant": "Luminex Bookshop",
@@ -18217,46 +18196,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4496",
-   "bank": "HNB",
-   "merchant": "Nisaco Mall",
-   "discount": "20% off",
-   "description": "20% off at Nisaco Mall Fashion Partners",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-05",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/nisaco-mall-new.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4496",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4505",
-   "bank": "HNB",
-   "merchant": "Nisaco Mall",
-   "discount": "5% off",
-   "description": "7.5% off at Nisaco Mall Fashion Partners",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-05",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/nisaco-mall-new.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4505",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "hnb-4497",
    "bank": "HNB",
    "merchant": "Athena",
@@ -18318,46 +18257,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "hnb-4595",
-   "bank": "HNB",
-   "merchant": "RV Fashion",
-   "discount": "20% off",
-   "description": "20% off at RV Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-04 & 2026-12-05",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/RV%20Fashion/RVFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4595",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4596",
-   "bank": "HNB",
-   "merchant": "RV Fashion",
-   "discount": "10% off",
-   "description": "10% off at RV Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-04 & 2026-12-05",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/RV%20Fashion/RVFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4596",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "hnb-4597",
    "bank": "HNB",
    "merchant": "Jia Moda",
@@ -18376,46 +18275,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4597",
    "updated_at": "",
    "end_date": "2026-12-26",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4601",
-   "bank": "HNB",
-   "merchant": "www.amante.lk",
-   "discount": "25% off",
-   "description": "25% off at www.amante.lk",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-04 & 2026-12-05",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/www.amante.lk/www.amante.lk.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4601",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4602",
-   "bank": "HNB",
-   "merchant": "www.amante.lk",
-   "discount": "10% off",
-   "description": "10% off at www.amante.lk",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-04 & 2026-12-05",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/www.amante.lk/www.amante.lk.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4602",
-   "updated_at": "",
-   "end_date": "2026-12-05",
    "first_seen": "2026-11-28"
   },
   {
@@ -20071,46 +19930,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4576",
-   "bank": "HNB",
-   "merchant": "Fashion Bug",
-   "discount": "10% off",
-   "description": "10% off only at Fashion Bug Peradeniya branch",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-05",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/fashion-bug.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4576",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "hnb-4577",
-   "bank": "HNB",
-   "merchant": "Fashion Bug",
-   "discount": "20% off",
-   "description": "20% off only at Fashion Bug Peradeniya branch",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-05",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/fashion-bug.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4577",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "hnb-4599",
@@ -30032,110 +29851,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-jetwing-collection-Premier-offer-1",
-   "bank": "Seylan Bank",
-   "merchant": "Jetwing Collection – Premier Cards Offer",
-   "discount": "up to 40% Off",
-   "description": "Enjoy up to 40% Off with your Seylan Premier Credit Card....",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-01 to 2026-12-09",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1772797986_69aac02208c6b_New-Project-(25).jpg",
-   "source_url": "https://www.seylan.lk/jetwing-collection-Premier-offer-1",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "seylan-kyla-co-1",
-   "bank": "Seylan Bank",
-   "merchant": "KYLA & CO",
-   "discount": "20% OFF",
-   "description": "20% OFF FOR SEYLAN CREDIT & 10% OFF FOR DEBIT CARDS...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-04 to 2026-12-11",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1795588000_6b067fa00142b_New-Project---2026-11-25T115302.953.jpg",
-   "source_url": "https://www.seylan.lk/kyla-co-1",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "seylan-the-kids-warehouse",
-   "bank": "Seylan Bank",
-   "merchant": "The Kids Warehouse",
-   "discount": "Up to 20% off",
-   "description": "Up to 20% off on total bill for Credit Cards, 10% off on total bill for Debit Cards...",
-   "category": "Shopping",
-   "city": "",
-   "period": "2026-12-12 to 2026-12-13",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/OZthI8iIQ9y5hHBTcQzQfSbcFfok__KIDS%20WAREHOUSE.jpg",
-   "source_url": "https://www.seylan.lk/promotions/cards/kiddies/the-kids-warehouse",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-the-factory-hub",
-   "bank": "Seylan Bank",
-   "merchant": "THE FACTORY HUB",
-   "discount": "Up to 25% off",
-   "description": "Up to 25% off on total bill for Credit Cards & Debit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-11 to 2026-12-13",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/Factory-Hub.jpg",
-   "source_url": "https://www.seylan.lk/promotions/cards/style/the-factory-hub",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-chenara-dodge-1_",
-   "bank": "Seylan Bank",
-   "merchant": "CHENARA DODGE",
-   "discount": "15%",
-   "description": "15% for Credit Cards and Debit Cards on total bill....",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-12 to 2026-12-13",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/CHENARA-DODGE.jpg",
-   "source_url": "https://www.seylan.lk/chenara-dodge-1_",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-tropic-of-linen-1",
    "bank": "Seylan Bank",
    "merchant": "TROPIC OF LINEN",
@@ -32528,84 +32243,6 @@
    "source_url": "https://www.seylan.lk/oak-ray-hotels-resorts-1",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-tofo-1",
-   "bank": "Seylan Bank",
-   "merchant": "TOFO",
-   "discount": "20% off",
-   "description": "20% off on Credit and 15% off on Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-01 to 2026-12-06",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/TOFO.jpg",
-   "source_url": "https://www.seylan.lk/tofo-1",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-d-blaq-1",
-   "bank": "Seylan Bank",
-   "merchant": "D BLAQ",
-   "discount": "Up to 15% off",
-   "description": "Up to 15% off with your Seylan Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-04 to 2026-12-06",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1771472382_699685fe3ff87_New-Project-(11).jpg",
-   "source_url": "https://www.seylan.lk/d-blaq-1",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-joey-1",
-   "bank": "Seylan Bank",
-   "merchant": "JOEY",
-   "discount": "20% off",
-   "description": "20% off for Seylan Credit Cards & 10% Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-04 to 2026-12-06",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/joey.jpg",
-   "source_url": "https://www.seylan.lk/joey-1",
-   "updated_at": "",
-   "end_date": "2026-12-06",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-scentson-1",
-   "bank": "Seylan Bank",
-   "merchant": "ScentsOn",
-   "discount": "UP TO 20% OFF",
-   "description": "UP TO 20% OFF WITH YOUR SEYLAN CARDS...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-02 to 2026-12-06",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1759403563_68de5e2b13414_scents-on.jpg",
-   "source_url": "https://www.seylan.lk/scentson-1",
-   "updated_at": "",
-   "end_date": "2026-12-06",
    "first_seen": ""
   },
   {
@@ -37713,24 +37350,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-savings-33",
-   "bank": "Nations Trust",
-   "merchant": "Thilakma City",
-   "discount": "20% Savings",
-   "description": "20% Savings at Thilakma City",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 5 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3369/New-Project-(43).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-33",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-25-savings-17",
    "bank": "Nations Trust",
    "merchant": "Cool Planet",
@@ -40519,24 +40138,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-25-savings-12",
-   "bank": "Nations Trust",
-   "merchant": "EKHO Hotels & Resorts",
-   "discount": "Up to 25% savings",
-   "description": "Up to 25% savings at EKHO Hotels & Resorts",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid from 3 to 5 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4173/New-Project-(44).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-12",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-20-off-with-mastercard-credit-cards-52",
@@ -51420,46 +51021,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-urban-trendz-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Urban Trendz",
-   "discount": "25% off",
-   "description": "25% off at Urban Trendz with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 1, 2026 to December 5, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/07/Urbantrendz.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/urban-trendz-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-united-colors-of-benetton-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "United Colors of Benetton",
-   "discount": "25% off",
-   "description": "25% off at United Colors of Benetton with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 1, 2026 to December 5, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/03/United_Colors.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/united-colors-of-benetton-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-05",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-hemara-rich-look-galle-20-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Hemara Rich Look - Galle",
@@ -59492,6 +59053,26 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-amante",
+   "bank": "DFCC",
+   "merchant": "Amante outlets",
+   "discount": "25%",
+   "description": "25% Savings at Amante outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "07th & 08th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fc910dd8-f149-434c-a30c-7031cbaad9c2/Amante.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/amante",
+   "updated_at": "",
+   "end_date": "2026-12-08",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-spring-and-summer-2493",
    "bank": "DFCC",
    "merchant": "Spring & Summer",
@@ -59529,27 +59110,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1ff3ae16-b628-43e9-a395-7ccbb0a873b7/Fusionfourteen.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/fusion-forteen",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-amante-3",
-   "bank": "DFCC",
-   "merchant": "Amante",
-   "discount": "25%",
-   "description": "25% Savings for bills above Rs. 15,000/- at Amante. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/422db7cd-6246-4998-ba36-4d7bcee7e023/Amante.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/amante-3",
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": ""
@@ -59834,26 +59394,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/nadiyas-textile",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-amante",
-   "bank": "DFCC",
-   "merchant": "Amante outlets",
-   "discount": "25%",
-   "description": "25% Savings at Amante outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "07th & 08th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fc910dd8-f149-434c-a30c-7031cbaad9c2/Amante.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/amante",
-   "updated_at": "",
-   "end_date": "2026-12-08",
    "first_seen": ""
   },
   {
@@ -61757,23 +61297,24 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "dfcc-exclusive-lines",
+   "id": "dfcc-amante-3",
    "bank": "DFCC",
-   "merchant": "Exclusive Lines",
-   "discount": "15%",
-   "description": "15% Savings at Exclusive Lines. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Amante",
+   "discount": "25%",
+   "description": "25% Savings for bills above Rs. 15,000/- at Amante. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "04th & 05th December 2026",
+   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
    "card_types": [
-    "credit"
+    "credit",
+    "visa"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/97a24c5b-0f8f-449d-aa5f-618274acf76a/ELLOGO-Whitebg.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/exclusive-lines",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/422db7cd-6246-4998-ba36-4d7bcee7e023/Amante.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/amante-3",
    "updated_at": "",
-   "end_date": "2026-12-05",
+   "end_date": "2027-01-31",
    "first_seen": ""
   },
   {
