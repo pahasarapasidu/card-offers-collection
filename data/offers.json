@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T08:08:02Z",
- "offer_count": 3273,
+ "generated_at": "2026-12-08T02:08:04Z",
+ "offer_count": 3283,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -13,6 +13,144 @@
   "Seylan Bank"
  ],
  "offers": [
+  {
+   "id": "sampath-3880",
+   "bank": "Sampath Bank",
+   "merchant": "24 Months 0% interest Extended Settlement Plan for Any One transaction",
+   "discount": "24 Months 0% interest Extended Settlement Plan for Any One transaction",
+   "description": "Offer : 24 Months 0% Interest Extended Settlement Plan on Any One transaction for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "",
+   "period": "2026-12-07 to 2026-12-20",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "The offer is valid for transactions performed between 12th to 20th December 2026. Only One transaction will be eligible to be converted under this offer per cardholder. This offer is valid for transactions over Rs.100,000/- and maximum value per transaction shall be Rs. 1,000,000/-. Transactions shall not be combined when converting to instalments. The offer is not applicable to the following types of transactions: Cash Advances, Casino transactions, Quasi‑Cash transactions, Fuel purchases, Capital Purchases, Leasing Payments or Liquor Purchases.",
+   "terms": "1. This offer is valid only for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Credit Card. 3. The offer is valid for transactions performed between 12th to 20th December 2026. 4. The minimum transaction value shall be LKR 100,000/- and maximum value per trasnaction shall be LKR 1,000,000/-. 5. Only One transactions will be eligible to be converted under this offer per cardholder. 6. Transactions shall not be combined when converting to instalments. 7. The offer is not applicable to the following types of transactions: Cash Advances, Casino transactions, Quasi‑Cash transactions, Fuel purchases, Capital Purchases, Leasing Payments or Liquor Purchases. 8. Cardholder should contact the Bank Customer Care Centre via 0112300604 within 15 days from the transaction date to convert the transaction in to 24 months extended settlement plan after making the payment direct at the partner location. 9. Until the customer request is received and the transaction is converted by the Bank, any interest already charged on account of the transaction will not be reversed. 10. Offer cannot be combined with any other existing offers. 11. All instalment amounts paid are non – refundable and each instalment period of the payment plan as approved by the Bank may not be varied. 12. Once submitted, the details of the instalment plan requested above cannot be changed and part acceleration is not allowed. 13. The Bank accepts no responsibility in any way for any goods / services purchased and any dispute relating to same should be resolved by the Cardholder directly with the merchant and any claim by the Cardholder against the merchant will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partners shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. Terms & Conditions appearing on the application for the Extended Settlement Plan (ESP) for Sampath Credit Cardholders and Standard Credit Card Terms & Conditions shall apply. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_1ea11251ba_b74b0724ff_ebb1082b12",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:26:41.000Z",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sampath-3870",
+   "bank": "Sampath Bank",
+   "merchant": "The Blue Water Hotel and Spa",
+   "discount": "15% Discount",
+   "description": "15% Discount on double & triple room bookings on bed & breakfast, half board & full board basis stays at The Blue Water Hotel and Spa, Wadduwa for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Wadduwa",
+   "period": "2026-12-04 to 2027-01-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st January 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards) 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card or Sampath Bank American Express® Platinum Ultramiles Credit Card 3. All bookings to be made only by way of online reservations. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. Blackout days may apply. 6. Cardholder must be present at the duration of booked stay period for the offer to be valid. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements 10. The offer is not valid for corporate events / functions 11. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 12. The offer cannot be combined with any other existing offer. 13. The offer will be valid on local standard room rates and will not apply on any special promotional rate 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. The general Terms & Conditions of Sampath Bank and Partner shall apply. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offe 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_9e13e70d4c_7baf8608e9_09c3c60a43",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:23:07.000Z",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sampath-3869",
+   "bank": "Sampath Bank",
+   "merchant": "Water Garden",
+   "discount": "20% Discount",
+   "description": "20% Discount on double & triple room bookings on bed & breakfast, half board & full board basis stays at Water Garden, Sigiriya for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Sigiriya",
+   "period": "2026-12-04 to 2027-01-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st January 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made only by way of online reservations. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. The offer will not be applicable for reservations made through any other platforms. 7. Blackout dates may apply 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 12. The offer cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 15. The general Terms & Conditions of Sampath Bank and Partner shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_bfd27e10cd_9d70f0abab_39523d7341",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:22:59.000Z",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sampath-3868",
+   "bank": "Sampath Bank",
+   "merchant": "Glenross Living",
+   "discount": "30% Discount",
+   "description": "30% Discount on double & triple room bookings on bed & breakfast, half board & full board basis stays at Glenross Living, Kalutara for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Kalutara",
+   "period": "2026-12-04 to 2027-01-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st January 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made only by way of online reservations. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. Blackout dates may apply. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 12. The offer cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 15. The general Terms & Conditions of Sampath Bank and Partner shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_cd565b77ff_819a6cafd4_b3354e0713",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:22:49.000Z",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sampath-3859",
+   "bank": "Sampath Bank",
+   "merchant": "VerdEra Wild - Wilpattu",
+   "discount": "20% Discount",
+   "description": "20% Discount on double & triple room bookings on bead and breakfast, half board and full board basis stays at VerdEra Wild, Wilpattu for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Wilpattu",
+   "period": "2026-12-02 to 2027-03-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st March 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit/Debit Card or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made by way of making a call or Whatsapp to central reservation. 4. This offer is non-refundable. 5. Blackout dates may apply during the promotion period. 6. Cardholder must be present at the duration of booked stay period for the offer to be valid. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The partner hotel may restrict certain services/facilities as per the health guidelines and protocols. 11. The offer is not valid for corporate events / functions. 12. The offer cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with hotel and any claim by the Cardholder against hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 15. The general Terms & Conditions of Sampath Bank and Partner hotel shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_2a9f906628_5e24d81be0_ef1112ecae",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:18:11.000Z",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "sampath-3862",
+   "bank": "Sampath Bank",
+   "merchant": "Bandarawela Hotel",
+   "discount": "20% Discount",
+   "description": "20% Discount on double & triple room bookings on Room only & bed and breakfast basis stays at Bandarawela Hotel, Bandarawela for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "",
+   "period": "2026-12-02 to 2027-04-30",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period : Valid till 30th April 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Blackout dates may apply 5. Offer is non-refundable and non-transferable. 6. Offer is valid only on Room only and bed and breakfast basis. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. The offer will not be applicable for reservations made through any other platforms. 9. Reservations will be confirmed subject to availability. 10. Discount will not be applicable on upgrades, extras and supplements. 11. The offer is not valid for corporate events / functions. 12. The offer cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with hotel and any claim by the Cardholder against hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 15. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_5da85c0af8_b9ef8e7126_734e580e56",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:19:19.000Z",
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-08"
+  },
   {
    "id": "sampath-3853",
    "bank": "Sampath Bank",
@@ -1550,6 +1688,28 @@
    "first_seen": ""
   },
   {
+   "id": "sampath-3865",
+   "bank": "Sampath Bank",
+   "merchant": "Thilakma City",
+   "discount": "20% Discount",
+   "description": "Offer 01 20% discount on the total bill at all Thilakma City - Mahabage, Rajagiriya, Negombo & Elpitiya outlets exclusively for Sampath Mastercard & Visa Credit Cardholders.",
+   "category": "Fashion",
+   "city": "",
+   "period": "2026-12-05 to 2026-12-12",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "",
+   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit Cardholders (Excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card. 3. Offer will not applicable for gift voucher purchases and already discounted items. 4. Offer(s) cannot be combined with any other existing offers. 5. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank & Thilakma City (Pvt) Ltd shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_b04b43b1af_f054fc8726_91c8775fd8",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-07T10:20:09.000Z",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "sampath-3829",
    "bank": "Sampath Bank",
    "merchant": "Palliyaguruge Jewellers",
@@ -3050,6 +3210,26 @@
    "first_seen": ""
   },
   {
+   "id": "combank-create-unforgettable-christmas-memories-with-combank-prestige-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Create unforgettable Christmas memories with ComBank Prestige Credit Cards",
+   "discount": "Up to 30% Off",
+   "description": "Create unforgettable Christmas memories with ComBank Prestige Credit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid is valid until 12th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Chirstmas-show-Prestige_Card_Offer-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/prestige-offers/create-unforgettable-christmas-memories-with-combank-prestige-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "combank-better-watch-out-you-might-just-buy-it-all-with-combank-cards",
    "bank": "Commercial Bank",
    "merchant": "Better Watch Out - You Might Just Buy It All with ComBank Cards!",
@@ -3189,6 +3369,26 @@
    "updated_at": "",
    "end_date": "2026-12-25",
    "first_seen": ""
+  },
+  {
+   "id": "combank-enjoy-the-art-of-dining-at-hilton-colombo-with-combank-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy the art of dining at Hilton Colombo with ComBank Credit Cards",
+   "discount": "Up to 20% Off",
+   "description": "Enjoy the art of dining at Hilton Colombo with ComBank Credit Cards",
+   "category": "Dining",
+   "city": "",
+   "period": "Offer valid till 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/HIlton-Colombo-credit-cards-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/food-restaurants/enjoy-the-art-of-dining-at-hilton-colombo-with-combank-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "combank-enjoy-the-art-of-dining-at-ramada-with-combank-credit-and-debit-cards",
@@ -4090,6 +4290,26 @@
    "first_seen": ""
   },
   {
+   "id": "combank-enjoy-the-art-of-dining-at-hilton-colombo-with-combank-premium-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy the art of dining at Hilton Colombo with ComBank Premium Credit Cards",
+   "discount": "Up to 25% Off",
+   "description": "Enjoy the art of dining at Hilton Colombo with ComBank Premium Credit Cards",
+   "category": "Premium",
+   "city": "",
+   "period": "Offer valid till 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/HIlton-Colombo-premium-credit-cards-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/premium-card-offers/enjoy-the-art-of-dining-at-hilton-colombo-with-combank-premium-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "combank-enjoy-the-art-of-dining-at-ramada-with-combank-premium-credit-cards",
    "bank": "Commercial Bank",
    "merchant": "Enjoy the art of dining at Ramada with ComBank Premium Credit Cards",
@@ -4228,6 +4448,26 @@
    "updated_at": "",
    "end_date": "2026-12-17",
    "first_seen": "2026-11-28"
+  },
+  {
+   "id": "combank-create-unforgettable-christmas-memories-with-once-upon-a-christmas-xmas-show-using-combank-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Create unforgettable Christmas memories with 'Once upon a Christmas' Xmas show using ComBank Credit Cards",
+   "discount": "Up to 20% Off",
+   "description": "Create unforgettable Christmas memories with 'Once upon a Christmas' Xmas show using ComBank Credit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "The offer is valid until 12th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Chirstmas-show-offer-credit-cards-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/other-offers/create-unforgettable-christmas-memories-with-once-upon-a-christmas-xmas-show-using-combank-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "combank-make-every-space-extraordinary-with-lanka-tiles-using-combank-credit-cards",
@@ -25783,6 +26023,26 @@
    "first_seen": ""
   },
   {
+   "id": "hnb-4902",
+   "bank": "HNB",
+   "merchant": "Swarnamahal Jewellers New",
+   "discount": "30% off",
+   "description": "30% off on Labour Charge for 22K Yellow Gold Jewelleries + Up to 12 months 0% installments at Swarnamahal Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Swarnamahal%20Jewellers%20New/SwarnamahalJewellersNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4902",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "hnb-2595",
    "bank": "HNB",
    "merchant": "Colombo International Campus (Pvt) Ltd",
@@ -29441,27 +29701,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4385",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-tropic-of-linen-1",
-   "bank": "Seylan Bank",
-   "merchant": "TROPIC OF LINEN",
-   "discount": "15%",
-   "description": "15% for Credit Cards and Debit Cards on total bill....",
-   "category": "Other",
-   "city": "",
-   "period": "2026-11-25 to 2026-12-13",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1770276672_69844740630a1_TROPIC-OF-LINEN.jpg",
-   "source_url": "https://www.seylan.lk/tropic-of-linen-1",
-   "updated_at": "",
-   "end_date": "2026-12-13",
    "first_seen": ""
   },
   {
@@ -36781,22 +37020,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-savings-36",
+   "id": "ntb-up-to-15-savings-19",
    "bank": "Nations Trust",
    "merchant": "Spring and Summer",
-   "discount": "20% Savings",
-   "description": "20% Savings at Spring and Summer",
+   "discount": "Up to 15% Savings",
+   "description": "Up to 15% Savings at Spring and Summer",
    "category": "Fashion",
    "city": "",
-   "period": "Valid from 06 to 08 November and on 09 & 10 December 2026",
+   "period": "Valid on 09 & 10 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3610/1_logo_1_2_160x@2x.webp",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-36",
+   "image_url": "https://assets.nationstrust.com/4245/1_logo_1_2_160x@2x.webp",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-19",
    "updated_at": "",
    "end_date": "2026-12-10",
-   "first_seen": ""
+   "first_seen": "2026-12-08"
   },
   {
    "id": "ntb-up-to-15-savings-7",
@@ -37566,7 +37805,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "",
+   "image_url": "https://assets.nationstrust.com/4242/New-Project-(21).jpg",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-51",
    "updated_at": "",
    "end_date": "2026-12-12",
@@ -37746,7 +37985,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "",
+   "image_url": "https://assets.nationstrust.com/4243/New-Project-(22).jpg",
    "source_url": "https://www.nationstrust.com/promotions/55-savings-3",
    "updated_at": "",
    "end_date": "2026-12-20",
@@ -37998,7 +38237,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "",
+   "image_url": "https://assets.nationstrust.com/4244/New-Project-(23).jpg",
    "source_url": "https://www.nationstrust.com/promotions/up-to-20-savings-15",
    "updated_at": "",
    "end_date": "2026-12-19",
@@ -38111,6 +38350,24 @@
    "updated_at": "",
    "end_date": "2026-12-27",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "ntb-up-to-20-savings-27",
+   "bank": "Nations Trust",
+   "merchant": "ODEL",
+   "discount": "Up to 20% Savings",
+   "description": "Up to 20% Savings at ODEL",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 19 & 20 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4248/New-Project-(25).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-20-savings-27",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "ntb-10-savings-20",
@@ -40543,6 +40800,24 @@
    "first_seen": ""
   },
   {
+   "id": "ntb-30-savings-9",
+   "bank": "Nations Trust",
+   "merchant": "Uber Eats",
+   "discount": "30% savings",
+   "description": "30% savings at Uber Eats",
+   "category": "Online",
+   "city": "",
+   "period": "Valid till 20 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4247/uber-eats.jpg",
+   "source_url": "https://www.nationstrust.com/promotions/30-savings-9",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "ntb-20-savings-15",
    "bank": "Nations Trust",
    "merchant": "FindMyFare",
@@ -40676,11 +40951,11 @@
    "description": "Up to 20% Savings at Davido London",
    "category": "Online",
    "city": "",
-   "period": "Valid on 14 & 15 November and 1, 9 & 10 December 2026",
+   "period": "Valid 1, 9 & 10 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3458/New-Project-(76).jpg",
+   "image_url": "https://assets.nationstrust.com/4238/New-Project-(76).jpg",
    "source_url": "https://www.nationstrust.com/promotions/up-to-20-savings-19",
    "updated_at": "",
    "end_date": "2026-12-10",
@@ -41569,22 +41844,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-savings-59",
+   "id": "ntb-up-to-50-savings-7",
    "bank": "Nations Trust",
    "merchant": "Makeen Books",
-   "discount": "20% Savings",
-   "description": "20% Savings at Makeen Books",
+   "discount": "Up to 50% Savings",
+   "description": "Up to 50% Savings at Makeen Books",
    "category": "Other",
    "city": "",
-   "period": "Valid from 17 to 26 December 2026",
+   "period": "Valid from 12 to 14 December and 17 to 26 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3737/New-Project-(22).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-59",
+   "image_url": "https://assets.nationstrust.com/4213/New-Project-(22).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-50-savings-7",
    "updated_at": "",
    "end_date": "2026-12-26",
-   "first_seen": ""
+   "first_seen": "2026-12-08"
   },
   {
    "id": "ntb-special-savings-with-mastercard-credit-cards",
@@ -42713,6 +42988,26 @@
    "first_seen": ""
   },
   {
+   "id": "boc-bc-website",
+   "bank": "BOC",
+   "merchant": "BC Website",
+   "discount": "20% OFF*",
+   "description": "Enjoy 20% off bills of LKR 4,000 and above for BOC Mastercard Cardholders",
+   "category": "Online",
+   "city": "",
+   "period": "Until 15 Dec 2026",
+   "card_types": [
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9831/media-261207121145.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/bc-website/product",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "boc-ministry-of-crab",
    "bank": "BOC",
    "merchant": "Ministry of Crab",
@@ -42931,6 +43226,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "boc-bc-lifestyle-salon-services",
+   "bank": "BOC",
+   "merchant": "BC Lifestyle Salon Services",
+   "discount": "10% OFF",
+   "description": "Enjoy 10% off bills of LKR 10,000 and above for BOC Mastercard Cardholders",
+   "category": "Health",
+   "city": "",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9829/media-261207115008.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/bc-lifestyle-salon-services/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "boc-experience-korea-in-style-exclusive-offers-on-iconic-attractions",
@@ -43916,27 +44231,6 @@
    "updated_at": "",
    "end_date": "2026-12-19",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-10640",
-   "bank": "NDB",
-   "merchant": "Amante",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "6th & 7th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c5fd9a0b-ea9c-4ad2-8bad-87e74b23aec9-amante-background-image.jfif",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10640",
-   "updated_at": "",
-   "end_date": "2026-12-07",
-   "first_seen": "2026-12-05"
   },
   {
    "id": "ndb-25",
@@ -45866,27 +46160,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-127",
-   "bank": "NDB",
-   "merchant": "BAYLEEE",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "5th - 7th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/daac6ef1-af8a-4ed1-9eb2-921d953f0965-baylee.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/127",
-   "updated_at": "",
-   "end_date": "2026-12-07",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "ndb-196",
@@ -51029,26 +51302,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-fab-india-15-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Fab India",
-   "discount": "20% off",
-   "description": "20% off at Fab India with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 5, 2026 to December 7, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/10/Fabindia.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/fab-india-15-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-07",
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "peoples-sarathchandra-textiles-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Sarathchandra Textiles",
@@ -54348,26 +54601,6 @@
    "updated_at": "",
    "end_date": "2026-12-11",
    "first_seen": ""
-  },
-  {
-   "id": "peoples-fab-india-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Fab India",
-   "discount": "5% off",
-   "description": "5% off at Fab India with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 5, 2026 to December 7, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/10/Fabindia.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/fab-india-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-07",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "peoples-softlogic-glomark-www-glomark-lk-30-off-credit",
@@ -58262,9 +58495,9 @@
   {
    "id": "dfcc-cool-planet",
    "bank": "DFCC",
-   "merchant": "Cool Planet outlets & www.coolplanet.lk",
+   "merchant": "Cool Planet outlets & www.coolplanet.lk for bills above Rs. 5,000/-",
    "discount": "25%",
-   "description": "25% Savings at Cool Planet outlets & www.coolplanet.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "description": "25% Savings at Cool Planet outlets & www.coolplanet.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
    "period": "08th & 09th December 2026",
@@ -58440,6 +58673,66 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-marco-polo",
+   "bank": "DFCC",
+   "merchant": "Marco Polo for bills above Rs. 5,000/-",
+   "discount": "25%",
+   "description": "25% Savings at Marco Polo for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "10th & 11th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cea0e0b2-b12a-47af-80bb-5fb1e64c584e/Image13.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/marco-polo",
+   "updated_at": "",
+   "end_date": "2026-12-11",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-deedat",
+   "bank": "DFCC",
+   "merchant": "DEEDAT outlets and www.deedatclothing.com for bills above Rs. 5,000/-",
+   "discount": "25%",
+   "description": "25% Savings at DEEDAT outlets and www.deedatclothing.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "11th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b27be2cc-f24a-49dd-a223-68dc03c3baf4/Deedat.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/deedat",
+   "updated_at": "",
+   "end_date": "2026-12-11",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-thilakma",
+   "bank": "DFCC",
+   "merchant": "Thilakma for bills above Rs. 5,000/-",
+   "discount": "25%",
+   "description": "25% Savings at Thilakma for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1adde249-99e5-4771-a938-7581e89ddb3c/thilakma.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thilakma",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-asb-fashion",
    "bank": "DFCC",
    "merchant": "ASB Fashion outlets",
@@ -58460,6 +58753,186 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-cib-2",
+   "bank": "DFCC",
+   "merchant": "CIB outlets for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at CIB outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/37e5f68d-ef16-4730-af91-8900ba5c023a/CIBShoppingcentre.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cib-2",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-cib-curtains",
+   "bank": "DFCC",
+   "merchant": "CIB Curtains for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at CIB Curtains for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fbdfc476-7cfd-4580-b5e2-367790e9b543/CIBCurtains.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cib-curtains",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-wijaya-saree-mandiraya",
+   "bank": "DFCC",
+   "merchant": "Wijaya Saree Mandiraya for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Wijaya Saree Mandiraya for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/23373d10-c9b8-438e-b50b-a871446cf474/wijaya.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/wijaya-saree-mandiraya",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-house-of-tailors",
+   "bank": "DFCC",
+   "merchant": "House of Tailors for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at House of Tailors for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/bb37d8a5-c912-4c00-848e-0f1e1df124d0/HouseofTailors.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/house-of-tailors",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-ari-elle-2",
+   "bank": "DFCC",
+   "merchant": "AriElle - Havelock City Mall for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at AriElle - Havelock City Mall for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/28f1b5ae-b349-4e1c-a22d-5af3dd1b2e6d/Arielle.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ari-elle-2",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-kingsman-perenniel",
+   "bank": "DFCC",
+   "merchant": "Kingsman Perennial - Colombo 04",
+   "discount": "20%",
+   "description": "20% Savings at Kingsman Perennial - Colombo 04. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b8a6fb80-b1db-4c44-a945-ce698478ca61/KINGSMANLOGO_760-X-600.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kingsman-perenniel",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-yarn-and-darn",
+   "bank": "DFCC",
+   "merchant": "Yarn & Darn - Piliyandala & www.yarnndarn.lk",
+   "discount": "20%",
+   "description": "20% Savings at Yarn & Darn - Piliyandala & www.yarnndarn.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8d624019-3b68-4633-bc4f-6a2e5dddac16/yarndarn.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/yarn-and-darn",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-vidumini-fashion",
+   "bank": "DFCC",
+   "merchant": "Vidumini Fashion - Negombo",
+   "discount": "10%",
+   "description": "10% Savings at Vidumini Fashion - Negombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "06th, 11th & 19th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6250a269-30d8-4f8d-8199-1c6884ddffc8/ViduminiLOGO_400-X-225.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/vidumini-fashion",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-v-smart",
+   "bank": "DFCC",
+   "merchant": "V Smart - Chilaw",
+   "discount": "10%",
+   "description": "10% Savings at V Smart - Chilaw. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "06th, 11th & 19th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1520e224-6314-40c1-b007-f60323c52d9d/VSmartLOGO_400-X-225.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/v-smart",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-glamour-gate",
    "bank": "DFCC",
    "merchant": "Glamour Gate for bills above Rs. 5,000/-",
@@ -58477,66 +58950,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/glamour-gate",
    "updated_at": "",
    "end_date": "2026-12-11",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-urban-kids-studio-3",
-   "bank": "DFCC",
-   "merchant": "Urban Kids Studio - Colombo 06 for bills above Rs. 10,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Urban Kids Studio - Colombo 06 for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "05th & 21st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ff55e2ca-fed9-47ba-8352-54cd4dbefec3/UrbanKidsstudio.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/urban-kids-studio-3",
-   "updated_at": "",
-   "end_date": "2026-12-21",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "dfcc-be-desi",
-   "bank": "DFCC",
-   "merchant": "Be Desi - Colombo 06 for bills above Rs. 10,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Be Desi - Colombo 06 for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "05th & 21st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8c6239e2-cf8f-4742-a2d5-2b0b40bf7b4a/BeDesi.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/be-desi",
-   "updated_at": "",
-   "end_date": "2026-12-21",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-be-dapper",
-   "bank": "DFCC",
-   "merchant": "Be Dapper - Colombo 06 for bills above Rs. 10,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Be Dapper - Colombo 06 for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "05th & 21st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4c032f29-ddbe-47e1-9aa8-1bd7f68ac26e/BeDapper.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/be-dapper",
-   "updated_at": "",
-   "end_date": "2026-12-21",
    "first_seen": ""
   },
   {
@@ -58600,43 +59013,63 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-v-smart",
+   "id": "dfcc-urban-kids-studio-3",
    "bank": "DFCC",
-   "merchant": "V Smart - Chilaw",
-   "discount": "10%",
-   "description": "10% Savings at V Smart - Chilaw. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Urban Kids Studio - Colombo 06 for bills above Rs. 10,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Urban Kids Studio - Colombo 06 for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "06th, 11th & 19th December 2026",
+   "period": "05th & 21st December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1520e224-6314-40c1-b007-f60323c52d9d/VSmartLOGO_400-X-225.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/v-smart",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ff55e2ca-fed9-47ba-8352-54cd4dbefec3/UrbanKidsstudio.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/urban-kids-studio-3",
    "updated_at": "",
-   "end_date": "2026-12-19",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "dfcc-be-dapper",
+   "bank": "DFCC",
+   "merchant": "Be Dapper - Colombo 06 for bills above Rs. 10,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Be Dapper - Colombo 06 for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "05th & 21st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4c032f29-ddbe-47e1-9aa8-1bd7f68ac26e/BeDapper.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/be-dapper",
+   "updated_at": "",
+   "end_date": "2026-12-21",
    "first_seen": ""
   },
   {
-   "id": "dfcc-vidumini-fashion",
+   "id": "dfcc-be-desi",
    "bank": "DFCC",
-   "merchant": "Vidumini Fashion - Negombo",
-   "discount": "10%",
-   "description": "10% Savings at Vidumini Fashion - Negombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Be Desi - Colombo 06 for bills above Rs. 10,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Be Desi - Colombo 06 for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "06th, 11th & 19th December 2026",
+   "period": "05th & 21st December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6250a269-30d8-4f8d-8199-1c6884ddffc8/ViduminiLOGO_400-X-225.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/vidumini-fashion",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8c6239e2-cf8f-4742-a2d5-2b0b40bf7b4a/BeDesi.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/be-desi",
    "updated_at": "",
-   "end_date": "2026-12-19",
+   "end_date": "2026-12-21",
    "first_seen": ""
   },
   {
@@ -58804,46 +59237,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-kingsman-perenniel",
-   "bank": "DFCC",
-   "merchant": "Kingsman Perennial - Colombo 04",
-   "discount": "20%",
-   "description": "20% Savings at Kingsman Perennial - Colombo 04. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b8a6fb80-b1db-4c44-a945-ce698478ca61/KINGSMANLOGO_760-X-600.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kingsman-perenniel",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-yarn-and-darn",
-   "bank": "DFCC",
-   "merchant": "Yarn & Darn - Piliyandala & www.yarnndarn.lk",
-   "discount": "20%",
-   "description": "20% Savings at Yarn & Darn - Piliyandala & www.yarnndarn.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8d624019-3b68-4633-bc4f-6a2e5dddac16/yarndarn.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/yarn-and-darn",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-cool-kidz-3",
    "bank": "DFCC",
    "merchant": "Cool Kidz - Col. 04",
@@ -58981,166 +59374,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/happy-world-fashion",
    "updated_at": "",
    "end_date": "2026-12-14",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-marco-polo",
-   "bank": "DFCC",
-   "merchant": "Marco Polo for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Marco Polo for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "10th & 11th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cea0e0b2-b12a-47af-80bb-5fb1e64c584e/Image13.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/marco-polo",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-deedat",
-   "bank": "DFCC",
-   "merchant": "DEEDAT outlets and www.deedatclothing.com for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at DEEDAT outlets and www.deedatclothing.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "11th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b27be2cc-f24a-49dd-a223-68dc03c3baf4/Deedat.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/deedat",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-thilakma",
-   "bank": "DFCC",
-   "merchant": "Thilakma for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Thilakma for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1adde249-99e5-4771-a938-7581e89ddb3c/thilakma.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thilakma",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-cib-2",
-   "bank": "DFCC",
-   "merchant": "CIB outlets for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at CIB outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/37e5f68d-ef16-4730-af91-8900ba5c023a/CIBShoppingcentre.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cib-2",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-cib-curtains",
-   "bank": "DFCC",
-   "merchant": "CIB Curtains for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at CIB Curtains for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fbdfc476-7cfd-4580-b5e2-367790e9b543/CIBCurtains.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cib-curtains",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-wijaya-saree-mandiraya",
-   "bank": "DFCC",
-   "merchant": "Wijaya Saree Mandiraya for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Wijaya Saree Mandiraya for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/23373d10-c9b8-438e-b50b-a871446cf474/wijaya.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/wijaya-saree-mandiraya",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-house-of-tailors",
-   "bank": "DFCC",
-   "merchant": "House of Tailors for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at House of Tailors for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/bb37d8a5-c912-4c00-848e-0f1e1df124d0/HouseofTailors.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/house-of-tailors",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-ari-elle-2",
-   "bank": "DFCC",
-   "merchant": "AriElle - Havelock City Mall for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at AriElle - Havelock City Mall for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/28f1b5ae-b349-4e1c-a22d-5af3dd1b2e6d/Arielle.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ari-elle-2",
-   "updated_at": "",
-   "end_date": "2026-12-13",
    "first_seen": ""
   },
   {
@@ -59442,6 +59675,26 @@
    "updated_at": "",
    "end_date": "2026-12-16",
    "first_seen": ""
+  },
+  {
+   "id": "dfcc-front-line-clothing",
+   "bank": "DFCC",
+   "merchant": "Front Line Clothing",
+   "discount": "15%",
+   "description": "15% Savings at Front Line Clothing. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "13th & 16th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2e5b3eca-cc18-4056-8e2a-7755632fb035/Frontlinelogo1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/front-line-clothing",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "dfcc-cotton-island",
@@ -60641,26 +60894,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/chenara-dodge",
    "updated_at": "",
    "end_date": "2026-12-17",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "dfcc-front-line-clothing",
-   "bank": "DFCC",
-   "merchant": "Front Line Clothing",
-   "discount": "15%",
-   "description": "15% Savings at Front Line Clothing. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "13th & 16th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2e5b3eca-cc18-4056-8e2a-7755632fb035/Frontlinelogo1.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/front-line-clothing",
-   "updated_at": "",
-   "end_date": "2026-12-16",
    "first_seen": "2026-12-02"
   },
   {
@@ -62939,26 +63172,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/raddella-jewellers",
    "updated_at": "",
    "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-vogue-jewellers",
-   "bank": "DFCC",
-   "merchant": "Up to 60% Savings and 12 & 24 Months 0% Easy Payment Plans w",
-   "discount": "Up to 60%",
-   "description": "Up to 60% Savings and 12 & 24 Months 0% Easy Payment Plans with Vogue Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Jewellery",
-   "city": "",
-   "period": "28th & 29th November and 05th to 07th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4034fac0-e7fe-42f2-9d1b-4beb583f0ce9/Vogue.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/vogue-jewellers",
-   "updated_at": "",
-   "end_date": "2026-12-07",
    "first_seen": ""
   },
   {
