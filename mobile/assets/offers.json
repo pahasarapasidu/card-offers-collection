@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T23:39:08Z",
- "offer_count": 3288,
+ "generated_at": "2026-12-09T11:21:43Z",
+ "offer_count": 3297,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -17020,6 +17020,46 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "hnb-4910",
+   "bank": "HNB",
+   "merchant": "Golden Wing Lanka International (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Golden Wing Lanka International",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/golden-wing-lanka-international-pvt-ltd-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4910",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "hnb-4908",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments for any HNB Credit Card transaction above LKR 50,000",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid From 2026-12-10 to 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4908",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "hnb-4081",
    "bank": "HNB",
    "merchant": "HNB CC logo",
@@ -18387,6 +18427,26 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "hnb-4909",
+   "bank": "HNB",
+   "merchant": "Colombo Tools (Pvt) Ltd",
+   "discount": "Up to 30% off",
+   "description": "Up to 30% off on selected brands at Colombo tools",
+   "category": "Other",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/colombo-tools-pvt-ltd-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4909",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "hnb-4565",
@@ -31416,6 +31476,24 @@
    "first_seen": ""
   },
   {
+   "id": "seylan-golden-wing-lanka-international-pvt-ltd-1",
+   "bank": "Seylan Bank",
+   "merchant": "Golden Wing Lanka International (Pvt) Ltd",
+   "discount": "Up to 50% Discount",
+   "description": "Up to 50% Discounts on Tyres, Alloy Wheels & Related Products with your Seylan Cards...",
+   "category": "Auto",
+   "city": "",
+   "period": "2026-12-09 to 2026-12-31",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.seylan.lk/uploads/1796804666_6b19103a90f44_New-Project---2026-12-09T135155.273.jpg",
+   "source_url": "https://www.seylan.lk/golden-wing-lanka-international-pvt-ltd-1",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "seylan-power-world-1",
    "bank": "Seylan Bank",
    "merchant": "POWER WORLD",
@@ -32754,7 +32832,7 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-nolimit-debit-offer-1",
+   "id": "seylan-fashion-bug-offer",
    "bank": "Seylan Bank",
    "merchant": "FASHION BUG OFFER",
    "discount": "25% OFF",
@@ -32768,10 +32846,10 @@
    "details": "",
    "terms": "",
    "image_url": "https://www.seylan.lk/uploads/1769765962_697c7c4a5164b_fashion-bug-2026.jpg",
-   "source_url": "https://www.seylan.lk/nolimit-debit-offer-1",
+   "source_url": "https://www.seylan.lk/fashion-bug-offer",
    "updated_at": "",
    "end_date": "2026-12-19",
-   "first_seen": ""
+   "first_seen": "2026-12-09"
   },
   {
    "id": "seylan-kelly-felder-1_",
@@ -34953,6 +35031,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "seylan-u-h-wheel-service-pvt-ltd-1",
+   "bank": "Seylan Bank",
+   "merchant": "U & H WHEEL SERVICE (PVT) LTD.",
+   "discount": "0%",
+   "description": "Special discounts with 0% Easy Payments Plans for Seylan Credit Cards...",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "2026-12-09 to 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.seylan.lk/uploads/U&H-TYRES.jpg",
+   "source_url": "https://www.seylan.lk/u-h-wheel-service-pvt-ltd-1",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "seylan-elephant-reach-yala-1",
@@ -47200,7 +47298,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/The-Royal-Peak-Resort.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/the-royal-peak-resort-35-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -47260,7 +47358,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Malala_Retreat.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/malala-retreat-hambantota-30-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -47876,7 +47974,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Agni-Beach-Villa.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/agni-beach-villa-by-tonik-balapitiya-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-15",
@@ -47897,7 +47995,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Oba-Samaga.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/oba-samage-by-tonik-boossa-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-15",
@@ -47918,7 +48016,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Villa_Sayura.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/villa-sayura-by-tonik-boossa-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-15",
@@ -47939,7 +48037,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/KAHA.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/kaha-by-tonik-thalpe-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-15",
@@ -47960,7 +48058,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Garfield-Bungalow-Cottage.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/garfield-bungalow-by-tonik-haputale-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-15",
@@ -48002,7 +48100,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Club-Kurumba.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/club-kurumba-negombo-20-off-credit/",
    "updated_at": "",
    "end_date": "2027-04-30",
@@ -48022,7 +48120,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Andriyala.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/andriyala-haputale-20-off-credit/",
    "updated_at": "",
    "end_date": "2027-03-31",
@@ -48244,7 +48342,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://www.peoplesbank.lk/eepsysha/assets/images/PB_LOGO_Pride%20of%20the%20Nation11.png",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/Tembo.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/tembo-cottage-15-off-credit/",
    "updated_at": "",
    "end_date": "2027-02-28",
@@ -56352,6 +56450,46 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "peoples-abans-miniso-up-to-70-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Abans Miniso (By Abans)",
+   "discount": "Up to 70% off",
+   "description": "Up to 70% off at Abans Miniso (By Abans) with Peoples Bank credit cards",
+   "category": "Electronics & Furniture",
+   "city": "",
+   "period": "From December 9, 2026 to December 10, 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2023/03/MINI_SO.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/abans-miniso-up-to-70-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-10",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "peoples-titan-watches-up-to-60-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "TITAN Watches (By Abans)",
+   "discount": "Up to 70% off",
+   "description": "Up to 70% off at TITAN Watches (By Abans) with Peoples Bank credit cards",
+   "category": "Electronics & Furniture",
+   "city": "",
+   "period": "From December 9, 2026 to December 10, 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/Titan_Black.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/titan-watches-up-to-60-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-10",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "peoples-laundromat-up-to-20-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Laundromat",
@@ -57968,182 +58106,44 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-wishque-com",
+   "id": "dfcc-6-to-six-bakers",
    "bank": "DFCC",
-   "merchant": "www.wishque.com",
-   "discount": "10%",
-   "description": "10% Savings on Wishque Cakes & Flowers at www.wishque.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "15th to 22nd December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7c594fc8-4989-4c2b-bbd5-7b2ad4bce07a/Wishque.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/wishque-com",
-   "updated_at": "",
-   "end_date": "2026-12-22",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-daraz-lk-2",
-   "bank": "DFCC",
-   "merchant": "Daraz.lk",
-   "discount": "",
-   "description": "12 & 24 Months 0% Easy Payment Plans at Daraz.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "01st November to 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b2a2d461-25d3-4572-8f8b-14c8a521cfd2/Daraz.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/daraz-lk-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-www-atlas-lk-2",
-   "bank": "DFCC",
-   "merchant": "www.atlas.lk",
-   "discount": "10%",
-   "description": "10% Savings at www.atlas.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "01st October to 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1ce74ba0-1ca6-4f3b-8044-af724a18b9c3/atlas.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-atlas-lk-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-www-bigdeals-lk-2",
-   "bank": "DFCC",
-   "merchant": "www.bigdeals.lk",
-   "discount": "Up to 67%",
-   "description": "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "01st November to 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/84859e26-ac6e-4032-9b8d-f42c319c4f76/Big-deals.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-bigdeals-lk-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-wasi-lk",
-   "bank": "DFCC",
-   "merchant": "www.wasi.lk",
+   "merchant": "6 to Six Bakers for bills above Rs. 2,000/-",
    "discount": "20%",
-   "description": "20% Savings and 12 & 24 Months 0% Easy Payment Plans at www.wasi.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
+   "description": "20% Savings at 6 to Six Bakers for bills above Rs. 2,000/-. Offer valid for DFCC Credit and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
    "city": "",
-   "period": "01st November to 31st December 2026",
+   "period": "Valid till 31st December 2027",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/705c87af-f9c9-48d2-b347-682881c06009/Wasilogo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/wasi-lk",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/22262acc-afd8-4861-a111-c13d5ae0bf7c/6tosixbakers.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/6-to-six-bakers",
    "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
+   "end_date": "2027-12-31",
+   "first_seen": "2026-12-09"
   },
   {
-   "id": "dfcc-singer-2",
+   "id": "dfcc-zie-fashion-3-2",
    "bank": "DFCC",
-   "merchant": "Singer",
-   "discount": "Up to 60%",
-   "description": "Up to 60% Savings on selected products and 12 & 24 Months 0% Easy Payment Plans at Singer. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Electronics & Furniture",
-   "city": "",
-   "period": "01st November to 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/53680975-f536-4979-bbe6-ab460f5339a7/Singer.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/singer-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-www-buyabans-com-2",
-   "bank": "DFCC",
-   "merchant": "www.buyabans.com",
-   "discount": "Up to 50%",
-   "description": "Up to 50% Savings on selected products and 12 & 24 Months 0% Easy Payment Plans at www.buyabans.com.",
-   "category": "Online",
-   "city": "",
-   "period": "01st November to 31st December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8ec9808d-fe17-409f-b15c-7a8c3bf8ada9/Buy-Abans.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-buyabans-com-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-www-yarnndarn-lk",
-   "bank": "DFCC",
-   "merchant": "www.yarnndarn.lk",
-   "discount": "20%",
-   "description": "20% Savings at www.yarnndarn.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "27th to 29th November and 12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3c178868-5fe6-4345-aab0-f891636bcce2/YarnDarn.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-yarnndarn-lk",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-street-82",
-   "bank": "DFCC",
-   "merchant": "Street 82",
+   "merchant": "ZIE Fashion",
    "discount": "15%",
-   "description": "15% Savings at Street 82. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
+   "description": "15% Savings at ZIE Fashion. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
    "city": "",
-   "period": "01st to 24th December 2026",
+   "period": "10th to 15th & 20th to 25th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7d6d4695-8478-4343-81cb-f59f83ba3aed/Street82logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/street-82",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d6fb2b0d-ea44-489b-8491-df63c35d1e2e/ZieFashion.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/zie-fashion-3-2",
    "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": ""
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "dfcc-fashion-bug",
@@ -58266,6 +58266,26 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-wishque-com",
+   "bank": "DFCC",
+   "merchant": "www.wishque.com",
+   "discount": "10%",
+   "description": "10% Savings on Wishque Cakes & Flowers at www.wishque.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "15th to 22nd December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7c594fc8-4989-4c2b-bbd5-7b2ad4bce07a/Wishque.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/wishque-com",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-www-nolimit-lk",
    "bank": "DFCC",
    "merchant": "www.nolimit.lk",
@@ -58313,7 +58333,7 @@
    "description": "20% Savings at nilsonline.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Online",
    "city": "",
-   "period": "29th & 30th November and 18th & 19th December 2026",
+   "period": "18th & 19th December 2026",
    "card_types": [
     "credit"
    ],
@@ -58364,6 +58384,86 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": ""
+  },
+  {
+   "id": "dfcc-wasi-lk",
+   "bank": "DFCC",
+   "merchant": "www.wasi.lk",
+   "discount": "20%",
+   "description": "20% Savings and 12 & 24 Months 0% Easy Payment Plans at www.wasi.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "01st November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/705c87af-f9c9-48d2-b347-682881c06009/Wasilogo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/wasi-lk",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-www-yarnndarn-lk",
+   "bank": "DFCC",
+   "merchant": "www.yarnndarn.lk",
+   "discount": "20%",
+   "description": "20% Savings at www.yarnndarn.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3c178868-5fe6-4345-aab0-f891636bcce2/YarnDarn.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-yarnndarn-lk",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-street-82",
+   "bank": "DFCC",
+   "merchant": "Street 82",
+   "discount": "15%",
+   "description": "15% Savings at Street 82. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "01st to 24th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7d6d4695-8478-4343-81cb-f59f83ba3aed/Street82logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/street-82",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-www-vantage-lk",
+   "bank": "DFCC",
+   "merchant": "www.vantage.lk",
+   "discount": "20%",
+   "description": "20% Savings at www.vantage.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "15th to 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b0110830-4995-4d6f-b917-6e41af4886b4/image2.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-vantage-lk",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "dfcc-5thavenue-lk",
@@ -58446,24 +58546,102 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "dfcc-www-vantage-lk",
+   "id": "dfcc-daraz-lk-2",
    "bank": "DFCC",
-   "merchant": "www.vantage.lk",
-   "discount": "20%",
-   "description": "20% Savings at www.vantage.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Daraz.lk",
+   "discount": "",
+   "description": "12 & 24 Months 0% Easy Payment Plans at Daraz.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Online",
    "city": "",
-   "period": "15th to 17th December 2026",
+   "period": "01st November to 31st December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b0110830-4995-4d6f-b917-6e41af4886b4/image2.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-vantage-lk",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b2a2d461-25d3-4572-8f8b-14c8a521cfd2/Daraz.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/daraz-lk-2",
    "updated_at": "",
-   "end_date": "2026-12-17",
-   "first_seen": "2026-12-02"
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-www-atlas-lk-2",
+   "bank": "DFCC",
+   "merchant": "www.atlas.lk",
+   "discount": "10%",
+   "description": "10% Savings at www.atlas.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "01st October to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1ce74ba0-1ca6-4f3b-8044-af724a18b9c3/atlas.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-atlas-lk-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-www-bigdeals-lk-2",
+   "bank": "DFCC",
+   "merchant": "www.bigdeals.lk",
+   "discount": "Up to 67%",
+   "description": "Up to 67% Savings on selected products at www.bigdeals.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Online",
+   "city": "",
+   "period": "01st November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/84859e26-ac6e-4032-9b8d-f42c319c4f76/Big-deals.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-bigdeals-lk-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-singer-2",
+   "bank": "DFCC",
+   "merchant": "Singer",
+   "discount": "Up to 60%",
+   "description": "Up to 60% Savings on selected products and 12 & 24 Months 0% Easy Payment Plans at Singer. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Electronics & Furniture",
+   "city": "",
+   "period": "01st November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/53680975-f536-4979-bbe6-ab460f5339a7/Singer.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/singer-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-www-buyabans-com-2",
+   "bank": "DFCC",
+   "merchant": "www.buyabans.com",
+   "discount": "Up to 50%",
+   "description": "Up to 50% Savings on selected products and 12 & 24 Months 0% Easy Payment Plans at www.buyabans.com.",
+   "category": "Online",
+   "city": "",
+   "period": "01st November to 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8ec9808d-fe17-409f-b15c-7a8c3bf8ada9/Buy-Abans.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-buyabans-com-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
   },
   {
    "id": "dfcc-06-and-12-months-0-easy-payment-plans-on-hospital-payments-over-rs-25-000-with-dfcc-and-standard-chartered-credit-cards",
@@ -58783,6 +58961,26 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/zuzi",
    "updated_at": "",
    "end_date": "2026-12-10",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-happy-world-fashion",
+   "bank": "DFCC",
+   "merchant": "Happy World - Chilaw",
+   "discount": "20%",
+   "description": "20% Savings at Happy World - Chilaw. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "10th & 14th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8d1b35be-0b28-4cc1-94f9-85ac6449463c/HWFLogo1.PNG",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/happy-world-fashion",
+   "updated_at": "",
+   "end_date": "2026-12-14",
    "first_seen": ""
   },
   {
@@ -59270,26 +59468,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-zie-fashion",
-   "bank": "DFCC",
-   "merchant": "ZIE Fashion",
-   "discount": "15%",
-   "description": "15% Savings at ZIE Fashion. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "10th to 15th & 20th to 25th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d6fb2b0d-ea44-489b-8491-df63c35d1e2e/ZieFashion.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/zie-fashion",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-down-town",
    "bank": "DFCC",
    "merchant": "Down Town for bills above Rs. 15,000/-",
@@ -59467,26 +59645,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/nadiyas-textile",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-happy-world-fashion",
-   "bank": "DFCC",
-   "merchant": "Happy World Fashion",
-   "discount": "20%",
-   "description": "20% Savings at Happy World Fashion. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "10th & 14th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8d1b35be-0b28-4cc1-94f9-85ac6449463c/HWFLogo1.PNG",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/happy-world-fashion",
-   "updated_at": "",
-   "end_date": "2026-12-14",
    "first_seen": ""
   },
   {
@@ -65189,6 +65347,279 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-aadya-tea-bungalows",
+   "bank": "DFCC",
+   "merchant": "Aadya Tea Bungalows with DFCC Mastercard Credit Card",
+   "discount": "30%",
+   "description": "30% Savings on rates at Aadya Tea Bungalows with DFCC Mastercard Credit Card.",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid till 20th December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dccca1e6-44ae-44ce-9dc3-426322abfcf6/Adyateabango.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aadya-tea-bungalows",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-aarunya-nature-resort-kandy",
+   "bank": "DFCC",
+   "merchant": "Aarunya Nature Resort with DFCC Mastercard Credit Card",
+   "discount": "30%",
+   "description": "30% Savings on rates at Aarunya Nature Resort with DFCC Mastercard Credit Card.",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid till 20th December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2b79f479-f714-4274-bf84-e092387898f0/Arunyanatureresort.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aarunya-nature-resort-kandy",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-aavya-cove-balapitiya-2",
+   "bank": "DFCC",
+   "merchant": "Aavya Cove Villas with DFCC Mastercard Credit Card",
+   "discount": "30%",
+   "description": "30% Savings on rates at Aavya Cove Villas with DFCC Mastercard Credit Card.",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid till 20th December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/47309c3f-76f4-4605-94de-4d4649cdaa80/AAvyacove.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aavya-cove-balapitiya-2",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-bc-lifestyle-studio",
+   "bank": "DFCC",
+   "merchant": "BC Lifestyle Studio with DFCC Mastercard Credit Card",
+   "discount": "10%",
+   "description": "10% Savings on hair, beauty and nail services for bills above Rs. 10.000/- at BC Lifestyle Studio with DFCC Mastercard Credit Card.",
+   "category": "Health",
+   "city": "",
+   "period": "Valid from 25th to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/21564d96-8814-40f8-a475-b38a52a6191d/Lifestylebc.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bc-lifestyle-studio",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-crystal-jade-2746",
+   "bank": "DFCC",
+   "merchant": "Crystal Jade with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "15% Savings for bills above Rs. 20,000/- at Crystal Jade with DFCC Mastercard Credit Card.",
+   "category": "Other",
+   "city": "",
+   "period": "Valid from 20th November to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f0cf3255-0bb4-4206-95c0-6a38cf836ece/Crystaljade.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crystal-jade-2746",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-burger-king-4",
+   "bank": "DFCC",
+   "merchant": "Burger King with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "15% Savings for bills above Rs. 3,000/- at Burger King with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid from 20th November to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cd464bee-d27c-4510-9ee1-e8d8c3a264ff/burgerking.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/burger-king-4",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-baskin-robbins-3",
+   "bank": "DFCC",
+   "merchant": "Baskin Robbins with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "15% Savings for bills above Rs. 1,500/- at Baskin Robbins with DFCC Mastercard Credit Card.",
+   "category": "Other",
+   "city": "",
+   "period": "Valid from 20th November to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f4a9f7f3-93b3-4f29-8bea-de40a56b1e79/Baskinrobbins.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/baskin-robbins-3",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-popeyes-3",
+   "bank": "DFCC",
+   "merchant": "POPEYES with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "15% Savings for bills above Rs. 3,000/- at POPEYES with DFCC Mastercard Credit Card.",
+   "category": "Other",
+   "city": "",
+   "period": "Valid from 20th November to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/36e03f6d-e6c6-40c0-91c2-38433a70741b/Popeyes.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/popeyes-3",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-delifrance-3",
+   "bank": "DFCC",
+   "merchant": "Delifrance with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "15% Savings for bills above Rs. 2,500/- at Delifrance with DFCC Mastercard Credit Card.",
+   "category": "Other",
+   "city": "",
+   "period": "Valid from 20th November to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a864977c-e905-4eb8-b5d8-0a021aac0396/Delifrance.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/delifrance-3",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-shangri-la-health-club",
+   "bank": "DFCC",
+   "merchant": "Enjoy a Bonus Month on Annual Membership with DFCC Mastercar",
+   "discount": "",
+   "description": "Enjoy a Bonus Month on Annual Membership with DFCC Mastercard Credit Cards.",
+   "category": "Other",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/019adc07-51c4-41a4-9afb-0070988ccc43/shangrilamastercard.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/shangri-la-health-club",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "dfcc-ministry-of-crab",
+   "bank": "DFCC",
+   "merchant": "Ministry of Crab with DFCC Mastercard Credit Card",
+   "discount": "20%",
+   "description": "20% Savings on dine-in food at Ministry of Crab with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid from 14th to 24th December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/472f4742-1fe7-433a-a6d3-edee5827f59e/crabofministry.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ministry-of-crab",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-noelines-wellness",
+   "bank": "DFCC",
+   "merchant": "Noeline's Wellness with DFCC Mastercard Credit Card",
+   "discount": "20%",
+   "description": "20% Savings on any wellness services at Noeline's Wellness with DFCC Mastercard Credit Card.",
+   "category": "Health",
+   "city": "",
+   "period": "Valid from 20th November 2026 to 15th January 2027",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c6cf7c80-4c01-4a00-ac96-c623411f7252/Noeliness.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/noelines-wellness",
+   "updated_at": "",
+   "end_date": "2027-01-15",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-alankara-jewellery-2",
+   "bank": "DFCC",
+   "merchant": "Alankara Jewellery with DFCC Mastercard Credit Card",
+   "discount": "30%",
+   "description": "30% Savings on tag price at Alankara Jewellery with DFCC Mastercard Credit Card.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid from 20th November to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ec913ef3-c2c0-4345-bb5a-680df72669f7/alaankarajewellery.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/alankara-jewellery-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "dfcc-cafe-colombo-3",
    "bank": "DFCC",
    "merchant": "Café Colombo with DFCC Mastercard Credit Card",
@@ -65649,258 +66080,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "dfcc-aadya-tea-bungalows",
-   "bank": "DFCC",
-   "merchant": "Aadya Tea Bungalows with DFCC Mastercard Credit Card",
-   "discount": "30%",
-   "description": "30% Savings on rates at Aadya Tea Bungalows with DFCC Mastercard Credit Card.",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid till 20th December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dccca1e6-44ae-44ce-9dc3-426322abfcf6/Adyateabango.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aadya-tea-bungalows",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-aarunya-nature-resort-kandy",
-   "bank": "DFCC",
-   "merchant": "Aarunya Nature Resort with DFCC Mastercard Credit Card",
-   "discount": "30%",
-   "description": "30% Savings on rates at Aarunya Nature Resort with DFCC Mastercard Credit Card.",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid till 20th December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2b79f479-f714-4274-bf84-e092387898f0/Arunyanatureresort.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aarunya-nature-resort-kandy",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-aavya-cove-balapitiya-2",
-   "bank": "DFCC",
-   "merchant": "Aavya Cove Villas with DFCC Mastercard Credit Card",
-   "discount": "30%",
-   "description": "30% Savings on rates at Aavya Cove Villas with DFCC Mastercard Credit Card.",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid till 20th December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/47309c3f-76f4-4605-94de-4d4649cdaa80/AAvyacove.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aavya-cove-balapitiya-2",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-alankara-jewellery-2",
-   "bank": "DFCC",
-   "merchant": "Alankara Jewellery with DFCC Mastercard Credit Card",
-   "discount": "30%",
-   "description": "30% Savings on tag price at Alankara Jewellery with DFCC Mastercard Credit Card.",
-   "category": "Jewellery",
-   "city": "",
-   "period": "Valid from 20th November to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ec913ef3-c2c0-4345-bb5a-680df72669f7/alaankarajewellery.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/alankara-jewellery-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-baskin-robbins-3",
-   "bank": "DFCC",
-   "merchant": "Baskin Robbins with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "15% Savings for bills above Rs. 1,500/- at Baskin Robbins with DFCC Mastercard Credit Card.",
-   "category": "Other",
-   "city": "",
-   "period": "Valid from 20th November to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f4a9f7f3-93b3-4f29-8bea-de40a56b1e79/Baskinrobbins.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/baskin-robbins-3",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-bc-lifestyle-studio",
-   "bank": "DFCC",
-   "merchant": "BC Lifestyle Studio with DFCC Mastercard Credit Card",
-   "discount": "10%",
-   "description": "10% Savings on hair, beauty and nail services for bills above Rs. 10.000/- at BC Lifestyle Studio with DFCC Mastercard Credit Card.",
-   "category": "Health",
-   "city": "",
-   "period": "Valid from 25th to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/21564d96-8814-40f8-a475-b38a52a6191d/Lifestylebc.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bc-lifestyle-studio",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-burger-king-4",
-   "bank": "DFCC",
-   "merchant": "Burger King with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "15% Savings for bills above Rs. 3,000/- at Burger King with DFCC Mastercard Credit Card.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid from 20th November to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cd464bee-d27c-4510-9ee1-e8d8c3a264ff/burgerking.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/burger-king-4",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-popeyes-3",
-   "bank": "DFCC",
-   "merchant": "POPEYES with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "15% Savings for bills above Rs. 3,000/- at POPEYES with DFCC Mastercard Credit Card.",
-   "category": "Other",
-   "city": "",
-   "period": "Valid from 20th November to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/36e03f6d-e6c6-40c0-91c2-38433a70741b/Popeyes.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/popeyes-3",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-crystal-jade-2746",
-   "bank": "DFCC",
-   "merchant": "Crystal Jade with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "15% Savings for bills above Rs. 20,000/- at Crystal Jade with DFCC Mastercard Credit Card.",
-   "category": "Other",
-   "city": "",
-   "period": "Valid from 20th November to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f0cf3255-0bb4-4206-95c0-6a38cf836ece/Crystaljade.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crystal-jade-2746",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-delifrance-3",
-   "bank": "DFCC",
-   "merchant": "Delifrance with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "15% Savings for bills above Rs. 2,500/- at Delifrance with DFCC Mastercard Credit Card.",
-   "category": "Other",
-   "city": "",
-   "period": "Valid from 20th November to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a864977c-e905-4eb8-b5d8-0a021aac0396/Delifrance.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/delifrance-3",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-ministry-of-crab",
-   "bank": "DFCC",
-   "merchant": "Ministry of Crab with DFCC Mastercard Credit Card",
-   "discount": "20%",
-   "description": "20% Savings on dine-in food at Ministry of Crab with DFCC Mastercard Credit Card.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid from 14th to 24th December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/472f4742-1fe7-433a-a6d3-edee5827f59e/crabofministry.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ministry-of-crab",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "dfcc-noelines-wellness",
-   "bank": "DFCC",
-   "merchant": "Noeline's Wellness with DFCC Mastercard Credit Card",
-   "discount": "20%",
-   "description": "20% Savings on any wellness services at Noeline's Wellness with DFCC Mastercard Credit Card.",
-   "category": "Health",
-   "city": "",
-   "period": "Valid from 20th November 2026 to 15th January 2027",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c6cf7c80-4c01-4a00-ac96-c623411f7252/Noeliness.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/noelines-wellness",
-   "updated_at": "",
-   "end_date": "2027-01-15",
-   "first_seen": "2026-12-07"
   },
   {
    "id": "dfcc-green-solar",
