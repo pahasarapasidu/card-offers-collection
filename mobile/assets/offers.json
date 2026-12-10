@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T03:10:14Z",
- "offer_count": 3253,
+ "generated_at": "2026-12-10T14:30:42Z",
+ "offer_count": 3289,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -13,6 +13,231 @@
   "Seylan Bank"
  ],
  "offers": [
+  {
+   "id": "sampath-3954",
+   "bank": "Sampath Bank",
+   "merchant": "Cinnamon Bey Beruwala",
+   "discount": "Flash Offer",
+   "description": "20% Discount on Double & Triple room bookings on FB basis stays at Cinnamon Bay,Beruwala for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "",
+   "period": "2026-12-10 to 2026-12-16",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Booking Period - Valid from 12th to 16th December 2026 Stay Period - Valid from 21st to 25th December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Promotion will be valid on 12th to 16th December 2026 4. Blackout periods will apply where applicable. 5. Offer extended only for direct bookings made via www.cinnamonhotels.com/Global using promo code: SAM20 and through the Cinnamon Global Call Center 0112 161 161. 6. Cardholders may book multiple rooms in a single transaction, subject to availability. 7. Reservations are non-refundable & non-transferable. 8. Discount is applicable for all room categories. 9. Government taxes and rates to be included and are subject to change without prior notice. 10. Cardholder is required to submit the credit card & a valid NIC/passport upon arrival at the Hotel for verification purposes, otherwise the Best Available Rate of the day will be applied. 11. Reservations will be confirmed subject to availability. 12. Offer will not be applicable on upgrades, extras and supplements. 13. The offer is not valid for group or corporate events / functions. 14. The offer is only applicable for mentioned properties. 15. The offer cannot be combined with any other existing offers. 16. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotels and any claim by the Cardholder against the Hotels will not relieve the Cardholder from his/her obligation or repayment to the Bank. 17. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 18. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 19. In the event of any dispute, the decision of the Bank shall be final. 20. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 21. The Bank reserves the right to amend/withdraw this offer at its sole discretion",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_8abb7ed5af_4b03178ca5_9e3029c8e1",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T06:43:50.000Z",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3951",
+   "bank": "Sampath Bank",
+   "merchant": "The Riverston Grand",
+   "discount": "Up to 20% Discount",
+   "description": "Up to 20% Discount on Double & Triple room bookings on Bed and breakfast basis stays at The Riverston Grand, Rattota for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Hotels",
+   "city": "Rattota",
+   "period": "2026-12-10 to 2027-01-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period : Valid from 01st January to 31st January 2027 Discount Breakdown Monday to Thursday - 20% Friday to Sunday - 10%",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Cardholder must be present at the duration of booked stay period for the offer to be valid. 5. This offer is non-refundable and Rates are subject to change at any time prior to a confirmed booking. 6. Discount will not be applicable on upgrades, extras and supplements. 7. Reservations will be confirmed subject to availability. 8. The offer is not valid for corporate events / functions. 9. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 10. The offer cannot be combined with any other existing offer. 11. The offer will be valid on local standard room rates and will not apply on any special promotional rates. 12. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 16. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_420a3c6018_ec8623b260_6c59db1c95",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T06:43:03.000Z",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3937",
+   "bank": "Sampath Bank",
+   "merchant": "The Palace by Ocean",
+   "discount": "20% Discount",
+   "description": "20% Discount on double & family room bookings on bed and breakfast, half board & full board basis stays at The Palace by Ocean, Ahungalla for Sampath Mastercard and Visa Credit Cardholders.",
+   "category": "Hotels",
+   "city": "Ahungalla",
+   "period": "2026-12-09 to 2027-02-28",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period : Valid till 28th February 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Cardholder must be present at the duration of booked stay period for the offer to be valid. 5. This offer is non-refundable and Rates are subject to change at any time prior to a confirmed booking. 6. Discount will not be applicable on upgrades, extras and supplements. 7. Reservations will be confirmed subject to availability. 8. The offer is not valid for corporate events / functions. 9. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 10. The offer cannot be combined with any other existing offer. 11. The offer will be valid on local standard room rates and will not apply on any special promotional rates. 12. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 16. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_5c0d037187_9392ec08b3_1da952cb13",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:31:09.000Z",
+   "end_date": "2027-02-28",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3936",
+   "bank": "Sampath Bank",
+   "merchant": "Anantara Kalutara Resort | Avani Kalutara Resort",
+   "discount": "Special Rates",
+   "description": "Special rates on double room bookings on bed and breakfast,half board,full board basis stays at Anantara Kalutara Resort and Avani Kalutara Resort for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmember",
+   "category": "Hotels",
+   "city": "",
+   "period": "2026-12-09 to 2026-12-16",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Booking Period - Valid till 16th December 2026 Stay Period - Valid from 16th to 23rd December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers(Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Full deposit is required to guarantee the reservation and is non-refundable. 4. Reservations to be made via website or by way of making a call to the reservation numbers. 5. Book directly with reservations number 0347226060 | reservations.srilanka@minor.com. 6. Blackout periods apply. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Offer is not applicable for reservation of Villas and Suites. 10. Cardholder must be present at the duration of booked stay period for the offer to be valid. 11. Cardholder is required to submit the credit card & NIC/passport upon arrival at the Hotel for verification purposes, otherwise the ‘Best Available Rate’ of the day will be applied. 12. The Partner Hotel may restrict certain services/facilities as per the health guidelines and protocols. 13. Offer will not be applicable on upgrades, extras and supplements. 14. The offer is not valid for corporate events / functions. 15. The offer cannot be combined with any other existing offers. 16. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with Minor Hotels and any claim by the Cardholder against Minor Hotels will not relieve the Cardholder from his/her obligation or repayment to the Bank. 17. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 18. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 19. In the event of any dispute, the decision of the Bank shall be final. 20. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 21. The Bank reserves the right to amend/withdraw this offer at its sole discretion",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_00e1d9fa5f_9cdc219f0c_f795a136ce",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:31:01.000Z",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3935",
+   "bank": "Sampath Bank",
+   "merchant": "Wattura Resort and Spa",
+   "discount": "Flash Offer",
+   "description": "30% Discount on double & triple room bookings on half board and full board basis stays at Wattura Resort, Waikkal for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Waikkal",
+   "period": "2026-12-09 to 2026-12-14",
+   "card_types": [
+    "amex",
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Booking Period - Valid from 10th to 14th December 2026 Stay Period - Valid untill 31st January 2027 Blackout Dates - 24th,25th & 31st December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Cards or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Offer is only applicable for Half Board & Full board basis. 4. Reservations to be made by way of making a call to the reservation number or email. 5. The offer will not be applicable for reservations made through any other platforms. 6. A maximum of 5 rooms per credit card can be booked. 7. Reservations will be confirmed subject to availability. 8. Cardholder must be present at the duration of booked stay period for the offer to be valid. 9. Offer will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Partner Hotel and any claim by the Cardholder against the partner Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_eb89e6a6da_67b20c389e_6d97c468bb",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:30:52.000Z",
+   "end_date": "2026-12-14",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3934",
+   "bank": "Sampath Bank",
+   "merchant": "Thimbiri Wewa Resort",
+   "discount": "25% Discount",
+   "description": "25% Discount on double & triple room bookings on bed & breakfast, half board & full board basis stays at Thimbiri Wewa Resort, Wilpattu for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Wilpattu",
+   "period": "2026-12-09 to 2027-01-31",
+   "card_types": [
+    "amex",
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st January 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit/Debit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit/Debit or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. Blackout dates may apply. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 12. The offer cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 15. The general Terms & Conditions of Sampath Bank and Partner shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_3d0891f1d4_fd8b16c81b_4bf42c4c75",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:30:43.000Z",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3933",
+   "bank": "Sampath Bank",
+   "merchant": "Hotel Athgira",
+   "discount": "35% Discount",
+   "description": "35% Discount on Double & Triple room bookings on half board basis stays at Hotel Athgira,Udawalawa for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Hotels",
+   "city": "Udawalawa",
+   "period": "2026-12-09 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only half board meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_567cfafc15_615913acd9_4d4edffcbc",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:30:32.000Z",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3926",
+   "bank": "Sampath Bank",
+   "merchant": "Hotel Alakamanda",
+   "discount": "40% Discount",
+   "description": "40% Discount on double & triple room bookings on bed and breakfast, half board and full board basis stays at Hotel Alakamanda, Anuradhapura for Sampath Bank Mastercard, Visa Credit Cardholders and Sampath Bank American Expresss® Platinum Ultramiles Credit Cardmembers.",
+   "category": "Hotels",
+   "city": "Anuradhapura",
+   "period": "2026-12-09 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period – Valid till 31st December 2026 Applicable Room Category - Deluxe Rooms",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Offer is non-refundable. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. The offer will not be applicable for reservations made through any other platforms. 7. Reservations will be confirmed subject to availability. 8. Discount will not be applicable on upgrades, extras and supplements. 9. The offer is not valid for corporate events / functions. 10. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and the partner shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_f96d9625d6_fd83c712e5_de61bdc165",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:28:54.000Z",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3925",
+   "bank": "Sampath Bank",
+   "merchant": "Elephant Trail",
+   "discount": "35% Discount",
+   "description": "35% Discount on Double & Triple room bookings on full board basis stays at Elephant Trail,Udawalawa for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Hotels",
+   "city": "Udawalawa",
+   "period": "2026-12-09 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only full board meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_7249bdb0d7_e6ffce54cb_600858b5d9",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:28:45.000Z",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sampath-3924",
+   "bank": "Sampath Bank",
+   "merchant": "Athgira River Camp",
+   "discount": "35% Discount",
+   "description": "35% Discount on Double & Triple room bookings on full board basis stays at Athgira River Camp,Udawalawa for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Hotels",
+   "city": "Udawalawa",
+   "period": "2026-12-09 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st December 2026",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only full board meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_48da215a28_849f63fa5d_b15ee72b00",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T04:28:35.000Z",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
   {
    "id": "sampath-3880",
    "bank": "Sampath Bank",
@@ -1152,6 +1377,29 @@
    "updated_at": "2026-11-16T05:11:16.000Z",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "sampath-3948",
+   "bank": "Sampath Bank",
+   "merchant": "Daraz.lk",
+   "discount": "Additional Up to 12% Discount",
+   "description": "Daraz 12.12 Campaign Offer 1: Additional 12% OFF sitewide at www.daraz.lk & Daraz Mobile App for the orders above Rs.5,000/- for all Sampath Mastercard & Visa Credit Cardholders Offer 2: Additional 10% OFF sitewide at www.daraz.lk & Daraz Mobile App for the order above Rs.3,500/- for all Sampath Mastercard & Visa Debit Cardholders 1st Rush Hour Offer Offer: Additional 15% OFF sitewide at www.daraz.lk & Daraz Mobile App at Rush Hour for the orders above Rs.3,500/- for all Sampath Mastercard & Visa Credit Cardholders 2nd Rush Hour Offer Offer: Additional 15% OFF sitewide at www.daraz.lk & Daraz Mobile App at Rush Hour for the orders above Rs.3,500/- for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Online",
+   "city": "",
+   "period": "2026-12-08 to 2026-12-20",
+   "card_types": [
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Daraz 12.12 Campaign Offer 1 *Max discount will be capped at Rs.1,500/- per transaction for Credit Cards. *Offer will be valid only for orders above Rs.5,000/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Offer 2 *Max discount will be capped at Rs.450/- per transaction for Debit Cards. *Offer will be valid only for orders above Rs.3,500/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 11th December at 8 PM to 20th December 2026 1st Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for orders above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 11th December to 2 AM on 12th December 2026 . *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 11th December to 2 AM on 12th December 2026 2nd Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for orders above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 18th December to 2 AM on 19th December 2026 . *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 18th December to 2 AM on 19th December 2026",
+   "terms": "1. This offer is valid only for Sampath Mastercard/Visa Credit & Debit Cardholders (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard/Visa Credit or Debit Card. 3. Offer is valid from 11th December at 8 PM to 20th November 2026. 4. Daraz 12.12 Campaign Offer 1 *Max discount will be capped at Rs.1,500/- per transaction for Credit Cards. *Offer will be valid only for the order above Rs.5,000/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Offer 2 *Max discount will be capped at Rs.450/- per transaction for Debit Cards. *Offer will be valid only for the orders above Rs.3,500/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 11th December 8 PM to 20th December 2026 5. 1st Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for the order above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 11th December to 2 AM on 12th December 2026. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 11th December to 2 AM on 12th December 2026 6. 2nd Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for the order above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 18th December to 2 AM on 19th December 2026. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 18th December to 2 AM on 19th December 2026 7. Vouchers are offered based on an allocated budget and may run out once the budget limit is reached. 8. It is mandatory to collect the Bank voucher in order to avail the discount (without collecting, discount will not apply on payment page). 9. Failure to collect the bank voucher, the discount will not apply although the transaction can be completed without discount. 10. If a transaction is performed on a Bank Card without collecting the bank voucher and discount is not availed, it will be treated as final and customer will not be eligible for a discount. 11. This offer cannot be combined with any other existing offers and only one bank voucher can be redeemed on one transaction (multiple bank vouchers cannot be applied on one transaction). 12. Cardholder needs to collect the relevant voucher based on the payment type. 13. Every discount transaction on bank day will require collecting the bank voucher again (01 voucher collection is valid for 01 discount transaction only). 14. A bank voucher can only be collected and redeemed on the specific promotion day, after which it will expire. 15. Discount is not applicable on Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. 16. Spending made under above promotion will not qualify for the accumulation of UltraRewards Loyalty points. 17. The Bank accepts no responsibility in any way for any goods or services purchased and any dispute relating to the same should be resolved by the Cardholder directly with the Partner and any claim by the Cardholder against the Partner will not relieve the Cardholder from his/ her obligation or repayment to the Bank. 18. The general Terms & Conditions of Sampath Bank PLC and the Partners shall apply. 19. In the event of any dispute, the decision of the Bank shall be final. 20. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 21. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_e9bf9bfd15_beac5fb2b4_cf62bae499",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-10T06:42:12.000Z",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "sampath-3814",
@@ -9412,6 +9660,26 @@
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": ""
+  },
+  {
+   "id": "hnb-4911",
+   "bank": "HNB",
+   "merchant": "SaveMor Chandra Super",
+   "discount": "20% off",
+   "description": "20% off on bills above LKR 3,000 at SaveMor Chandra Super - Piliyandala",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/%20SaveMor%20Chandra%20Super/SaveMorChandraSuper.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4911",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "hnb-4315",
@@ -18449,26 +18717,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "hnb-4565",
-   "bank": "HNB",
-   "merchant": "Arienti",
-   "discount": "20% off",
-   "description": "20% off at Arienti",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-09 & 2026-12-10",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Arienti/Arienti.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4565",
-   "updated_at": "",
-   "end_date": "2026-12-10",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "hnb-4489",
    "bank": "HNB",
    "merchant": "Supul",
@@ -18507,6 +18755,27 @@
    "updated_at": "",
    "end_date": "2026-12-11",
    "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4528",
+   "bank": "HNB",
+   "merchant": "TFS",
+   "discount": "10% off",
+   "description": "10% off at TFS",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-01 & 2026-12-02, 2026-12-10 & 2026-12-11",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/TFS/TFS.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4528",
+   "updated_at": "",
+   "end_date": "2026-12-11",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "hnb-4649",
@@ -18589,26 +18858,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "id": "hnb-4438",
-   "bank": "HNB",
-   "merchant": "EKKO NEW",
-   "discount": "15% off",
-   "description": "15% off at EKKO",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/EKKO%20NEW/EKKONEW.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4438",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4640",
    "bank": "HNB",
    "merchant": "Visaga",
@@ -18647,6 +18896,406 @@
    "updated_at": "",
    "end_date": "2026-12-11",
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "hnb-4566",
+   "bank": "HNB",
+   "merchant": "SAFFANS",
+   "discount": "25% off",
+   "description": "25% off at SAFFANS",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SAFFANS/SAFFANS.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4566",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4567",
+   "bank": "HNB",
+   "merchant": "SAFFANS",
+   "discount": "10% off",
+   "description": "10% off at SAFFANS",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SAFFANS/SAFFANS.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4567",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4482",
+   "bank": "HNB",
+   "merchant": "Thilakma",
+   "discount": "25% off",
+   "description": "25% off at Thilakma",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-11 & 2026-12-23",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4482",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4483",
+   "bank": "HNB",
+   "merchant": "Thilakma",
+   "discount": "10% off",
+   "description": "10% off at Thilakma",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4483",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4656",
+   "bank": "HNB",
+   "merchant": "Prasad Textiles",
+   "discount": "20% off",
+   "description": "20% off at Prasad Textile",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Textiles/PrasadTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4656",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "hnb-4655",
+   "bank": "HNB",
+   "merchant": "Prasad Fashion Square",
+   "discount": "20% off",
+   "description": "20% off at Prasad Fashion Square",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Fashion%20Square/PrasadFashionSquare.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4655",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "hnb-4484",
+   "bank": "HNB",
+   "merchant": "SPA CEYLON",
+   "discount": "20% off",
+   "description": "20% off at Spa Ceylon",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SPA%20CEYLON/SPACEYLON.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4484",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4734",
+   "bank": "HNB",
+   "merchant": "Thilakawardhana Textiles | Thilakawardhana Shoes | Thilakawardhana Blossoms",
+   "discount": "10% off",
+   "description": "10% off at Thilakawardhana Textiles, Shoes & Blossoms",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-11 & 2026-12-12",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/thilakawardhana-textiles-shoes-blossoms.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4734",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4511",
+   "bank": "HNB",
+   "merchant": "COOL PLANET",
+   "discount": "25% off",
+   "description": "25% off at Cool Planet | Exibit | Nick Nack | Moonstone | Forever 21",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/COOL%20PLANET/COOLPLANET.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4511",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "hnb-4512",
+   "bank": "HNB",
+   "merchant": "COOL PLANET",
+   "discount": "10% off",
+   "description": "10% off at Cool Planet | Exibit | Nick Nack | Moonstone | Forever 21",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/COOL%20PLANET/COOLPLANET.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4512",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "hnb-4475",
+   "bank": "HNB",
+   "merchant": "Fashion Bug",
+   "discount": "25% off",
+   "description": "25% off at Fashion Bug",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/fashion-bug.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4475",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4476",
+   "bank": "HNB",
+   "merchant": "Fashion Bug",
+   "discount": "10% off",
+   "description": "10% off at Fashion Bug",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/fashion-bug.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4476",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4429",
+   "bank": "HNB",
+   "merchant": "HOUSE OF FASHIONS",
+   "discount": "25% off",
+   "description": "25% off at House of fashions",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-fashion-logo-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4429",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
+   "id": "hnb-4568",
+   "bank": "HNB",
+   "merchant": "Gflock",
+   "discount": "25% off",
+   "description": "25% off at Gflock",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Gflock/Gflock.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4568",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4569",
+   "bank": "HNB",
+   "merchant": "Gflock",
+   "discount": "10% off",
+   "description": "10% off at Gflock",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Gflock/Gflock.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4569",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4486",
+   "bank": "HNB",
+   "merchant": "Kelly Felder | Scylla Zelus | Redvers Buller",
+   "discount": "25% off",
+   "description": "25% off at Kelly Felder | Scylla Zelus | Redvers Buller",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Kelly%20Felder%20%7C%20Scylla%20Zelus%20%7C%20Redvers%20Buller/KellyFelder%7CScyllaZelus%7CRedversBuller.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4486",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4487",
+   "bank": "HNB",
+   "merchant": "Kelly Felder | Scylla Zelus | Redvers Buller",
+   "discount": "10% off",
+   "description": "10% off at Kelly Felder | Scylla Zelus | Redvers Buller",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Kelly%20Felder%20%7C%20Scylla%20Zelus%20%7C%20Redvers%20Buller/KellyFelder%7CScyllaZelus%7CRedversBuller.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4487",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4488",
+   "bank": "HNB",
+   "merchant": "Sriyani Dress Point",
+   "discount": "25% off",
+   "description": "25% off at Sriyani Dress Point",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Sriyani%20Dress%20Point/SriyaniDressPoint.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4488",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4565",
+   "bank": "HNB",
+   "merchant": "Arienti",
+   "discount": "20% off",
+   "description": "20% off at Arienti",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-09 & 2026-12-10",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Arienti/Arienti.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4565",
+   "updated_at": "",
+   "end_date": "2026-12-10",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4438",
+   "bank": "HNB",
+   "merchant": "EKKO NEW",
+   "discount": "15% off",
+   "description": "15% off at EKKO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-12 & 2026-12-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/EKKO%20NEW/EKKONEW.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4438",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": ""
   },
   {
    "id": "hnb-4495",
@@ -18855,106 +19504,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "id": "hnb-4566",
-   "bank": "HNB",
-   "merchant": "SAFFANS",
-   "discount": "25% off",
-   "description": "25% off at SAFFANS",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-11 & 2026-12-12",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SAFFANS/SAFFANS.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4566",
-   "updated_at": "",
-   "end_date": "2026-12-12",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4567",
-   "bank": "HNB",
-   "merchant": "SAFFANS",
-   "discount": "10% off",
-   "description": "10% off at SAFFANS",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-11 & 2026-12-12",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SAFFANS/SAFFANS.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4567",
-   "updated_at": "",
-   "end_date": "2026-12-12",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4655",
-   "bank": "HNB",
-   "merchant": "Prasad Fashion Square",
-   "discount": "20% off",
-   "description": "20% off at Prasad Fashion Square",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-11 & 2026-12-12",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Fashion%20Square/PrasadFashionSquare.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4655",
-   "updated_at": "",
-   "end_date": "2026-12-12",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "hnb-4656",
-   "bank": "HNB",
-   "merchant": "Prasad Textiles",
-   "discount": "20% off",
-   "description": "20% off at Prasad Textile",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-11 & 2026-12-12",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Textiles/PrasadTextiles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4656",
-   "updated_at": "",
-   "end_date": "2026-12-12",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "hnb-4484",
-   "bank": "HNB",
-   "merchant": "SPA CEYLON",
-   "discount": "20% off",
-   "description": "20% off at Spa Ceylon",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-11 & 2026-12-12",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SPA%20CEYLON/SPACEYLON.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4484",
-   "updated_at": "",
-   "end_date": "2026-12-12",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "hnb-4672",
    "bank": "HNB",
    "merchant": "Mikigans",
@@ -18993,246 +19542,6 @@
    "updated_at": "",
    "end_date": "2026-12-13",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4482",
-   "bank": "HNB",
-   "merchant": "Thilakma",
-   "discount": "25% off",
-   "description": "25% off at Thilakma",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-11 & 2026-12-23",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4482",
-   "updated_at": "",
-   "end_date": "2026-12-23",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4483",
-   "bank": "HNB",
-   "merchant": "Thilakma",
-   "discount": "10% off",
-   "description": "10% off at Thilakma",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-31",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4483",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4734",
-   "bank": "HNB",
-   "merchant": "Thilakawardhana Textiles | Thilakawardhana Shoes | Thilakawardhana Blossoms",
-   "discount": "10% off",
-   "description": "10% off at Thilakawardhana Textiles, Shoes & Blossoms",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-11 & 2026-12-12",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/thilakawardhana-textiles-shoes-blossoms.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4734",
-   "updated_at": "",
-   "end_date": "2026-12-12",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4429",
-   "bank": "HNB",
-   "merchant": "HOUSE OF FASHIONS",
-   "discount": "25% off",
-   "description": "25% off at House of fashions",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-fashion-logo-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4429",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4511",
-   "bank": "HNB",
-   "merchant": "COOL PLANET",
-   "discount": "25% off",
-   "description": "25% off at Cool Planet | Exibit | Nick Nack | Moonstone | Forever 21",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/COOL%20PLANET/COOLPLANET.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4511",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4512",
-   "bank": "HNB",
-   "merchant": "COOL PLANET",
-   "discount": "10% off",
-   "description": "10% off at Cool Planet | Exibit | Nick Nack | Moonstone | Forever 21",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/COOL%20PLANET/COOLPLANET.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4512",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4475",
-   "bank": "HNB",
-   "merchant": "Fashion Bug",
-   "discount": "25% off",
-   "description": "25% off at Fashion Bug",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/fashion-bug.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4475",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4476",
-   "bank": "HNB",
-   "merchant": "Fashion Bug",
-   "discount": "10% off",
-   "description": "10% off at Fashion Bug",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/fashion-bug.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4476",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4568",
-   "bank": "HNB",
-   "merchant": "Gflock",
-   "discount": "25% off",
-   "description": "25% off at Gflock",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Gflock/Gflock.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4568",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4569",
-   "bank": "HNB",
-   "merchant": "Gflock",
-   "discount": "10% off",
-   "description": "10% off at Gflock",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Gflock/Gflock.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4569",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4486",
-   "bank": "HNB",
-   "merchant": "Kelly Felder | Scylla Zelus | Redvers Buller",
-   "discount": "25% off",
-   "description": "25% off at Kelly Felder | Scylla Zelus | Redvers Buller",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Kelly%20Felder%20%7C%20Scylla%20Zelus%20%7C%20Redvers%20Buller/KellyFelder%7CScyllaZelus%7CRedversBuller.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4486",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4487",
-   "bank": "HNB",
-   "merchant": "Kelly Felder | Scylla Zelus | Redvers Buller",
-   "discount": "10% off",
-   "description": "10% off at Kelly Felder | Scylla Zelus | Redvers Buller",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-12 & 2026-12-13",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Kelly%20Felder%20%7C%20Scylla%20Zelus%20%7C%20Redvers%20Buller/KellyFelder%7CScyllaZelus%7CRedversBuller.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4487",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-20"
   },
   {
    "id": "hnb-4630",
@@ -19939,26 +20248,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4479",
    "updated_at": "",
    "end_date": "2026-12-19",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4488",
-   "bank": "HNB",
-   "merchant": "Sriyani Dress Point",
-   "discount": "25% off",
-   "description": "25% off at Sriyani Dress Point",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sriyani%20Dress%20Point/SriyaniDressPoint.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4488",
-   "updated_at": "",
-   "end_date": "2026-12-13",
    "first_seen": "2026-11-20"
   },
   {
@@ -23353,27 +23642,6 @@
    "updated_at": "",
    "end_date": "2026-12-22",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4528",
-   "bank": "HNB",
-   "merchant": "TFS",
-   "discount": "10% off",
-   "description": "10% off at TFS",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-01 & 2026-12-02, 2026-12-10 & 2026-12-11",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TFS/TFS.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4528",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-11-25"
   },
   {
    "id": "hnb-4563",
@@ -32312,6 +32580,24 @@
    "first_seen": "2026-11-20"
   },
   {
+   "id": "seylan-makeen-bookshop-1",
+   "bank": "Seylan Bank",
+   "merchant": "MAKEEN BOOKSHOP",
+   "discount": "Up to 50%",
+   "description": "Up to 50% Savings with your Seylan Cards...",
+   "category": "Other",
+   "city": "",
+   "period": "2026-12-12 to 2026-12-14",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.seylan.lk/uploads/MAKEEN-BOOKS.jpg",
+   "source_url": "https://www.seylan.lk/makeen-bookshop-1",
+   "updated_at": "",
+   "end_date": "2026-12-14",
+   "first_seen": ""
+  },
+  {
    "id": "seylan-stripes-checks-inc-1",
    "bank": "Seylan Bank",
    "merchant": "Stripes & Checks Inc",
@@ -36477,26 +36763,6 @@
    "terms": "",
    "image_url": "https://www.seylan.lk/uploads/wimaladharma-&-sons.jpg",
    "source_url": "https://www.seylan.lk/wimaladharma-sons-2",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-makeen-bookshop-1",
-   "bank": "Seylan Bank",
-   "merchant": "MAKEEN BOOKSHOP",
-   "discount": "15% OFF",
-   "description": "15% OFF on Children’s Novels, General Books with 0% Instalment Plans with your Seylan Credit Card...",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "2026-10-01 to 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/MAKEEN-BOOKS.jpg",
-   "source_url": "https://www.seylan.lk/makeen-bookshop-1",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -43468,6 +43734,26 @@
    "first_seen": ""
   },
   {
+   "id": "ndb-10606",
+   "bank": "NDB",
+   "merchant": "Pigeon Island Beach Resort",
+   "discount": "25% Savings",
+   "description": "25% Savings on Reservations",
+   "category": "Hotels",
+   "city": "",
+   "period": "15th October - 15th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/55b5bacd-ccd9-4fc3-b6a0-64617a1fc0ef-pigeon-island-01-2.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10606",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": ""
+  },
+  {
    "id": "ndb-10593",
    "bank": "NDB",
    "merchant": "Blooming Breakfast Resto Bar & Cafe",
@@ -43544,26 +43830,6 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10597",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-10598",
-   "bank": "NDB",
-   "merchant": "Visa",
-   "discount": "",
-   "description": "Discover Taiwan’s Finest with Visa: Exclusive October Privileges!",
-   "category": "Other",
-   "city": "",
-   "period": "Until 30th June 2027",
-   "card_types": [
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/8084a955-a300-40a5-b385-6697cf87dbd4-visa-taiwan.png",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10598",
-   "updated_at": "",
-   "end_date": "2027-06-30",
    "first_seen": ""
   },
   {
@@ -43670,26 +43936,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-10606",
-   "bank": "NDB",
-   "merchant": "Pigeon Island Beach Resort",
-   "discount": "25% Savings",
-   "description": "25% Savings on Reservations",
-   "category": "Hotels",
-   "city": "",
-   "period": "15th October - 15th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/55b5bacd-ccd9-4fc3-b6a0-64617a1fc0ef-pigeon-island-01-2.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10606",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
    "id": "ndb-10607",
    "bank": "NDB",
    "merchant": "The Kandy Furnishing House (Pvt) Ltd",
@@ -43729,66 +43975,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-10610",
-   "bank": "NDB",
-   "merchant": "Amaya Beach",
-   "discount": "38% Savings",
-   "description": "38% Savings on reservations",
-   "category": "Other",
-   "city": "",
-   "period": "Until 31st January 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/766e4314-511d-4c5e-8651-35172de97f18-amaya-beach.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10610",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-10611",
-   "bank": "NDB",
-   "merchant": "Amaya Lake",
-   "discount": "32% Savings",
-   "description": "32% Savings on reservations",
-   "category": "Other",
-   "city": "",
-   "period": "Until 31st January 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/01ad0e46-a4f7-4d12-9d70-8ef668497804-amaya-lake.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10611",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-10612",
-   "bank": "NDB",
-   "merchant": "Amaya Hills",
-   "discount": "38% Savings",
-   "description": "38% Savings on reservations",
-   "category": "Other",
-   "city": "",
-   "period": "Until 31st January 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/041b3e65-f977-46a0-b133-17043ef2c5f1-amaya-hills-background.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10612",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-03"
   },
   {
    "id": "ndb-10613",
@@ -43971,6 +44157,66 @@
    "first_seen": ""
   },
   {
+   "id": "ndb-10610",
+   "bank": "NDB",
+   "merchant": "Amaya Beach",
+   "discount": "38% Savings",
+   "description": "38% Savings on reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/766e4314-511d-4c5e-8651-35172de97f18-amaya-beach.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10610",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-10611",
+   "bank": "NDB",
+   "merchant": "Amaya Lake",
+   "discount": "32% Savings",
+   "description": "32% Savings on reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/01ad0e46-a4f7-4d12-9d70-8ef668497804-amaya-lake.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10611",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-10612",
+   "bank": "NDB",
+   "merchant": "Amaya Hills",
+   "discount": "38% Savings",
+   "description": "38% Savings on reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/041b3e65-f977-46a0-b133-17043ef2c5f1-amaya-hills-background.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10612",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "ndb-10637",
    "bank": "NDB",
    "merchant": "Oak Ray Sky Terrace",
@@ -44008,6 +44254,67 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10638",
    "updated_at": "",
    "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-10598",
+   "bank": "NDB",
+   "merchant": "Visa",
+   "discount": "",
+   "description": "Discover Taiwan’s Finest with Visa: Exclusive October Privileges!",
+   "category": "Other",
+   "city": "",
+   "period": "Until 30th June 2027",
+   "card_types": [
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/8084a955-a300-40a5-b385-6697cf87dbd4-visa-taiwan.png",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10598",
+   "updated_at": "",
+   "end_date": "2027-06-30",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-309",
+   "bank": "NDB",
+   "merchant": "Sheraton Kosgoda Turtle Beach Resort",
+   "discount": "",
+   "description": "Exclusive Offer for NDB Card Holders",
+   "category": "Hotels",
+   "city": "",
+   "period": "Until 19th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0ef72b27-4b4d-47f0-b138-a4977a22cfa9_sheraton-kosgoda-image.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/309",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-10634",
+   "bank": "NDB",
+   "merchant": "Palliyaguruge Jewellers",
+   "discount": "15% Savings",
+   "description": "15% Savings on Gemstones & Lab Grown Diamond Stones with Up to 36 months 0% installment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "18th & 19th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ec2bd2c1-c1b3-4bc9-81ce-72060d6e0f11-palliyaguruge-jewellers.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10634",
+   "updated_at": "",
+   "end_date": "2026-12-19",
    "first_seen": "2026-12-03"
   },
   {
@@ -44108,27 +44415,6 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/252",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-309",
-   "bank": "NDB",
-   "merchant": "Sheraton Kosgoda Turtle Beach Resort",
-   "discount": "",
-   "description": "Exclusive Offer for NDB Card Holders",
-   "category": "Hotels",
-   "city": "",
-   "period": "Until 19th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0ef72b27-4b4d-47f0-b138-a4977a22cfa9_sheraton-kosgoda-image.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/309",
-   "updated_at": "",
-   "end_date": "2026-12-19",
    "first_seen": ""
   },
   {
@@ -44273,26 +44559,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "ndb-10634",
-   "bank": "NDB",
-   "merchant": "Palliyaguruge Jewellers",
-   "discount": "15% Savings",
-   "description": "15% Savings on Gemstones & Lab Grown Diamond Stones with Up to 36 months 0% installment plans",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "18th & 19th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ec2bd2c1-c1b3-4bc9-81ce-72060d6e0f11-palliyaguruge-jewellers.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10634",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "ndb-10641",
    "bank": "NDB",
    "merchant": "Colombo Tools",
@@ -44400,26 +44666,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "ndb-25",
-   "bank": "NDB",
-   "merchant": "Special IPP Promotions",
-   "discount": "0%",
-   "description": "Up to 12 Months 0% installment plans on Hospital, Insurance & Auto Mobile Services",
-   "category": "Health",
-   "city": "",
-   "period": "Until 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1f7bdecc-cebe-40d3-be77-87c82a385ce4-12-months-ipp.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/25",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
    "id": "ndb-76",
    "bank": "NDB",
    "merchant": "Special IPP Promotions",
@@ -44437,6 +44683,26 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/76",
    "updated_at": "",
    "end_date": "2026-12-24",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-25",
+   "bank": "NDB",
+   "merchant": "Special IPP Promotions",
+   "discount": "0%",
+   "description": "Up to 12 Months 0% installment plans on Hospital, Insurance & Auto Mobile Services",
+   "category": "Health",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1f7bdecc-cebe-40d3-be77-87c82a385ce4-12-months-ipp.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/25",
+   "updated_at": "",
+   "end_date": "2026-12-31",
    "first_seen": ""
   },
   {
@@ -44481,27 +44747,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-367",
-   "bank": "NDB",
-   "merchant": "Visa",
-   "discount": "",
-   "description": "Explore Malaysia with Visa Offers !",
-   "category": "Other",
-   "city": "",
-   "period": "Until 30th September 2028",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/765d987e-22f4-420c-8b7f-6a3baa9c88ae_image001.png",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/367",
-   "updated_at": "",
-   "end_date": "2028-09-30",
-   "first_seen": ""
-  },
-  {
    "id": "ndb-10628",
    "bank": "NDB",
    "merchant": "Luxasella by Hairskiin",
@@ -44522,24 +44767,25 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-58",
+   "id": "ndb-367",
    "bank": "NDB",
-   "merchant": "Pelwehera Village Resort - Dambulla",
-   "discount": "35% Savings",
-   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Hotels",
+   "merchant": "Visa",
+   "discount": "",
+   "description": "Explore Malaysia with Visa Offers !",
+   "category": "Other",
    "city": "",
-   "period": "Until 30th April 2027",
+   "period": "Until 30th September 2028",
    "card_types": [
-    "credit"
+    "credit",
+    "visa"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c0368a4b-8217-4c48-810a-aef9d8c953e1_pelwehera-village-resort---dambulla.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/58",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/765d987e-22f4-420c-8b7f-6a3baa9c88ae_image001.png",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/367",
    "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
+   "end_date": "2028-09-30",
+   "first_seen": ""
   },
   {
    "id": "ndb-105",
@@ -44704,12 +44950,12 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-60",
+   "id": "ndb-58",
    "bank": "NDB",
-   "merchant": "Oak Ray Regency - Kandy",
+   "merchant": "Pelwehera Village Resort - Dambulla",
    "discount": "35% Savings",
    "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Other",
+   "category": "Hotels",
    "city": "",
    "period": "Until 30th April 2027",
    "card_types": [
@@ -44717,32 +44963,74 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d82ce460-f56e-4e1c-b5f2-27f3ccbc383b_oak-ray-regency---kandy.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/60",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c0368a4b-8217-4c48-810a-aef9d8c953e1_pelwehera-village-resort---dambulla.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/58",
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ndb-180",
+   "id": "ndb-455",
    "bank": "NDB",
-   "merchant": "Sarathchandra Textiles",
-   "discount": "10% Savings",
-   "description": "10% Savings on Credit & Debit cards",
+   "merchant": "Cotton Collection",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
    "category": "Fashion",
    "city": "",
-   "period": "27th & 31st December 2026",
+   "period": "10th & 11th December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/b370d35d-3425-4ff4-b95d-55f07de2d8ed_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/180",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/89105eb0-3bf0-43f2-830d-ec8edbe5cf9e_whatsapp-image-2024-11-20-at-10.23.49-am-(3).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/455",
    "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-11-28"
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ndb-457",
+   "bank": "NDB",
+   "merchant": "LUV SL",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "10th & 11th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3fd0631f-63a8-40a9-bba6-13451bf9a506_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/457",
+   "updated_at": "",
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ndb-339",
+   "bank": "NDB",
+   "merchant": "Amaara Forest Hotel",
+   "discount": "40% Savings",
+   "description": "40% Savings on Reservations",
+   "category": "Hotels",
+   "city": "",
+   "period": "Until 19th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c9c55ade-2751-4df2-9051-b80ce8be9a30_img-20241104-wa0008.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/339",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
   },
   {
    "id": "ndb-224",
@@ -44764,6 +45052,27 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ndb-180",
+   "bank": "NDB",
+   "merchant": "Sarathchandra Textiles",
+   "discount": "10% Savings",
+   "description": "10% Savings on Credit & Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "27th & 31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/b370d35d-3425-4ff4-b95d-55f07de2d8ed_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/180",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "ndb-236",
@@ -44847,69 +45156,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-339",
-   "bank": "NDB",
-   "merchant": "Amaara Forest Hotel",
-   "discount": "40% Savings",
-   "description": "40% Savings on Reservations",
-   "category": "Hotels",
-   "city": "",
-   "period": "Until 19th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c9c55ade-2751-4df2-9051-b80ce8be9a30_img-20241104-wa0008.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/339",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-455",
-   "bank": "NDB",
-   "merchant": "Cotton Collection",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "10th & 11th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/89105eb0-3bf0-43f2-830d-ec8edbe5cf9e_whatsapp-image-2024-11-20-at-10.23.49-am-(3).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/455",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "ndb-457",
-   "bank": "NDB",
-   "merchant": "LUV SL",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "10th & 11th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3fd0631f-63a8-40a9-bba6-13451bf9a506_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/457",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "ndb-10630",
    "bank": "NDB",
    "merchant": "Hairskiin ONE",
@@ -44930,9 +45176,9 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-61",
+   "id": "ndb-60",
    "bank": "NDB",
-   "merchant": "Oak Ray Ella Gap - Ella",
+   "merchant": "Oak Ray Regency - Kandy",
    "discount": "35% Savings",
    "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
    "category": "Other",
@@ -44943,51 +45189,94 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3f04aadd-c60e-4dda-81cc-6747ffaf0608_oak-ray-ella-gap---ella.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/61",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d82ce460-f56e-4e1c-b5f2-27f3ccbc383b_oak-ray-regency---kandy.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/60",
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ndb-74",
+   "id": "ndb-458",
    "bank": "NDB",
-   "merchant": "Adaar - Trincomalee",
-   "discount": "30% Savings",
-   "description": "30% Savings on reservations",
+   "merchant": "Arrow",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & Debit cards",
    "category": "Other",
    "city": "",
-   "period": "Until 31st January 2027",
+   "period": "10th & 11th December 2026",
    "card_types": [
-    "credit"
+    "credit",
+    "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/344e4994-7c0c-4fc6-ac93-4a99c05d6b79-adaar-trincomalee.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/74",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/b75dd300-07f3-4e1e-978f-8669b2f09fde_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/458",
    "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-03"
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-05"
   },
   {
-   "id": "ndb-108",
+   "id": "ndb-460",
    "bank": "NDB",
-   "merchant": "Siddhalepa Ayurveda Hospital",
-   "discount": "20% Discount",
-   "description": "20% Discount on Room rate for In-patients With 0% Installment plans Upto 12 months (Call & Convert)",
-   "category": "Health",
+   "merchant": "U S POLO - Odel",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Fashion",
    "city": "",
-   "period": "Until 31st December 2026",
+   "period": "10th & 11th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c4e56053-66b1-4c9f-b6f4-dd29f1f4c983_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/460",
+   "updated_at": "",
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ndb-413",
+   "bank": "NDB",
+   "merchant": "Wattura Resorts & Spas",
+   "discount": "30% Savings",
+   "description": "30% Savings on HB & FB Reservations",
+   "category": "Hotels",
+   "city": "",
+   "period": "09th - 12th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f13a5a86-ec33-4a0b-8a25-50873ccd0a75_hospitals.webp",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/108",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/8d90e948-f65b-4b8b-8b04-4764db12dee6-wattura-resort--spa.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/413",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2026-12-12",
    "first_seen": ""
+  },
+  {
+   "id": "ndb-216",
+   "bank": "NDB",
+   "merchant": "DSI Showrooms",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "21st & 22nd December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c99530f4-88a4-4628-b280-8c715916746b_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/216",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "ndb-160",
@@ -45009,6 +45298,44 @@
    "updated_at": "",
    "end_date": "2026-12-24",
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ndb-84",
+   "bank": "NDB",
+   "merchant": "Singer/ Singer Mega",
+   "discount": "Up to 60% savings",
+   "description": "Up to 60% savings on selected items with up to 36 months 0% installment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f86adcd8-9eda-4e53-91cc-e5778c9f89e9_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/84",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-108",
+   "bank": "NDB",
+   "merchant": "Siddhalepa Ayurveda Hospital",
+   "discount": "20% Discount",
+   "description": "20% Discount on Room rate for In-patients With 0% Installment plans Upto 12 months (Call & Convert)",
+   "category": "Health",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f13a5a86-ec33-4a0b-8a25-50873ccd0a75_hospitals.webp",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/108",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
   },
   {
    "id": "ndb-237",
@@ -45072,26 +45399,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-413",
-   "bank": "NDB",
-   "merchant": "Wattura Resorts & Spas",
-   "discount": "35% Savings",
-   "description": "35% Savings on HB & FB Reservations",
-   "category": "Hotels",
-   "city": "",
-   "period": "Until 15th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3d2d243a-bf59-4182-9d60-0d80378e7704_img-20241104-wa0006.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/413",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": ""
-  },
-  {
    "id": "ndb-422",
    "bank": "NDB",
    "merchant": "Visa",
@@ -45111,48 +45418,6 @@
    "updated_at": "",
    "end_date": "",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-458",
-   "bank": "NDB",
-   "merchant": "Arrow",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "10th & 11th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/b75dd300-07f3-4e1e-978f-8669b2f09fde_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/458",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "ndb-460",
-   "bank": "NDB",
-   "merchant": "U S POLO - Odel",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "10th & 11th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c4e56053-66b1-4c9f-b6f4-dd29f1f4c983_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/460",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-12-05"
   },
   {
    "id": "ndb-488",
@@ -45195,12 +45460,32 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-63",
+   "id": "ndb-74",
    "bank": "NDB",
-   "merchant": "Senani Hotel - Kandy",
+   "merchant": "Adaar - Trincomalee",
+   "discount": "30% Savings",
+   "description": "30% Savings on reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/344e4994-7c0c-4fc6-ac93-4a99c05d6b79-adaar-trincomalee.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/74",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-61",
+   "bank": "NDB",
+   "merchant": "Oak Ray Ella Gap - Ella",
    "discount": "35% Savings",
    "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Hotels",
+   "category": "Other",
    "city": "",
    "period": "Until 30th April 2027",
    "card_types": [
@@ -45208,51 +45493,10 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/89bfd148-5528-4fcb-a685-55ffd41b322a_senani-hotel---kandy.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/63",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3f04aadd-c60e-4dda-81cc-6747ffaf0608_oak-ray-ella-gap---ella.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/61",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-94",
-   "bank": "NDB",
-   "merchant": "Abans Elite & Retail outlets",
-   "discount": "0%",
-   "description": "Up to 48 months 0% Installment plans",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Until 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d575a07b-5367-473d-ae8c-59ed0cebe285_housing.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/94",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-175",
-   "bank": "NDB",
-   "merchant": "Amante",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "11th & 12th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ea942d83-1e50-4d90-bd74-0bb47b1bb141_amante-background-image.jfif",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/175",
-   "updated_at": "",
-   "end_date": "2026-12-12",
    "first_seen": "2026-12-03"
   },
   {
@@ -45296,6 +45540,166 @@
    "updated_at": "",
    "end_date": "2026-12-11",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ndb-148",
+   "bank": "NDB",
+   "merchant": "Piyara Fashion",
+   "discount": "10% Savings",
+   "description": "10% Savings on Credit & Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/abd834ac-2e50-45e0-bd86-4eb6d7ab03dd_whatsapp-image-2024-11-20-at-10.23.49-am-(4).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/148",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-175",
+   "bank": "NDB",
+   "merchant": "Amante",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "11th & 12th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ea942d83-1e50-4d90-bd74-0bb47b1bb141_amante-background-image.jfif",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/175",
+   "updated_at": "",
+   "end_date": "2026-12-12",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-448",
+   "bank": "NDB",
+   "merchant": "Under Armour",
+   "discount": "Up to 55% Savings",
+   "description": "Up to 55% Savings on selected products",
+   "category": "Other",
+   "city": "",
+   "period": "16th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f5f9d76a-695e-41c4-a798-759be7f4a819_whatsapp-image-2024-11-20-at-10.23.49-am-(4).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/448",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-449",
+   "bank": "NDB",
+   "merchant": "U S Polo - DSI",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "21st & 22nd December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/54fb63f6-594a-4d9f-ade3-5007f317fd42_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/449",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-10539",
+   "bank": "NDB",
+   "merchant": "NickNack",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "10th, 11th & 24th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1b71b124-b5e9-4357-9a1e-3e38348b86e7_nick-nack.jfif",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10539",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ndb-88",
+   "bank": "NDB",
+   "merchant": "Softlogic Furniture & Electronics / Softlogic Max",
+   "discount": "Up to 25% Savings",
+   "description": "Up to 25% Savings on selected items with Up to 36 months 0% Instalment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "15th November - 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e7bbcb7c-2ad4-4a91-826f-7ac663c4e250_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/88",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-94",
+   "bank": "NDB",
+   "merchant": "Abans Elite & Retail outlets",
+   "discount": "Up to 50% savings",
+   "description": "Up to 50% savings on selected products with Up to 48 months 0% Installment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d575a07b-5367-473d-ae8c-59ed0cebe285_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/94",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-95",
+   "bank": "NDB",
+   "merchant": "ROCELL",
+   "discount": "Up to 50% Savings",
+   "description": "Up to 50% Savings with up to 36 months 0% installment plans (Call & Convert)",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/2bf90d52-c135-4939-ae37-56f6022282bd_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/95",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "ndb-238",
@@ -45418,6 +45822,26 @@
    "first_seen": ""
   },
   {
+   "id": "ndb-360",
+   "bank": "NDB",
+   "merchant": "Future world",
+   "discount": "0%",
+   "description": "Up to 36 months 0% installment plans (Call & Convert)",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d4a9bda1-c6e3-4e38-a90d-620e2d42a25b_img-20241104-wa0015.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/360",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "ndb-364",
    "bank": "NDB",
    "merchant": "Hemas Consumer Brands",
@@ -45463,8 +45887,8 @@
    "id": "ndb-387",
    "bank": "NDB",
    "merchant": "Comfort World",
-   "discount": "0%",
-   "description": "Up to 36 months 0% installment plans",
+   "discount": "5% Savings",
+   "description": "Up to 17.5% Savings with up to 36 months 0% instalment plans",
    "category": "Instalment Plans",
    "city": "",
    "period": "Until 31st December 2026",
@@ -45518,26 +45942,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-469",
-   "bank": "NDB",
-   "merchant": "Liyya Water Villa – Dambulla",
-   "discount": "35% Savings",
-   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Hotels",
-   "city": "",
-   "period": "Until 30th April 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/b1620f66-0694-4087-86b5-fe62d7b12ff4-liyya-water-villa.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/469",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "ndb-500",
    "bank": "NDB",
    "merchant": "Takas.lk",
@@ -45558,33 +45962,12 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-10539",
+   "id": "ndb-63",
    "bank": "NDB",
-   "merchant": "NickNack",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "10th, 11th & 24th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1b71b124-b5e9-4357-9a1e-3e38348b86e7_nick-nack.jfif",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10539",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ndb-64",
-   "bank": "NDB",
-   "merchant": "Oak Ray Summer Hill Breeze - Nuwara Eliya",
+   "merchant": "Senani Hotel - Kandy",
    "discount": "35% Savings",
    "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Other",
+   "category": "Hotels",
    "city": "",
    "period": "Until 30th April 2027",
    "card_types": [
@@ -45592,11 +45975,52 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/61c85798-78b5-40d0-b8a5-6c4256618bbb-oak-ray-summer-breeze.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/64",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/89bfd148-5528-4fcb-a685-55ffd41b322a_senani-hotel---kandy.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/63",
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-469",
+   "bank": "NDB",
+   "merchant": "Liyya Water Villa – Dambulla",
+   "discount": "35% Savings",
+   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
+   "category": "Hotels",
+   "city": "",
+   "period": "Until 30th April 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/b1620f66-0694-4087-86b5-fe62d7b12ff4-liyya-water-villa.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/469",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-218",
+   "bank": "NDB",
+   "merchant": "DSI Premier",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "21st & 22nd December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/2fe9a4a2-8b39-4ceb-80fe-fd200f3a160d_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/218",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "ndb-212",
@@ -45676,6 +46100,210 @@
    "terms": "",
    "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1bdfb120-6f47-485f-a1a2-2916213fa75a-atlas-my-shop.jpg",
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/372",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-64",
+   "bank": "NDB",
+   "merchant": "Oak Ray Summer Hill Breeze - Nuwara Eliya",
+   "discount": "35% Savings",
+   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 30th April 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/61c85798-78b5-40d0-b8a5-6c4256618bbb-oak-ray-summer-breeze.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/64",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-114",
+   "bank": "NDB",
+   "merchant": "R V Fashion",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "12th & 13th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/12339c4a-c86d-4727-8b4b-2d0799f4e74c_whatsapp-image-2024-11-20-at-10.23.49-am-(7).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/114",
+   "updated_at": "",
+   "end_date": "2026-12-13",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "id": "ndb-207",
+   "bank": "NDB",
+   "merchant": "Nils Store",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "19th & 20th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/26002192-b6bb-4500-b05d-2a2d0456f631_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/207",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-221",
+   "bank": "NDB",
+   "merchant": "PUMA",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "21st & 22nd December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0b1899ca-050e-42c5-9433-2dc43dcf1ab9-redvers-buller.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/221",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-222",
+   "bank": "NDB",
+   "merchant": "DSI FootCandy.lk",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Online",
+   "city": "",
+   "period": "21st & 22nd December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/7d915a34-2990-44ae-84fa-3c774a0fb017-shoe.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/222",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-189",
+   "bank": "NDB",
+   "merchant": "Moonstone – Havelock City Mall",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "10th, 11th & 24th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/088cb956-476e-4297-8ebf-d267346ce8e5_whatsapp-image-2024-11-20-at-10.23.49-am-(7).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/189",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ndb-90",
+   "bank": "NDB",
+   "merchant": "Lanka Tiles PLC",
+   "discount": "50% Savings",
+   "description": "Upto 50% Savings with upto 36 months 0% instalment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/84d80c59-e12f-4575-a9f3-98fa5e655cfd_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/90",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-173",
+   "bank": "NDB",
+   "merchant": "Celcius Luxury Bedding",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 15% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "15th November -31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0dd6efbc-ab24-413d-83df-bdb95e561e66-celcius.jfif",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/173",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-243",
+   "bank": "NDB",
+   "merchant": "Gabo Travels",
+   "discount": "0%",
+   "description": "0% Instalment plans Upto 36 months ( Call & Convert )",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3e21bcb9-80d2-48e1-b999-32a8475569b3-gabo-travels.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/243",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-10552",
+   "bank": "NDB",
+   "merchant": "DINIDU",
+   "discount": "0%",
+   "description": "Up to 36 months 0% installment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/4cc92c20-39e8-4db2-b1c0-457260ab1f5f_dinidu.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10552",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -45761,107 +46389,46 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ndb-114",
+   "id": "ndb-142",
    "bank": "NDB",
-   "merchant": "R V Fashion",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/12339c4a-c86d-4727-8b4b-2d0799f4e74c_whatsapp-image-2024-11-20-at-10.23.49-am-(7).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/114",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "ndb-173",
-   "bank": "NDB",
-   "merchant": "Celcius Luxury Bedding",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 15% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "15th November -31st December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0dd6efbc-ab24-413d-83df-bdb95e561e66-celcius.jfif",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/173",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-189",
-   "bank": "NDB",
-   "merchant": "Moonstone – Havelock City Mall",
+   "merchant": "SWX (Shirt works)",
    "discount": "15% Savings",
    "description": "15% Savings on Credit & 10% Savings on Debit cards",
    "category": "Other",
    "city": "",
-   "period": "10th, 11th & 24th December 2026",
+   "period": "10th & 11th December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/088cb956-476e-4297-8ebf-d267346ce8e5_whatsapp-image-2024-11-20-at-10.23.49-am-(7).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/189",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ab4cef61-9fc4-486f-946c-ef415a7e5a5f-redvers-buller.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/142",
    "updated_at": "",
-   "end_date": "2026-12-24",
+   "end_date": "2026-12-11",
    "first_seen": "2026-11-27"
   },
   {
-   "id": "ndb-243",
+   "id": "ndb-219",
    "bank": "NDB",
-   "merchant": "Gabo Travels",
-   "discount": "0%",
-   "description": "0% Instalment plans Upto 36 months ( Call & Convert )",
-   "category": "Instalment Plans",
+   "merchant": "Asics",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Other",
    "city": "",
-   "period": "Until 31st December 2026",
+   "period": "21st & 22nd December 2026",
    "card_types": [
-    "credit"
+    "credit",
+    "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/3e21bcb9-80d2-48e1-b999-32a8475569b3-gabo-travels.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/243",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/fac4e1c0-418a-4c17-aabb-e6d4d8117ee9-asics.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/219",
    "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-10552",
-   "bank": "NDB",
-   "merchant": "DINIDU",
-   "discount": "0%",
-   "description": "Up to 36 months 0% installment plans",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Until 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/4cc92c20-39e8-4db2-b1c0-457260ab1f5f_dinidu.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10552",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "ndb-68",
@@ -45904,27 +46471,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-142",
-   "bank": "NDB",
-   "merchant": "SWX (Shirt works)",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "10th & 11th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ab4cef61-9fc4-486f-946c-ef415a7e5a5f-redvers-buller.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/142",
-   "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "ndb-245",
@@ -46027,106 +46573,46 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-70",
+   "id": "ndb-194",
    "bank": "NDB",
-   "merchant": "Oak Ray Serene Garden - Kandy",
-   "discount": "35% Savings",
-   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
+   "merchant": "Calvin Klein",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
    "category": "Other",
    "city": "",
-   "period": "Until 30th April 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f43c00e6-78c2-4999-8bb0-72c7e8885b3a_oak-ray-serene-garden---kandy.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/70",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-71",
-   "bank": "NDB",
-   "merchant": "Rain Tree by Oak Ray - Thissamaramaya",
-   "discount": "35% Savings",
-   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Other",
-   "city": "",
-   "period": "Until 30th April 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0d060665-9ec5-4ada-82b6-27ecf7bf79b4_rain-tree-by-oak-ray---thissamaramaya.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/71",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-91",
-   "bank": "NDB",
-   "merchant": "SLEEP MAKERS (PVT) LTD",
-   "discount": "Up to 20% Savings",
-   "description": "Up to 20% Savings with upto 36 months 0% instalment plans (Call & Convert)",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Until 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/2d43c1c7-3a3d-4c71-b7e9-bfedbb14bf91_housing.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/91",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ndb-116",
-   "bank": "NDB",
-   "merchant": "Envoy Mansion",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "19th & 20th December 2026",
+   "period": "10th & 11th December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/97e50526-b441-4fff-8f86-696a2ce858cb_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/116",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5b02c312-ee30-43f6-9080-91e7ef930eef_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/194",
    "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-11-27"
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-05"
   },
   {
-   "id": "ndb-118",
+   "id": "ndb-197",
    "bank": "NDB",
-   "merchant": "Prasad Textile",
-   "discount": "10% Savings",
-   "description": "10% Savings on Credit & Debit cards",
-   "category": "Fashion",
+   "merchant": "Tommy Hilfiger",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
    "city": "",
-   "period": "26th & 27th December 2026",
+   "period": "10th & 11th December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/a576504b-6f5a-4ba5-9003-187b552177ed_whatsapp-image-2024-11-20-at-10.23.49-am-(10).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/118",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/43ee0f49-3f52-4113-bc68-9e22494221da_whatsapp-image-2024-11-20-at-10.23.49-am-(4).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/197",
    "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-08"
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "ndb-147",
@@ -46171,46 +46657,148 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "ndb-194",
+   "id": "ndb-424",
    "bank": "NDB",
-   "merchant": "Calvin Klein",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "merchant": "Skechers",
+   "discount": "Up to 55% Savings",
+   "description": "Up to 55% Savings on selected products",
    "category": "Other",
    "city": "",
-   "period": "10th & 11th December 2026",
+   "period": "16th & 17th December 2026",
    "card_types": [
-    "credit",
-    "debit"
+    "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5b02c312-ee30-43f6-9080-91e7ef930eef_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/194",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1fedbc6b-bbc8-4362-880e-d1c3b144673b_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/424",
    "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-12-05"
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
   },
   {
-   "id": "ndb-197",
+   "id": "ndb-340",
    "bank": "NDB",
-   "merchant": "Tommy Hilfiger",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "merchant": "Amaara Sky Hotel",
+   "discount": "40% Savings",
+   "description": "40% Savings on Reservations",
+   "category": "Hotels",
+   "city": "",
+   "period": "Until 19th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/6dce8458-413a-4d10-9b15-3a18c2b98de9_img-20241104-wa0002.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/340",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-116",
+   "bank": "NDB",
+   "merchant": "Envoy Mansion",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
    "category": "Other",
    "city": "",
-   "period": "10th & 11th December 2026",
+   "period": "19th & 20th December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/43ee0f49-3f52-4113-bc68-9e22494221da_whatsapp-image-2024-11-20-at-10.23.49-am-(4).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/197",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/97e50526-b441-4fff-8f86-696a2ce858cb_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/116",
    "updated_at": "",
-   "end_date": "2026-12-11",
-   "first_seen": "2026-12-05"
+   "end_date": "2026-12-20",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ndb-220",
+   "bank": "NDB",
+   "merchant": "AVI - DSI showrooms",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "21st & 22nd December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/6988b9a1-3819-4909-8c28-968f9f6caaa3-shoe.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/220",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-118",
+   "bank": "NDB",
+   "merchant": "Prasad Textile",
+   "discount": "10% Savings",
+   "description": "10% Savings on Credit & Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "26th & 27th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/a576504b-6f5a-4ba5-9003-187b552177ed_whatsapp-image-2024-11-20-at-10.23.49-am-(10).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/118",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "ndb-176",
+   "bank": "NDB",
+   "merchant": "Sting",
+   "discount": "20% savings",
+   "description": "20% savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ae529f71-e01b-4d84-ae40-d9219d1e9b31_whatsapp-image-2024-11-20-at-10.23.49-am-(11).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/176",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-91",
+   "bank": "NDB",
+   "merchant": "SLEEP MAKERS (PVT) LTD",
+   "discount": "Up to 20% Savings",
+   "description": "Up to 20% Savings with upto 36 months 0% instalment plans (Call & Convert)",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/2d43c1c7-3a3d-4c71-b7e9-bfedbb14bf91_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/91",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
   },
   {
    "id": "ndb-248",
@@ -46293,24 +46881,24 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ndb-340",
+   "id": "ndb-341",
    "bank": "NDB",
-   "merchant": "Amaara Sky Hotel",
-   "discount": "40% Savings",
-   "description": "40% Savings on Reservations",
-   "category": "Hotels",
+   "merchant": "Arpico Furniture",
+   "discount": "Up to 20% savings",
+   "description": "Up to 20% savings on selected items with up to 36 months 0% installment plans",
+   "category": "Instalment Plans",
    "city": "",
-   "period": "Until 19th December 2026",
+   "period": "Until 31st December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/6dce8458-413a-4d10-9b15-3a18c2b98de9_img-20241104-wa0002.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/340",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d0a7cd9d-f518-4ba2-9db8-bd358222ea73_housing.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/341",
    "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "ndb-414",
@@ -46329,26 +46917,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-472",
-   "bank": "NDB",
-   "merchant": "Oak Ray Heritage - Kandy",
-   "discount": "35% Savings",
-   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
-   "category": "Other",
-   "city": "",
-   "period": "Until 30th April 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d648f46a-d9e9-424e-bf72-6ed1ef81d4c8_oak-ray-regency---kandy.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/472",
-   "updated_at": "",
-   "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
   },
   {
    "id": "ndb-10636",
@@ -46371,25 +46939,64 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ndb-119",
+   "id": "ndb-70",
    "bank": "NDB",
-   "merchant": "Prasad Fashion Square",
-   "discount": "10% Savings",
-   "description": "10% Savings on Credit & Debit cards",
-   "category": "Fashion",
+   "merchant": "Oak Ray Serene Garden - Kandy",
+   "discount": "35% Savings",
+   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
+   "category": "Other",
    "city": "",
-   "period": "26th & 27th December 2026",
+   "period": "Until 30th April 2027",
    "card_types": [
-    "credit",
-    "debit"
+    "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e6ce8d08-34ee-4a2c-a486-611e15b96e95_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/119",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f43c00e6-78c2-4999-8bb0-72c7e8885b3a_oak-ray-serene-garden---kandy.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/70",
    "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-08"
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-71",
+   "bank": "NDB",
+   "merchant": "Rain Tree by Oak Ray - Thissamaramaya",
+   "discount": "35% Savings",
+   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 30th April 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/0d060665-9ec5-4ada-82b6-27ecf7bf79b4_rain-tree-by-oak-ray---thissamaramaya.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/71",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-472",
+   "bank": "NDB",
+   "merchant": "Oak Ray Heritage - Kandy",
+   "discount": "35% Savings",
+   "description": "35% Savings on DBL/FB basis & 30% Savings on TPL/FB basis reservations",
+   "category": "Other",
+   "city": "",
+   "period": "Until 30th April 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/d648f46a-d9e9-424e-bf72-6ed1ef81d4c8_oak-ray-regency---kandy.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/472",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "ndb-196",
@@ -46413,6 +47020,47 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "ndb-450",
+   "bank": "NDB",
+   "merchant": "MINISO",
+   "discount": "Up to 55% Savings",
+   "description": "Up to 55% Savings on selected products",
+   "category": "Other",
+   "city": "",
+   "period": "16th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e3cbd059-d5f4-45e4-97e8-9419058465cd_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/450",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-119",
+   "bank": "NDB",
+   "merchant": "Prasad Fashion Square",
+   "discount": "10% Savings",
+   "description": "10% Savings on Credit & Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "26th & 27th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e6ce8d08-34ee-4a2c-a486-611e15b96e95_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/119",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "ndb-441",
    "bank": "NDB",
    "merchant": "Siddhalepa Clinic",
@@ -46433,27 +47081,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-117",
-   "bank": "NDB",
-   "merchant": "Hameedia",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "19th & 20th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/9d469c17-59ea-4a17-ba0b-591e996594a2_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/117",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "ndb-143",
    "bank": "NDB",
    "merchant": "Emerald Flagship Store",
@@ -46472,6 +47099,27 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/143",
    "updated_at": "",
    "end_date": "2026-12-11",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ndb-117",
+   "bank": "NDB",
+   "merchant": "Hameedia",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "19th & 20th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/9d469c17-59ea-4a17-ba0b-591e996594a2_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/117",
+   "updated_at": "",
+   "end_date": "2026-12-20",
    "first_seen": "2026-11-27"
   },
   {
@@ -46578,6 +47226,47 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "ndb-473",
+   "bank": "NDB",
+   "merchant": "Burleys",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "9th & 10th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/2b04edba-bb47-4592-baa5-f90c6f77528f_10-london-grill.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/473",
+   "updated_at": "",
+   "end_date": "2026-12-10",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-10647",
+   "bank": "NDB",
+   "merchant": "STADIUM",
+   "discount": "30% Savings",
+   "description": "Upto 30% Savings on selected products",
+   "category": "Other",
+   "city": "",
+   "period": "16th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f20d29e1-6a3e-4dd8-ac82-d86ed5ac0112-crocodile.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10647",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "ndb-169",
    "bank": "NDB",
    "merchant": "Gali's Lingerie",
@@ -46597,27 +47286,6 @@
    "updated_at": "",
    "end_date": "2026-12-24",
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "ndb-174",
-   "bank": "NDB",
-   "merchant": "Saree Mandir",
-   "discount": "20% Savings",
-   "description": "20% Savings on Signature & Infinite Credit cards & 15% Savings Credit & Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "1st - 31st December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/a5229fd0-5da3-4d19-be7d-1f23458bfaaa-saree-mandir.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/174",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-11-30"
   },
   {
    "id": "ndb-217",
@@ -46641,6 +47309,27 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "ndb-174",
+   "bank": "NDB",
+   "merchant": "Saree Mandir",
+   "discount": "20% Savings",
+   "description": "20% Savings on Signature & Infinite Credit cards & 15% Savings Credit & Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "1st - 31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/a5229fd0-5da3-4d19-be7d-1f23458bfaaa-saree-mandir.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/174",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "ndb-269",
    "bank": "NDB",
    "merchant": "Araliya Beach Resorts & Spas - Unawatuna",
@@ -46659,48 +47348,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-473",
-   "bank": "NDB",
-   "merchant": "Burleys",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "9th & 10th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/2b04edba-bb47-4592-baa5-f90c6f77528f_10-london-grill.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/473",
-   "updated_at": "",
-   "end_date": "2026-12-10",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-122",
-   "bank": "NDB",
-   "merchant": "Signature",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "19th & 20th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5f9eae87-1ea0-4f53-90ba-0d5ec39120e7_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/122",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "ndb-187",
@@ -46722,6 +47369,27 @@
    "updated_at": "",
    "end_date": "2026-12-18",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ndb-122",
+   "bank": "NDB",
+   "merchant": "Signature",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "19th & 20th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5f9eae87-1ea0-4f53-90ba-0d5ec39120e7_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/122",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-11-27"
   },
   {
    "id": "ndb-202",
@@ -46787,6 +47455,27 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "ndb-10639",
+   "bank": "NDB",
+   "merchant": "eXIBiT at One Galle Face Mall",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit & 10% savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "10th, 11th & 24th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/494ade21-dac6-48ed-b93c-c89bd450d60e-ellie.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10639",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "ndb-214",
    "bank": "NDB",
    "merchant": "Wijaya Saree Mandiraya",
@@ -46828,25 +47517,25 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-10639",
+   "id": "ndb-10635",
    "bank": "NDB",
-   "merchant": "eXIBiT at One Galle Face Mall",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & 10% savings on Debit cards",
-   "category": "Other",
+   "merchant": "Adeaz Fashion",
+   "discount": "30% Savings",
+   "description": "30% Savings on Credit & 25% Savings on Debit cards",
+   "category": "Fashion",
    "city": "",
-   "period": "10th, 11th & 24th December 2026",
+   "period": "20th - 22nd December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/494ade21-dac6-48ed-b93c-c89bd450d60e-ellie.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10639",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/11362618-9b36-4d48-9ccc-13e2c4651ac9-jezza-fashion.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10635",
    "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-03"
+   "end_date": "2026-12-22",
+   "first_seen": "2026-11-28"
   },
   {
    "id": "ndb-215",
@@ -46870,25 +47559,64 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "ndb-10635",
+   "id": "ndb-228",
    "bank": "NDB",
-   "merchant": "Adeaz Fashion",
-   "discount": "30% Savings",
-   "description": "30% Savings on Credit & 25% Savings on Debit cards",
-   "category": "Fashion",
+   "merchant": "BOSS",
+   "discount": "Up to 55% Savings",
+   "description": "Up to 55% Savings on selected products",
+   "category": "Other",
    "city": "",
-   "period": "20th - 22nd December 2026",
+   "period": "16th & 17th December 2026",
    "card_types": [
-    "credit",
-    "debit"
+    "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/11362618-9b36-4d48-9ccc-13e2c4651ac9-jezza-fashion.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10635",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/c4ca356f-2803-4864-a559-d4b41e885b5f_whatsapp-image-2024-11-20-at-10.23.49-am-(8).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/228",
    "updated_at": "",
-   "end_date": "2026-12-22",
-   "first_seen": "2026-11-28"
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-227",
+   "bank": "NDB",
+   "merchant": "TITAN Watches",
+   "discount": "Up to 55% Savings",
+   "description": "Up to 55% Savings on selected products",
+   "category": "Other",
+   "city": "",
+   "period": "16th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/532c4ff5-1eaa-42c0-806b-b69a3571f0e1_whatsapp-image-2024-11-20-at-10.23.49-am-(9).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/227",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "ndb-10518",
+   "bank": "NDB",
+   "merchant": "ALDO",
+   "discount": "Up to 35% Savings",
+   "description": "Up to 35% Savings on selected products",
+   "category": "Other",
+   "city": "",
+   "period": "16th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e87665d6-613a-42b6-8632-165f440ba7cc_shopping.jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10518",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "ndb-213",
@@ -58141,6 +58869,26 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-pallu",
+   "bank": "DFCC",
+   "merchant": "Pallu - OGF outlet (By Nolimit) for bills above Rs. 5,000/-",
+   "discount": "25%",
+   "description": "25% Savings at Pallu - OGF outlet (By Nolimit) for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "11th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ce9db1a7-184d-4526-bbdc-fb4f30acdb32/Pallu.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/pallu",
+   "updated_at": "",
+   "end_date": "2026-12-11",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "dfcc-thilakma",
    "bank": "DFCC",
    "merchant": "Thilakma for bills above Rs. 5,000/-",
@@ -58328,7 +59076,7 @@
    "description": "10% Savings at Vidumini Fashion - Negombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "06th, 11th & 19th December 2026",
+   "period": "11th & 19th December 2026",
    "card_types": [
     "credit"
    ],
@@ -58348,7 +59096,7 @@
    "description": "10% Savings at V Smart - Chilaw. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "06th, 11th & 19th December 2026",
+   "period": "11th & 19th December 2026",
    "card_types": [
     "credit"
    ],
@@ -64657,7 +65405,7 @@
    "bank": "DFCC",
    "merchant": "Enjoy a Bonus Month on Annual Membership with DFCC Mastercar",
    "discount": "",
-   "description": "Enjoy a Bonus Month on Annual Membership with DFCC Mastercard Credit Cards.",
+   "description": "Enjoy a Bonus Month on Annual Membership with DFCC Mastercard Credit Card.",
    "category": "Other",
    "city": "",
    "period": "Valid till 31st December 2026",
