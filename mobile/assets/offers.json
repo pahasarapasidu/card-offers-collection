@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T11:21:43Z",
- "offer_count": 3297,
+ "generated_at": "2026-12-10T03:10:14Z",
+ "offer_count": 3253,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -9192,6 +9192,26 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "hnb-3730",
+   "bank": "HNB",
+   "merchant": "NCC - Nondescripts Cricket Club",
+   "discount": "10% off",
+   "description": "10% off on Dine-in @ NCC (Club members only)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ncc-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3730",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "hnb-1365",
    "bank": "HNB",
    "merchant": "CARGILLS FOOD CITY",
@@ -9230,26 +9250,6 @@
    "updated_at": "",
    "end_date": "2026-12-29",
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-2402",
-   "bank": "HNB",
-   "merchant": "SPAR Supermarkets",
-   "discount": "20% off",
-   "description": "20% off on Fresh Vegetables & Fruits for bills above LKR 5,000 at SPAR Supermarkets",
-   "category": "Shopping",
-   "city": "",
-   "period": "Valid On (Wednesday) 2026-12-09",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SPAR%20Supermarkets/SPARSupermarkets.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2402",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
   },
   {
    "id": "hnb-2374",
@@ -18740,7 +18740,7 @@
    "description": "20% off at Montrianna",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-11-28 & 2026-12-13",
+   "period": "Valid On 2026-12-13",
    "card_types": [
     "credit"
    ],
@@ -18760,7 +18760,7 @@
    "description": "12.5% off at Montrianna",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-11-28 & 2026-12-13",
+   "period": "Valid On 2026-12-13",
    "card_types": [
     "debit"
    ],
@@ -19062,7 +19062,7 @@
    "description": "25% off at House of fashions",
    "category": "Fashion",
    "city": "",
-   "period": "Valid On 2026-11-28 , 2026-12-12 & 2026-12-19",
+   "period": "Valid On 2026-12-12 & 2026-12-19",
    "card_types": [
     "credit"
    ],
@@ -19444,7 +19444,7 @@
    "description": "25% off at Design Club",
    "category": "Fashion",
    "city": "",
-   "period": "Valid from 2026-11-26 to 2026-11-29, 2026-12-21 to 2026-12-25",
+   "period": "Valid From 2026-12-21 to 2026-12-25",
    "card_types": [
     "credit"
    ],
@@ -19464,7 +19464,7 @@
    "description": "15% off at Saloma Garment",
    "category": "Fashion",
    "city": "",
-   "period": "Valid from 2026-11-26 to 11-28, 12-09, 12-10, 12-12, 12-22 & 2026-12-23",
+   "period": "Valid From 12-09, 12-10, 12-12, 12-22 & 2026-12-23",
    "card_types": [
     "credit"
    ],
@@ -19484,7 +19484,7 @@
    "description": "10% off at Saloma Garment",
    "category": "Fashion",
    "city": "",
-   "period": "Valid from 2026-11-26 to 11-28, 12-09, 12-10, 12-12, 12-22 & 2026-12-23",
+   "period": "Valid From 12-09, 12-10, 12-12, 12-22 & 2026-12-23",
    "card_types": [
     "debit"
    ],
@@ -19504,7 +19504,7 @@
    "description": "20% off at Blooms & Butterflies",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-11-28 & 2026-12-19",
+   "period": "Valid On 2026-12-19",
    "card_types": [
     "credit"
    ],
@@ -19524,7 +19524,7 @@
    "description": "10% off at Blooms & Butterflies",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-11-28 & 2026-12-19",
+   "period": "Valid On 2026-12-19",
    "card_types": [
     "debit"
    ],
@@ -20403,46 +20403,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4621",
    "updated_at": "",
    "end_date": "2026-12-13",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "hnb-4633",
-   "bank": "HNB",
-   "merchant": "Choice Park",
-   "discount": "20% off",
-   "description": "20% off at Choice Park",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-09",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Choice%20Park%20/ChoicePark.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4633",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "hnb-4634",
-   "bank": "HNB",
-   "merchant": "Choice Park",
-   "discount": "10% off",
-   "description": "10% off at Choice Park",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-09",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Choice%20Park%20/ChoicePark.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4634",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": "2026-11-30"
   },
   {
@@ -32191,27 +32151,6 @@
    "source_url": "https://www.seylan.lk/oak-ray-hotels-resorts-1",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-address-1",
-   "bank": "Seylan Bank",
-   "merchant": "ADDRESS",
-   "discount": "10% off",
-   "description": "10% off on total bill for Credit & Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-09 to 2026-12-10",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1773039910_69ae71262c7dd_New-Project-(29).jpg",
-   "source_url": "https://www.seylan.lk/address-1",
-   "updated_at": "",
-   "end_date": "2026-12-10",
    "first_seen": ""
   },
   {
@@ -45843,27 +45782,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "ndb-135",
-   "bank": "NDB",
-   "merchant": "Kadapatha Clothing",
-   "discount": "15% Savings",
-   "description": "15% Savings on Debit & Credit Cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "8th & 9th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/8e688e35-cee9-4d5c-b664-ae2d9a4d2d76_whatsapp-image-2024-11-20-at-10.23.49-am-(1).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/135",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "ndb-173",
    "bank": "NDB",
    "merchant": "Celcius Luxury Bedding",
@@ -46555,26 +46473,6 @@
    "updated_at": "",
    "end_date": "2026-12-11",
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ndb-155",
-   "bank": "NDB",
-   "merchant": "NOLIMIT",
-   "discount": "10% Savings",
-   "description": "10% Savings on Credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f2230054-b14a-4e65-8097-8805bc54d7d1_whatsapp-image-2024-11-20-at-10.23.49-am-(3).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/155",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "ndb-313",
@@ -50394,286 +50292,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-odel-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "ODEL",
-   "discount": "30% off",
-   "description": "30% off at ODEL with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/07/odel.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/odel-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-cotton-collection-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Cotton Collection",
-   "discount": "30% off",
-   "description": "30% off at Cotton Collection with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/07/cotton_Collection.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/cotton-collection-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-odel-sports-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "ODEL Sports",
-   "discount": "30% off",
-   "description": "30% off at ODEL Sports with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/ODEL-Sports.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/odel-sports-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-odel-brands-outlet-store-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "ODEL Brands Outlet Store",
-   "discount": "30% off",
-   "description": "30% off at ODEL Brands Outlet Store with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/12/ODEL_OS.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/odel-brands-outlet-store-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-luv-sl-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "LUV SL",
-   "discount": "30% off",
-   "description": "30% off at LUV SL with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/luvsl.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/luv-sl-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-levis-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Levi’s",
-   "discount": "30% off",
-   "description": "30% off at Levi’s with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Levis.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/levis-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tommy-hilfiger-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Tommy Hilfiger",
-   "discount": "30% off",
-   "description": "30% off at Tommy Hilfiger with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Tommy.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tommy-hilfiger-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-calvin-klein-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Calvin Klein",
-   "discount": "30% off",
-   "description": "30% off at Calvin Klein with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Calvin-Klein.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/calvin-klein-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-samsonite-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Samsonite",
-   "discount": "30% off",
-   "description": "30% off at Samsonite with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Samsonite.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/samsonite-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-armani-exchange-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Armani Exchange",
-   "discount": "30% off",
-   "description": "30% off at Armani Exchange with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Armani_exchange.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/armani-exchange-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-mango-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Mango",
-   "discount": "30% off",
-   "description": "30% off at Mango with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Mango.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/mango-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-charles-keith-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Charles & Keith",
-   "discount": "30% off",
-   "description": "30% off at Charles & Keith with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/08/ck.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/charles-keith-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-adidas-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Adidas",
-   "discount": "30% off",
-   "description": "30% off at Adidas with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/08/Adida-Perfomance.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/adidas-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-arrow-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Arrow",
-   "discount": "30% off",
-   "description": "30% off at Arrow with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Arrow.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/arrow-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-super-kids-30-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Super Kids",
@@ -50731,26 +50349,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/junior-warehouse-30-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-u-s-polo-assn-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "U.S. Polo Assn.",
-   "discount": "30% off",
-   "description": "30% off at U.S. Polo Assn. with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/US-POLO.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/u-s-polo-assn-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
@@ -50931,26 +50529,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/absolute-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-12",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-giordano-up-to-60-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Giordano",
-   "discount": "30% off",
-   "description": "30% off at Giordano with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/08/Giordano.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/giordano-up-to-60-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
@@ -52955,286 +52533,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-odel-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "ODEL",
-   "discount": "10% off",
-   "description": "10% off at ODEL with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/07/odel.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/odel-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-cotton-collection-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Cotton Collection",
-   "discount": "10% off",
-   "description": "10% off at Cotton Collection with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/07/cotton_Collection.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/cotton-collection-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-odel-sports-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "ODEL Sports",
-   "discount": "10% off",
-   "description": "10% off at ODEL Sports with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/ODEL-Sports.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/odel-sports-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-odel-brands-outlet-store-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "ODEL Brands Outlet Store",
-   "discount": "10% off",
-   "description": "10% off at ODEL Brands Outlet Store with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/12/ODEL_OS.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/odel-brands-outlet-store-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-luv-sl-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "LUV SL",
-   "discount": "10% off",
-   "description": "10% off at LUV SL with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/luvsl.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/luv-sl-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-levis-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Levi’s",
-   "discount": "10% off",
-   "description": "10% off at Levi’s with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Levis.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/levis-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tommy-hilfiger-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Tommy Hilfiger",
-   "discount": "10% off",
-   "description": "10% off at Tommy Hilfiger with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Tommy.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tommy-hilfiger-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-calvin-klein-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Calvin Klein",
-   "discount": "10% off",
-   "description": "10% off at Calvin Klein with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Calvin-Klein.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/calvin-klein-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-samsonite-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Samsonite",
-   "discount": "10% off",
-   "description": "10% off at Samsonite with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Samsonite.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/samsonite-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-armani-exchange-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Armani Exchange",
-   "discount": "10% off",
-   "description": "10% off at Armani Exchange with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Armani_exchange.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/armani-exchange-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-mango-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Mango",
-   "discount": "10% off",
-   "description": "10% off at Mango with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/Mango.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/mango-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-charles-keith-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Charles & Keith",
-   "discount": "10% off",
-   "description": "10% off at Charles & Keith with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/08/ck.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/charles-keith-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-adidas-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Adidas",
-   "discount": "10% off",
-   "description": "10% off at Adidas with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/08/Adida-Perfomance.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/adidas-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-arrow-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Arrow",
-   "discount": "10% off",
-   "description": "10% off at Arrow with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Arrow.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/arrow-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-super-kids-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Super Kids",
@@ -53292,26 +52590,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/avi-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-24",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-u-s-polo-assn-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "U.S. Polo Assn.",
-   "discount": "10% off",
-   "description": "10% off at U.S. Polo Assn. with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/US-POLO.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/u-s-polo-assn-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
@@ -54592,26 +53870,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/urban-kids-studio-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-28",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-giordano-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Giordano",
-   "discount": "10% off",
-   "description": "10% off at Giordano with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 8, 2026 to December 9, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/08/Giordano.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/giordano-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
@@ -56042,27 +55300,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/dinidu-10-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-raja-jewellers-up-to-45-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Raja Jewellers",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off at Raja Jewellers with Peoples Bank credit & debit cards",
-   "category": "Jewellery",
-   "city": "",
-   "period": "From December 7, 2026 to December 9, 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/Raja.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/raja-jewellers-up-to-45-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
@@ -58781,126 +58018,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/12-and-24-months-0-easy-payment-plans-on-selected-jewellery-merchants-with-dfcc-credit-cards",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-cool-planet",
-   "bank": "DFCC",
-   "merchant": "Cool Planet outlets & www.coolplanet.lk for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Cool Planet outlets & www.coolplanet.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "08th & 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecb61158-79ae-48ed-920f-380c068d750e/CoolPlanet.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cool-planet",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "dfcc-exibit",
-   "bank": "DFCC",
-   "merchant": "exibit and www.coolplanet.lk for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at exibit and www.coolplanet.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "08th & 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecb61158-79ae-48ed-920f-380c068d750e/Exibit.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/exibit",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "dfcc-nick-nack",
-   "bank": "DFCC",
-   "merchant": "Nick Nack and www.coolplanet.lk for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Nick Nack and www.coolplanet.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "08th & 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5cc9304a-40b4-4b7d-bb0f-a9ff67cc8482/nicknack.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/nick-nack",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "dfcc-moonstone",
-   "bank": "DFCC",
-   "merchant": "Moonstone and www.coolplanet.lk for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Moonstone and www.coolplanet.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "08th & 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dba23d3c-1c40-477c-8e0d-82c81a55a2e6/moonstonelogo-Black.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/moonstone",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "dfcc-forever21",
-   "bank": "DFCC",
-   "merchant": "Forever21 outlets & www.coolplanet.lk for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Forever21 outlets & www.coolplanet.lk for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "08th & 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/835d8a35-6a8f-4bef-b47d-f1a50089ff0c/Forever21.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/forever21",
-   "updated_at": "",
-   "end_date": "2026-12-09",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "dfcc-nisaco-mall",
-   "bank": "DFCC",
-   "merchant": "Nisaco Mall - Athurugiriya",
-   "discount": "20%",
-   "description": "20% Savings on selected Clothing & Lifestyle Brands at Nisaco Mall - Athurugiriya. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "08th & 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9b89101f-bec9-48bb-98f7-d7845e5d78ee/NisacoMall.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/nisaco-mall",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
@@ -63146,6 +62263,26 @@
    "first_seen": "2026-11-20"
   },
   {
+   "id": "dfcc-lamaa-world",
+   "bank": "DFCC",
+   "merchant": "www.lamaaworld.lk for order above Rs. 10,000/-",
+   "discount": "15%",
+   "description": "15% Savings at www.lamaaworld.lk for order above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Shopping",
+   "city": "",
+   "period": "05th to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1a0dccdd-bf5d-4a00-b5a5-5aece67d0c76/Lamaaworld.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/lamaa-world",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "dfcc-eric-rajapakse-2",
    "bank": "DFCC",
    "merchant": "Eric Rajapakse Opticians",
@@ -63303,26 +62440,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/albert-edirisinghe-opticians",
    "updated_at": "",
    "end_date": "2026-12-12",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-raja-jewellers",
-   "bank": "DFCC",
-   "merchant": "Up to 35% Savings and 12 & 24 Months 0% Easy Payment Plans w",
-   "discount": "Up to 35%",
-   "description": "Up to 35% Savings and 12 & 24 Months 0% Easy Payment Plans with Raja Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Jewellery",
-   "city": "",
-   "period": "07th to 09th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/07785afb-7f76-42c1-807e-eea13061b14e/Raja.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/raja-jewellers",
-   "updated_at": "",
-   "end_date": "2026-12-09",
    "first_seen": ""
   },
   {
