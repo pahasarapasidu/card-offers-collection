@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T04:34:13Z",
- "offer_count": 3212,
+ "generated_at": "2026-12-13T13:29:52Z",
+ "offer_count": 3211,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -57379,6 +57379,86 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "dfcc-kelly-felder",
+   "bank": "DFCC",
+   "merchant": "Kelly Felder outlets and www.kellyfelder.com for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Kelly Felder outlets and www.kellyfelder.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "14th & 15th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a7f1fef5-7fa0-41bb-b730-100b8ee2e9e8/Kelly-Felderlogo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kelly-felder",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-scylla-zelus-kelly-felder",
+   "bank": "DFCC",
+   "merchant": "Scylla Zelus - Kelly Felder outlets for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Scylla Zelus - Kelly Felder outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "14th & 15th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ed9c2929-d1f0-40c0-b34c-d6c622ac4755/SCYLLAZELUSLOGO.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/scylla-zelus-kelly-felder",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-redvers-buller-kelly-felder-2",
+   "bank": "DFCC",
+   "merchant": "Redvers Buller - Kelly Felder outlets for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Redvers Buller - Kelly Felder outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "14th & 15th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a8b4ad3a-1002-439d-92ca-69221e7bdbc3/Redvers.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/redvers-buller-kelly-felder-2",
+   "updated_at": "",
+   "end_date": "2026-12-15",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-rich-look",
+   "bank": "DFCC",
+   "merchant": "Rich Look for bills above Rs. 7,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Rich Look for bills above Rs. 7,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "14th & 18th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b7a37351-cfcb-4f58-ad52-1a241be8ea8b/Rich-Look-Logo-Banner-400-X-225.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/rich-look",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "dfcc-happy-world-fashion",
    "bank": "DFCC",
    "merchant": "Happy World - Chilaw",
@@ -57396,6 +57476,26 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/happy-world-fashion",
    "updated_at": "",
    "end_date": "2026-12-14",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-kandygs-handlooms",
+   "bank": "DFCC",
+   "merchant": "Kandygs Handlooms for bills above Rs. 5,000/",
+   "discount": "15%",
+   "description": "15% Savings at Kandygs Handlooms for bills above Rs. 5,000/. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "14th & 17th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0c422b27-912a-458f-92f3-3344f5714742/Kandygs-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kandygs-handlooms",
+   "updated_at": "",
+   "end_date": "2026-12-17",
    "first_seen": "2026-12-12"
   },
   {
@@ -57514,26 +57614,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/28f1b5ae-b349-4e1c-a22d-5af3dd1b2e6d/Arielle.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/ari-elle-2",
-   "updated_at": "",
-   "end_date": "2026-12-13",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-kingsman-perenniel",
-   "bank": "DFCC",
-   "merchant": "Kingsman Perennial - Colombo 04",
-   "discount": "20%",
-   "description": "20% Savings at Kingsman Perennial - Colombo 04. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 13th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b8a6fb80-b1db-4c44-a945-ce698478ca61/KINGSMANLOGO_760-X-600.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kingsman-perenniel",
    "updated_at": "",
    "end_date": "2026-12-13",
    "first_seen": "2026-12-12"
@@ -58060,106 +58140,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/absolute",
    "updated_at": "",
    "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-kelly-felder",
-   "bank": "DFCC",
-   "merchant": "Kelly Felder outlets and www.kellyfelder.com for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Kelly Felder outlets and www.kellyfelder.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "14th & 15th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a7f1fef5-7fa0-41bb-b730-100b8ee2e9e8/Kelly-Felderlogo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kelly-felder",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-scylla-zelus-kelly-felder",
-   "bank": "DFCC",
-   "merchant": "Scylla Zelus - Kelly Felder outlets for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Scylla Zelus - Kelly Felder outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "14th & 15th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ed9c2929-d1f0-40c0-b34c-d6c622ac4755/SCYLLAZELUSLOGO.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/scylla-zelus-kelly-felder",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-redvers-buller-kelly-felder-2",
-   "bank": "DFCC",
-   "merchant": "Redvers Buller - Kelly Felder outlets for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Redvers Buller - Kelly Felder outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "14th & 15th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a8b4ad3a-1002-439d-92ca-69221e7bdbc3/Redvers.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/redvers-buller-kelly-felder-2",
-   "updated_at": "",
-   "end_date": "2026-12-15",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-rich-look",
-   "bank": "DFCC",
-   "merchant": "Rich Look for bills above Rs. 7,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Rich Look for bills above Rs. 7,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "14th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b7a37351-cfcb-4f58-ad52-1a241be8ea8b/Rich-Look-Logo-Banner-400-X-225.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/rich-look",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-kandygs-handlooms",
-   "bank": "DFCC",
-   "merchant": "Kandygs Handlooms for bills above Rs. 5,000/",
-   "discount": "15%",
-   "description": "15% Savings at Kandygs Handlooms for bills above Rs. 5,000/. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "14th to 17th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0c422b27-912a-458f-92f3-3344f5714742/Kandygs-Logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kandygs-handlooms",
-   "updated_at": "",
-   "end_date": "2026-12-17",
    "first_seen": "2026-12-12"
   },
   {
