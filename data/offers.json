@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T14:03:33Z",
- "offer_count": 3119,
+ "generated_at": "2026-12-15T10:10:49Z",
+ "offer_count": 3115,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -101,29 +101,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-12-10T04:31:01.000Z",
    "end_date": "2026-12-16",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3935",
-   "bank": "Sampath Bank",
-   "merchant": "Wattura Resort and Spa",
-   "discount": "Flash Offer",
-   "description": "30% Discount on double & triple room bookings on half board and full board basis stays at Wattura Resort, Waikkal for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Waikkal",
-   "period": "2026-12-09 to 2026-12-14",
-   "card_types": [
-    "amex",
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Booking Period - Valid from 10th to 14th December 2026 Stay Period - Valid untill 31st January 2027 Blackout Dates - 24th,25th & 31st December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Cards or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Offer is only applicable for Half Board & Full board basis. 4. Reservations to be made by way of making a call to the reservation number or email. 5. The offer will not be applicable for reservations made through any other platforms. 6. A maximum of 5 rooms per credit card can be booked. 7. Reservations will be confirmed subject to availability. 8. Cardholder must be present at the duration of booked stay period for the offer to be valid. 9. Offer will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Partner Hotel and any claim by the Cardholder against the partner Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_eb89e6a6da_67b20c389e_6d97c468bb",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:30:52.000Z",
-   "end_date": "2026-12-14",
    "first_seen": "2026-12-10"
   },
   {
@@ -1308,6 +1285,24 @@
    "updated_at": "2026-11-16T05:11:16.000Z",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "sampath-3963",
+   "bank": "Sampath Bank",
+   "merchant": "Exclusive Offer for Sampath Credit Cardholders",
+   "discount": "Enjoy 15% Discount For Santa’s Christmas Wonderland",
+   "description": "Enjoy 15% Discount for Santa’s Christmas Wonderland at Shangri-la Colombo",
+   "category": "Online",
+   "city": "",
+   "period": "2026-12-15 to 2026-12-20",
+   "card_types": [],
+   "details": "Enjoy 15% discount on ticket purchasing at www.santa.lk for Santa’s Christmas Wonderland at Shangri - La Hotel, Colombo, for all Sampath Bank Mastercard, Visa credit cardholders and Sampath Bank AMEX Platinum Ultramiles credit cardmembers Promo Code: SAMP15",
+   "terms": "1. This offer will be valid for all Sampath Bank Mastercard, Visa Credit Cardholders and Sampath Bank AMEX Platinum Ultramiles Credit Card members. 2. In order to enjoy the promotion, the full payment needs to be settled with Sampath Bank Mastercard, Visa Credit Card or Sampath Bank AMEX Platinum Ultramiles Credit Card. 3. All invitations must be purchased through the official Santa’s Christmas Wonderland ticketing platform. 4. Visit www.santa.lk to purchase event tickets. 5. Use promo code: SAMP15 6. Each invitation is valid only for the date and session selected at the time of booking. 7. All invitations are strictly non-refundable and non-transferable. 8. Once a booking has been confirmed, invitations cannot be exchanged for another date or session, transferred to another person, or refunded. Cardholders are advised to carefully review the selected date, session, and ticket package prior to completing the purchase. 9. All accompanying persons must be included in the booking and possess a valid invitation. 10. Santa’s Christmas Wonderland reserves the right to make reasonable changes to event schedules, activities, programme elements, or operational arrangements where necessary. 11. Offers are not valid for corporate events/functions. 12. Offers cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under the above promotion will not qualify for the accumulation of Ultra Rewards Loyalty points. 15. The general terms & conditions of Sampath Bank PLC & RN Media (Pvt) Ltd shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_e6d5d2522c_36940597b4_187809c347",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-15T05:02:54.000Z",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "sampath-3948",
@@ -3276,6 +3271,29 @@
    "first_seen": ""
   },
   {
+   "id": "sampath-3960",
+   "bank": "Sampath Bank",
+   "merchant": "Sarasavi Book Shop",
+   "discount": "20% Discount",
+   "description": "Offer 01 20% discount at Sarasavi Bookshop Outlets exclusively for Sampath Mastercard & Visa Credit Cardholders. Offer 02 10% discount at Sarasavi Bookshop Outlets exclusively for all Sampath Debit Cardholders.",
+   "category": "Other",
+   "city": "",
+   "period": "2026-12-15 to 2026-12-20",
+   "card_types": [
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "",
+   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit and Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card or Sampath Debit Card. 3. Offer will not applicable for Government Publications, Buddhist Cultural Publications, Writing Paper Packets and A4 Paper Bundles and gift voucher purchases. 4. Offer(s) cannot be combined with any other existing offers. 5. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank & Sarasavi Group shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_4588748cdc_b0f6a19430_123f60f54a",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-14T11:15:33.000Z",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "sampath-3752",
    "bank": "Sampath Bank",
    "merchant": "Ultramiles/ UltraRewards Redemption Promotion with Keells",
@@ -4331,14 +4349,14 @@
    "description": "Enjoy the best supermarket deals at SaveMor Maharaja Super with ComBank Credit and Debit Cards",
    "category": "Supermarkets",
    "city": "",
-   "period": "Offer valid on 22nd November and 23rd December 2026",
+   "period": "Offer valid on 23rd December 2026",
    "card_types": [
     "credit",
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/October/SaveMor-Maharaja-Super-thumb.jpg",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Chandra-Super-card-offers-thumb.jpg",
    "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-deals-at-savemor-maharaja-super-with-combank-credit-and-debit-cards",
    "updated_at": "",
    "end_date": "2026-12-23",
@@ -5172,6 +5190,26 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "combank-buy-now-and-pay-later-with-combank-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Buy now and pay later with ComBank Credit Cards",
+   "discount": "Best Offer",
+   "description": "Buy now and pay later with ComBank Credit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Flexi-Week-0%25-OFFERS-THUMB.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/other-offers/buy-now-and-pay-later-with-combank-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "combank-spend-with-your-combank-lankapay-jcb-credit-or-debit-cards-to-win-2-tickets-to-avengers-doomsday",
    "bank": "Commercial Bank",
    "merchant": "Spend with your ComBank LankaPay JCB Credit or Debit Cards to win 2 tickets to Avengers Doomsday",
@@ -5823,6 +5861,26 @@
    "updated_at": "",
    "end_date": "2026-12-30",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4917",
+   "bank": "HNB",
+   "merchant": "Ministry of Crab",
+   "discount": "20% off",
+   "description": "Club Elite Offer - 20% off at Ministry of Crab - Colombo",
+   "category": "Premium",
+   "city": "",
+   "period": "Valid Until 2026-12-24",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ministry-of-crab.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4917",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "hnb-2183",
@@ -14800,26 +14858,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4358",
-   "bank": "HNB",
-   "merchant": "Rooter NEW",
-   "discount": "Up to 50% off",
-   "description": "Up to 50% off on selected JBL portable speakers + Up to 12 months 0% installment plan at Rooter outlets & Rooter.lk",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid From 2026-12-01 to 2026-12-14",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Rooter%20NEW/RooterNEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4358",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-3589",
    "bank": "HNB",
    "merchant": "Softlogic",
@@ -16423,6 +16461,46 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "hnb-4918",
+   "bank": "HNB",
+   "merchant": "Atlas MyShop",
+   "discount": "20% off",
+   "description": "20% off on site-wide at Atlas MyShop Online Store",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/atlas-myshoplk.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4918",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "hnb-4919",
+   "bank": "HNB",
+   "merchant": "Atlas MyShop",
+   "discount": "10% off",
+   "description": "10% off on site-wide at Atlas MyShop Online Store",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/atlas-myshoplk.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4919",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "hnb-4012",
@@ -19034,6 +19112,409 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "hnb-4757",
+   "bank": "HNB",
+   "merchant": "House of gifts",
+   "discount": "20% off",
+   "description": "20% off at House of Gifts",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4757",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4758",
+   "bank": "HNB",
+   "merchant": "House of gifts",
+   "discount": "15% off",
+   "description": "15% off at House of Gifts",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4758",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4915",
+   "bank": "HNB",
+   "merchant": "Jazzy Footwear",
+   "discount": "15% off",
+   "description": "15% off on bills above LKR 10,000 at Jazzy Footwear",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-15 & 2026-12-16",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Jazzy%20Footwear/JazzyFootwear.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4915",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "hnb-4755",
+   "bank": "HNB",
+   "merchant": "Tofo",
+   "discount": "20% off",
+   "description": "20% off at TOFO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4755",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4756",
+   "bank": "HNB",
+   "merchant": "Tofo",
+   "discount": "15% off",
+   "description": "15% off at TOFO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4756",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4765",
+   "bank": "HNB",
+   "merchant": "ScentsOn",
+   "discount": "20% off",
+   "description": "20% off at ScentsOn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-16 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4765",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4766",
+   "bank": "HNB",
+   "merchant": "ScentsOn",
+   "discount": "Up to 15% off",
+   "description": "Up to 15% off at ScentsOn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-16 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4766",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4495",
+   "bank": "HNB",
+   "merchant": "Selyn",
+   "discount": "Up to 20% off",
+   "description": "Up to 20% off at Selyn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid From 2026-12-09 to 2026-12-14 & 2026-12-17 to 2026-12-24",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Selyn/Selyn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4495",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "hnb-4769",
+   "bank": "HNB",
+   "merchant": "Panthera Styles",
+   "discount": "25% off",
+   "description": "25% off at Panthera Styles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 2026-12-18",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Panthera%20Styles/PantheraStyles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4769",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4759",
+   "bank": "HNB",
+   "merchant": "Stripes & Checks",
+   "discount": "10% off",
+   "description": "10% off at Stripes & Checks",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Stripes%20%26%20Checks/Stripes%26Checks.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4759",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4767",
+   "bank": "HNB",
+   "merchant": "KUMARA ARCADE NEW",
+   "discount": "20% off",
+   "description": "20% off at Kumara Arcade",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-17",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4767",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4768",
+   "bank": "HNB",
+   "merchant": "KUMARA ARCADE NEW",
+   "discount": "10% off",
+   "description": "10% off at Kumara Arcade",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-17",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4768",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4773",
+   "bank": "HNB",
+   "merchant": "DEEDAT",
+   "discount": "20% off",
+   "description": "20% off at DEEDAT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4773",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4774",
+   "bank": "HNB",
+   "merchant": "DEEDAT",
+   "discount": "10% off",
+   "description": "10% off at DEEDAT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4774",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4571",
+   "bank": "HNB",
+   "merchant": "Srina Palace",
+   "discount": "10% off",
+   "description": "10% off on Cosmetics and Jewelry Items at Srina Palace",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/srina-palace-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4571",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4491",
+   "bank": "HNB",
+   "merchant": "Softlogic & Odel & Cotton",
+   "discount": "25% off",
+   "description": "25% off at ODEL | Cotton Collection | Softlogic Brands",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4491",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4492",
+   "bank": "HNB",
+   "merchant": "Softlogic & Odel & Cotton",
+   "discount": "10% off",
+   "description": "10% off at ODEL | Cotton Collection | Softlogic Brands",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-17 & 2026-12-18",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4492",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "hnb-4478",
+   "bank": "HNB",
+   "merchant": "NOLIMIT",
+   "discount": "25% off",
+   "description": "25% off at NOLIMIT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4478",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4479",
+   "bank": "HNB",
+   "merchant": "NOLIMIT",
+   "discount": "10% off",
+   "description": "10% off at NOLIMIT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4479",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4429",
+   "bank": "HNB",
+   "merchant": "HOUSE OF FASHIONS",
+   "discount": "25% off",
+   "description": "25% off at House of fashions",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-fashion-logo-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4429",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
    "id": "hnb-4746",
    "bank": "HNB",
    "merchant": "Hemantha Textiles",
@@ -19175,100 +19656,20 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-4491",
-   "bank": "HNB",
-   "merchant": "Softlogic & Odel & Cotton",
-   "discount": "25% off",
-   "description": "25% off at ODEL | Cotton Collection | Softlogic Brands",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4491",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4492",
-   "bank": "HNB",
-   "merchant": "Softlogic & Odel & Cotton",
-   "discount": "10% off",
-   "description": "10% off at ODEL | Cotton Collection | Softlogic Brands",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4492",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4773",
-   "bank": "HNB",
-   "merchant": "DEEDAT",
-   "discount": "20% off",
-   "description": "20% off at DEEDAT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4773",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4774",
-   "bank": "HNB",
-   "merchant": "DEEDAT",
-   "discount": "10% off",
-   "description": "10% off at DEEDAT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4774",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "hnb-4791",
    "bank": "HNB",
-   "merchant": "CIB Shopping Centre Wijaya Saree Mandiraya CIB Curtains House of Tailors AriElle",
+   "merchant": "CIB Shopping Centres | Wijaya Saree Mandiraya | CIB Curtains | AriElle | House of Tailors",
    "discount": "20% off",
    "description": "20% off at CIB Shopping Centre | Wijaya Saree Mandiraya | CIB Curtains | House of Tailors | AriElle",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-18 & 2026-12-19",
+   "period": "Valid On 2026-12-18 & 2026-12-19",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/CIB%20Shopping%20Centre%20Wijaya%20Saree%20Mandiraya%20CIB%20Curtains%20House%20of%20Tailors%20AriElle/CIBShoppingCentreWijayaSareeMandirayaCIBCurtainsHouseofTailorsAriElle.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/CIB%20Shopping%20Centres%20%7C%20Wijaya%20Saree%20Mandiraya%20%7C%20CIB%20Curtains%20%7C%20AriElle%20%7C%20House%20of%20Tailors/CIBShoppingCentres%7CWijayaSareeMandiraya%7CCIBCurtains%7CAriElle%7CHouseofTailors.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4791",
    "updated_at": "",
    "end_date": "2026-12-19",
@@ -19277,62 +19678,22 @@
   {
    "id": "hnb-4792",
    "bank": "HNB",
-   "merchant": "CIB Shopping Centre Wijaya Saree Mandiraya CIB Curtains House of Tailors AriElle",
+   "merchant": "CIB Shopping Centres | Wijaya Saree Mandiraya | CIB Curtains | AriElle | House of Tailors",
    "discount": "10% off",
    "description": "10% off at CIB Shopping Centre | Wijaya Saree Mandiraya | CIB Curtains | House of Tailors | AriElle",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-18 & 2026-12-19",
+   "period": "Valid On 2026-12-18 & 2026-12-19",
    "card_types": [
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/CIB%20Shopping%20Centre%20Wijaya%20Saree%20Mandiraya%20CIB%20Curtains%20House%20of%20Tailors%20AriElle/CIBShoppingCentreWijayaSareeMandirayaCIBCurtainsHouseofTailorsAriElle.jpg",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/CIB%20Shopping%20Centres%20%7C%20Wijaya%20Saree%20Mandiraya%20%7C%20CIB%20Curtains%20%7C%20AriElle%20%7C%20House%20of%20Tailors/CIBShoppingCentres%7CWijayaSareeMandiraya%7CCIBCurtains%7CAriElle%7CHouseofTailors.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4792",
    "updated_at": "",
    "end_date": "2026-12-19",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4478",
-   "bank": "HNB",
-   "merchant": "NOLIMIT",
-   "discount": "25% off",
-   "description": "25% off at NOLIMIT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4478",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4479",
-   "bank": "HNB",
-   "merchant": "NOLIMIT",
-   "discount": "10% off",
-   "description": "10% off at NOLIMIT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4479",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-20"
   },
   {
    "id": "hnb-4801",
@@ -19595,26 +19956,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "hnb-4429",
-   "bank": "HNB",
-   "merchant": "HOUSE OF FASHIONS",
-   "discount": "25% off",
-   "description": "25% off at House of fashions",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-fashion-logo-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4429",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4597",
    "bank": "HNB",
    "merchant": "Jia Moda",
@@ -19734,27 +20075,6 @@
    "updated_at": "",
    "end_date": "2026-12-23",
    "first_seen": "2026-11-30"
-  },
-  {
-   "id": "hnb-4495",
-   "bank": "HNB",
-   "merchant": "Selyn",
-   "discount": "Up to 20% off",
-   "description": "Up to 20% off at Selyn",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-12-09 to 2026-12-14 & 2026-12-17 to 2026-12-24",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Selyn/Selyn.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4495",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-11-21"
   },
   {
    "id": "hnb-4572",
@@ -20363,27 +20683,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4454",
-   "bank": "HNB",
-   "merchant": "ZIE Fashion",
-   "discount": "15% off",
-   "description": "15% off at ZIE Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-12-01 to 2026-12-05, 2026-12-20 to 2026-12-25",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ZIE%20Fashion/ZIEFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4454",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "hnb-4456",
    "bank": "HNB",
    "merchant": "Adeaz Fashion",
@@ -20663,26 +20962,6 @@
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/Win%20Mart/WinMart.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4559",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4571",
-   "bank": "HNB",
-   "merchant": "Srina Palace",
-   "discount": "10% off",
-   "description": "10% off on Cosmetics and Jewelry Items at Srina Palace",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/srina-palace-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4571",
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": "2026-11-25"
@@ -21068,107 +21347,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-4755",
-   "bank": "HNB",
-   "merchant": "Tofo",
-   "discount": "20% off",
-   "description": "20% off at TOFO",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4755",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4756",
-   "bank": "HNB",
-   "merchant": "Tofo",
-   "discount": "15% off",
-   "description": "15% off at TOFO",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4756",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4757",
-   "bank": "HNB",
-   "merchant": "House of gifts",
-   "discount": "20% off",
-   "description": "20% off at House of Gifts",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-25",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4757",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4758",
-   "bank": "HNB",
-   "merchant": "House of gifts",
-   "discount": "15% off",
-   "description": "15% off at House of Gifts",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-25",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4758",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4759",
-   "bank": "HNB",
-   "merchant": "Stripes & Checks",
-   "discount": "10% off",
-   "description": "10% off at Stripes & Checks",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-31",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Stripes%20%26%20Checks/Stripes%26Checks.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4759",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "hnb-4761",
    "bank": "HNB",
    "merchant": "Jenitas",
@@ -21246,107 +21424,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4764",
    "updated_at": "",
    "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4765",
-   "bank": "HNB",
-   "merchant": "ScentsOn",
-   "discount": "20% off",
-   "description": "20% off at ScentsOn",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-16 to 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4765",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4766",
-   "bank": "HNB",
-   "merchant": "ScentsOn",
-   "discount": "Up to 15% off",
-   "description": "Up to 15% off at ScentsOn",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-16 to 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4766",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4767",
-   "bank": "HNB",
-   "merchant": "KUMARA ARCADE NEW",
-   "discount": "20% off",
-   "description": "20% off at Kumara Arcade",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-16 & 2026-12-17",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4767",
-   "updated_at": "",
-   "end_date": "2026-12-17",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4768",
-   "bank": "HNB",
-   "merchant": "KUMARA ARCADE NEW",
-   "discount": "10% off",
-   "description": "10% off at Kumara Arcade",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-16 & 2026-12-17",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4768",
-   "updated_at": "",
-   "end_date": "2026-12-17",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4769",
-   "bank": "HNB",
-   "merchant": "Panthera Styles",
-   "discount": "25% off",
-   "description": "25% off at Panthera Styles",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 2026-12-18",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Panthera%20Styles/PantheraStyles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4769",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": "2026-12-02"
   },
   {
@@ -22409,6 +22486,27 @@
    "updated_at": "",
    "end_date": "2026-12-15",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4583",
+   "bank": "HNB",
+   "merchant": "ZIE Fashion",
+   "discount": "15% off",
+   "description": "15% off at Zie Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid From 2026-12-20 to 2026-12-25",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ZIE%20Fashion/ZIEFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4583",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "hnb-4587",
@@ -23495,26 +23593,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4915",
-   "bank": "HNB",
-   "merchant": "Jazzy Footwear",
-   "discount": "15% off",
-   "description": "15% off on bills above LKR 10,000 at Jazzy Footwear",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-15 & 2026-12-16",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Jazzy%20Footwear/JazzyFootwear.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4915",
-   "updated_at": "",
-   "end_date": "2026-12-16",
-   "first_seen": "2026-12-14"
   },
   {
    "id": "hnb-3640",
@@ -28718,47 +28796,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-helanka",
-   "bank": "Seylan Bank",
-   "merchant": "Helanka Shoes",
-   "discount": "15% off",
-   "description": "Upto 15% off on your Seylan Credit & Debit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-04 to 2026-12-14",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/kSHIR23RuykrFydlHZ0fUHw6C4Wg__Helanka.png",
-   "source_url": "https://www.seylan.lk/promotions/cards/shoes-accessories/helanka",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-spa-ceylon-aurveda-wellness-1_",
-   "bank": "Seylan Bank",
-   "merchant": "SPA CEYLON AYURVEDA WELLNESS",
-   "discount": "40% Off",
-   "description": "Enjoy upto 40% Off for Purchases over Rs.10,000 with your Seylan Credit Cards...",
-   "category": "Hotels",
-   "city": "",
-   "period": "2026-12-13 to 2026-12-14",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1778134605_69fc2e4df0d64_LOUNGE-KEY.jpg",
-   "source_url": "https://www.seylan.lk/spa-ceylon-aurveda-wellness-1_",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "seylan-aditi-1",
    "bank": "Seylan Bank",
    "merchant": "ADITI",
@@ -31047,24 +31084,6 @@
    "source_url": "https://www.seylan.lk/oak-ray-hotels-resorts-1",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-makeen-bookshop-1",
-   "bank": "Seylan Bank",
-   "merchant": "MAKEEN BOOKSHOP",
-   "discount": "Up to 50%",
-   "description": "Up to 50% Savings with your Seylan Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-12 to 2026-12-14",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/MAKEEN-BOOKS.jpg",
-   "source_url": "https://www.seylan.lk/makeen-bookshop-1",
-   "updated_at": "",
-   "end_date": "2026-12-14",
    "first_seen": ""
   },
   {
@@ -37796,6 +37815,24 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "ntb-20-savings-56",
+   "bank": "Nations Trust",
+   "merchant": "Ministry of Crab",
+   "discount": "20% savings",
+   "description": "20% savings at Ministry of Crab",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 24 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4305/images.jpg",
+   "source_url": "https://www.nationstrust.com/promotions/20-savings-56",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "ntb-up-to-20-savings-25",
    "bank": "Nations Trust",
    "merchant": "Delifrance",
@@ -41039,6 +41076,27 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "boc-hayleys-mobility",
+   "bank": "BOC",
+   "merchant": "Hayleys Mobility",
+   "discount": "15% OFF*",
+   "description": "Inquiries: 0112 222 222 15% off on 7KW EV charges for BOC Credit & Debit Cardholders",
+   "category": "Lifestyle",
+   "city": "",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9853/media-261215093839.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/lifestyle/hayleys-mobility/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "boc-clove-republic",
    "bank": "BOC",
    "merchant": "Clove Republic",
@@ -43264,6 +43322,26 @@
    "first_seen": ""
   },
   {
+   "id": "ndb-273",
+   "bank": "NDB",
+   "merchant": "Vision Care",
+   "discount": "15% Savings",
+   "description": "15% Savings on Spectacles",
+   "category": "Other",
+   "city": "",
+   "period": "18th -31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/4fc73a5d-e2a7-4ba4-9957-846e00fdb00a-img5418.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/273",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "ndb-10630",
    "bank": "NDB",
    "merchant": "Hairskiin ONE",
@@ -45309,6 +45387,27 @@
    "updated_at": "",
    "end_date": "2026-12-28",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "ndb-226",
+   "bank": "NDB",
+   "merchant": "Piyarathna Tex",
+   "discount": "20% Savings",
+   "description": "20% Savings on Credit & 10% Savings on Debit cards",
+   "category": "Other",
+   "city": "",
+   "period": "19th & 20th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/da18ead3-f8c3-4de4-bd2f-c12d53d4d514_whatsapp-image-2024-11-20-at-10.23.49-am-(7).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/226",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "ndb-228",
@@ -47495,7 +47594,7 @@
    "description": "30% off at Weekend High Tea at Cinnamon Red Colombo with Peoples Bank credit cards",
    "category": "Dining",
    "city": "",
-   "period": "Till February 28, 2027 (Weekend Only)",
+   "period": "Till December 27, 2026 (Weekend Only)",
    "card_types": [
     "credit"
    ],
@@ -47504,7 +47603,7 @@
    "image_url": "https://www.peoplesbank.lk/roastoth/2025/10/Cinnamon_Red.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/weekend-high-tea-at-cinnamon-red-colombo-30-off-credit/",
    "updated_at": "",
-   "end_date": "2027-02-28",
+   "end_date": "2026-12-27",
    "first_seen": "2026-11-25"
   },
   {
@@ -49469,26 +49568,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-super-fashion-panadura-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Super Fashion (Panadura)",
-   "discount": "20% off",
-   "description": "20% off at Super Fashion (Panadura) with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 13, 2026 to December 14, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/Super_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/super-fashion-panadura-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-hemantha-textiles-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Hemantha Textiles",
@@ -50707,26 +50786,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/sarathchandra-textiles-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-22",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-super-fashion-panadura-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Super Fashion (Panadura)",
-   "discount": "10% off",
-   "description": "10% off at Super Fashion (Panadura) with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 13, 2026 to December 14, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/Super_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/super-fashion-panadura-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-14",
    "first_seen": ""
   },
   {
@@ -53484,26 +53543,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "peoples-toytopia-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Toytopia",
-   "discount": "30% off",
-   "description": "30% off at Toytopia with Peoples Bank credit cards",
-   "category": "Other",
-   "city": "",
-   "period": "From December 12, 2026 to December 14, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/10/toytopia.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/toytopia-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-nick-nack-20-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Nick Nack",
@@ -53564,26 +53603,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-ceylon-choice-welisara-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Ceylon Choice – Welisara",
-   "discount": "15% off",
-   "description": "15% off at Ceylon Choice – Welisara with Peoples Bank credit cards",
-   "category": "Other",
-   "city": "",
-   "period": "From December 12, 2026 to December 14, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Ceylon-Choice.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/ceylon-choice-welisara-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "peoples-laundromat-up-to-20-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Laundromat",
@@ -53601,26 +53620,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/laundromat-up-to-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-toytopia-30-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Toytopia",
-   "discount": "15% off",
-   "description": "15% off at Toytopia with Peoples Bank debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "From December 12, 2026 to December 14, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/10/toytopia.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/toytopia-30-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-14",
    "first_seen": ""
   },
   {
@@ -53682,26 +53681,6 @@
    "updated_at": "",
    "end_date": "2026-12-30",
    "first_seen": ""
-  },
-  {
-   "id": "peoples-ceylon-choice-welisara-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Ceylon Choice - Welisara",
-   "discount": "10% off",
-   "description": "10% off at Ceylon Choice - Welisara with Peoples Bank debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "From December 12, 2026 to December 14, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Ceylon-Choice.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/ceylon-choice-welisara-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": "2026-11-25"
   },
   {
    "id": "dfcc-fantazy-by-race-course-restaurant",
@@ -55220,26 +55199,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-arienti",
-   "bank": "DFCC",
-   "merchant": "Arienti for bills above Rs. 10,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Arienti for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "13th & 14th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/13487729-a781-4949-972f-12142b59c781/Arienti.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/arienti",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-www-kellyfelder-com",
    "bank": "DFCC",
    "merchant": "www.kellyfelder.com for bills above Rs. 5,000/-",
@@ -55898,26 +55857,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-happy-world-fashion",
-   "bank": "DFCC",
-   "merchant": "Happy World - Chilaw",
-   "discount": "20%",
-   "description": "20% Savings at Happy World - Chilaw. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "10th & 14th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/eb37dc63-38e2-4e27-95e4-5c98bade755a/Happworld.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/happy-world-fashion",
-   "updated_at": "",
-   "end_date": "2026-12-14",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-kandygs-handlooms",
    "bank": "DFCC",
    "merchant": "Kandygs Handlooms for bills above Rs. 5,000/",
@@ -55985,7 +55924,7 @@
    "description": "15% Savings at DISEL Fashion outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "",
+   "period": "14th & 15th December 2026",
    "card_types": [
     "credit"
    ],
@@ -55994,7 +55933,7 @@
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b74f4eee-6f0e-4f98-90ce-e2d9e7eef022/Dieselfashion.jpg",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/disel-fashion",
    "updated_at": "",
-   "end_date": "",
+   "end_date": "2026-12-15",
    "first_seen": "2026-12-14"
   },
   {
@@ -57042,26 +56981,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-glory-swim-shop",
-   "bank": "DFCC",
-   "merchant": "The Glory Swim Shop",
-   "discount": "25%",
-   "description": "25% Savings at The Glory Swim Shop. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "20th to 22nd December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1e4dfe71-bb02-4c30-9a14-c8ed5cb501a3/Glory-Web-Banners_760-X-600.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/glory-swim-shop",
-   "updated_at": "",
-   "end_date": "2026-12-22",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-winmart",
    "bank": "DFCC",
    "merchant": "WinMart – Horana for bills above Rs. 5,000/-",
@@ -57235,7 +57154,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7c2e404d-7cda-4f5b-b876-c3a8e6d61922/Aldo-Logo-Black.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/04b70582-ea22-4a05-9f69-97cffdbe3710/ALDO.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/aldo",
    "updated_at": "",
    "end_date": "2026-12-22",
@@ -57255,7 +57174,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6e592dcf-fbf6-4cbc-b12f-238b905a27da/Ceyloncity.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/29fee673-776b-471c-aff0-b4e857e01443/Ceyloncitymart.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/ceylon-city-mart",
    "updated_at": "",
    "end_date": "2026-12-22",
@@ -57275,7 +57194,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/e814b0e4-c8fb-45e1-8f7a-ef01f422e282/sarathchandralogo.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c52b7086-6262-4574-b358-12d7148315d2/Sarathchandra.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/sarathchandra-textiles",
    "updated_at": "",
    "end_date": "2026-12-26",
@@ -57295,7 +57214,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1d5ef984-6e4c-43f4-9f75-fb74508ba1a8/Linsa.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8831a60c-54bb-4189-a400-1403ca5d8768/Linsasupercentre.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/linsa-super-fashion",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -57315,7 +57234,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1fdb8024-7a65-4fdb-b6d5-c583ebe8fb3c/HTLOGO.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/046fac5f-862c-40c5-aeef-e2857417069b/Hemantha.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/hemantha-textiles",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -57335,7 +57254,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6e522736-2054-48a0-86c1-08fe44a99f27/OPLOGO1.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/76eff13c-e108-461e-8975-bde5b8e9b9b3/Opal.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/opal-fashion",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -57355,7 +57274,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2d1d9dfd-95fc-443c-a4b6-5b4cef3503b6/Crocodile1.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8173c983-e4f4-4273-aa33-9c0659e32f33/Crocodile.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/crocodile",
    "updated_at": "",
    "end_date": "2026-12-24",
@@ -57375,7 +57294,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/e8b94cb7-cc55-44a2-b0ef-e4ca00c4179f/emerald.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d171beda-9134-48fc-8745-2f044f95b87e/emeraldloo.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/emerald",
    "updated_at": "",
    "end_date": "2026-12-24",
@@ -57395,7 +57314,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/860dd7f0-7fc2-41c7-9fd4-d2a32225fee4/swx.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d1641aa4-446a-4728-8ddd-90c57401dffe/Swxlogo.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/shirtworks",
    "updated_at": "",
    "end_date": "2026-12-24",
@@ -57415,7 +57334,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1e38f537-e138-48d5-8046-97dc3b84753f/richway.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9783a83e-81d9-4dc7-a3e9-30c5f48fc8e5/Rajagarments.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/richway-raja-garments",
    "updated_at": "",
    "end_date": "2026-12-27",
@@ -57435,7 +57354,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7a3a0352-5c36-49c4-a050-fd6b8b3af512/BellaClothing.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/31c184f2-7609-4056-8704-a71c2e3f0f2a/Bellaclothinggallery.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/bella-clothing-gallery",
    "updated_at": "",
    "end_date": "2026-12-27",
@@ -57455,7 +57374,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/36ccd838-f95b-41c1-9800-d59496029cc9/BellaBoutique.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/deb84781-e63c-4c6d-b8cb-c079f6598eca/Bellaboutique.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/bella-boutique",
    "updated_at": "",
    "end_date": "2026-12-27",
@@ -57475,7 +57394,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8fe14e2c-4b06-437b-ba8b-823ebdb5ba87/ThirteenThirtyOne.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/85065f3a-4485-4b4c-932e-79224a710212/Thirteenthirtyone.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/thirteen-thirtyone",
    "updated_at": "",
    "end_date": "2026-12-29",
@@ -57495,7 +57414,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8e5e67e5-8499-4268-be8f-3487f7f23f0d/AvirateLogo.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cd0bcfac-34f9-46c7-8c56-75602aa8ac40/Avirate.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/avirate",
    "updated_at": "",
    "end_date": "2026-12-29",
@@ -57515,7 +57434,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dcea97d4-bce0-453c-992b-86548314d5ed/mollyfashionlogo.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2ee4001b-6d3c-4a4b-bbbe-25145ca421f0/Molly.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/molly-fashion-circle",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -57535,7 +57454,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/504c1fd6-631e-4ed3-bd6a-5aaa781d16fe/EnuliFashion-Logo1.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2dad43cc-51f0-4185-84ed-23c9cccf9f8f/EnuliFashionlogo.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/enuli-fashion",
    "updated_at": "",
    "end_date": "2026-12-29",
@@ -57555,7 +57474,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5d1e1e60-f953-48a1-98c4-5cfa3aab607a/BigCityLOGO_400-X-225.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/164314c3-50b7-40aa-9739-f39f816c110a/Tiyanabigcity.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/tiyana-big-city",
    "updated_at": "",
    "end_date": "2026-12-30",
@@ -57575,7 +57494,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0d190513-a7cb-44d3-b04b-8eb6ea82aeb1/TiyanaLOGO_400-X-225.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5527b179-3f2b-4ae4-a175-66a86e6dc045/TiyanaFashion.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/tiyana-fashion",
    "updated_at": "",
    "end_date": "2026-12-30",
@@ -57595,7 +57514,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b9694965-2bb5-4600-a16f-012fec641e21/PrasadText.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/df96c2bd-6581-4b40-aea7-d891efd01263/Prasad.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/prasad-textiles",
    "updated_at": "",
    "end_date": "2026-12-30",
@@ -57615,7 +57534,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecb61158-79ae-48ed-920f-380c068d750e/PrasadFashion.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/980907ea-6646-4e56-a44e-0492947f334a/PrasadFQ.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/prasad-fashion-square",
    "updated_at": "",
    "end_date": "2026-12-30",
@@ -57635,7 +57554,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0792dd2d-07f5-4d4c-975a-8ac29f80ecad/Chamathka.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c882cdf8-0112-45bf-bb4f-62f5249ba6a1/Chamathka.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/chamathka-jewellers",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -57675,7 +57594,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/aa93d057-52d6-4141-b597-da554827f345/chenaradodge.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0cc936ce-dd89-4ae4-bb00-edb08dec0b04/chenaradodge.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/chenara-dodge",
    "updated_at": "",
    "end_date": "2026-12-17",
@@ -59040,6 +58959,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "dfcc-spa-ceylon",
+   "bank": "DFCC",
+   "merchant": "lk.spaceylon.com for bills above Rs. 7,500/-",
+   "discount": "20%",
+   "description": "20% Savings at lk.spaceylon.com for bills above Rs. 7,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Shopping",
+   "city": "",
+   "period": "15th & 16th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/13d686a6-591e-48ca-9945-90c85e863f05/IMG_6795.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/spa-ceylon",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-zden-col-04",
    "bank": "DFCC",
    "merchant": "Zden",
@@ -59097,26 +59036,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/dlas",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-spa-ceylon",
-   "bank": "DFCC",
-   "merchant": "lk.spaceylon.com",
-   "discount": "20%",
-   "description": "20% Savings for bills above Rs. 7,500/- at lk.spaceylon.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Shopping",
-   "city": "",
-   "period": "15th & 16th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/13d686a6-591e-48ca-9945-90c85e863f05/IMG_6795.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/spa-ceylon",
-   "updated_at": "",
-   "end_date": "2026-12-16",
    "first_seen": ""
   },
   {
@@ -59583,8 +59502,8 @@
    "id": "dfcc-the-kids-warehouse",
    "bank": "DFCC",
    "merchant": "The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "discount": "20%",
+   "description": "20% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Shopping",
    "city": "",
    "period": "28th & 29th December 2026",
@@ -59753,7 +59672,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2262aa66-eb02-4072-ade2-ba50603bc4ba/Logo.PNG",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5211cb2c-cd36-4f31-a5c7-ec330c3b30a7/Visionlineopticals.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/vision-line-opticals",
    "updated_at": "",
    "end_date": "2026-12-31",
