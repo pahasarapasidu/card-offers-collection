@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T19:34:57Z",
- "offer_count": 3041,
+ "generated_at": "2026-12-16T06:03:36Z",
+ "offer_count": 3042,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -3195,11 +3195,11 @@
     "mastercard",
     "visa"
    ],
-   "details": "",
-   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit and Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card or Sampath Debit Card. 3. Offer will not applicable for Government Publications, Buddhist Cultural Publications, Writing Paper Packets and A4 Paper Bundles and gift voucher purchases. 4. Offer(s) cannot be combined with any other existing offers. 5. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank & Sarasavi Group shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "details": "Discount will be applicable only up to a maximum bill value of Rs.25,000/- per cardholder during the promotion period.",
+   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit and Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card or Sampath Debit Card. 3. Offer will not applicable for Government Publications, Buddhist Cultural Publications, Writing Paper Packets and A4 Paper Bundles and gift voucher purchases. 4. Offer(s) cannot be combined with any other existing offers. 5. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank & Sarasavi Group shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion. 10. Discount will be applicable only up to a maximum bill value of Rs.25,000/- per cardholder during the promotion period.",
    "image_url": "https://www.sampath.lk/api/uploads/blob_4588748cdc_b0f6a19430_123f60f54a",
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-14T11:15:33.000Z",
+   "updated_at": "2026-12-16T03:23:26.000Z",
    "end_date": "2026-12-20",
    "first_seen": "2026-12-15"
   },
@@ -7375,6 +7375,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "hnb-4921",
+   "bank": "HNB",
+   "merchant": "Jetwing Hotels",
+   "discount": "25% off",
+   "description": "25% off on BB, HB & FB at selected Jetwing Hotels",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid From 2026-12-15 to 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/jetwing-hotels-ew.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4921",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "hnb-4430",
@@ -18863,309 +18883,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "hnb-4757",
-   "bank": "HNB",
-   "merchant": "House of gifts",
-   "discount": "20% off",
-   "description": "20% off at House of Gifts",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-25",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4757",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4758",
-   "bank": "HNB",
-   "merchant": "House of gifts",
-   "discount": "15% off",
-   "description": "15% off at House of Gifts",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-25",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4758",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4915",
-   "bank": "HNB",
-   "merchant": "Jazzy Footwear",
-   "discount": "15% off",
-   "description": "15% off on bills above LKR 10,000 at Jazzy Footwear",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-15 & 2026-12-16",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Jazzy%20Footwear/JazzyFootwear.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4915",
-   "updated_at": "",
-   "end_date": "2026-12-16",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "hnb-4755",
-   "bank": "HNB",
-   "merchant": "Tofo",
-   "discount": "20% off",
-   "description": "20% off at TOFO",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4755",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4756",
-   "bank": "HNB",
-   "merchant": "Tofo",
-   "discount": "15% off",
-   "description": "15% off at TOFO",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4756",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4765",
-   "bank": "HNB",
-   "merchant": "ScentsOn",
-   "discount": "20% off",
-   "description": "20% off at ScentsOn",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-16 to 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4765",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4766",
-   "bank": "HNB",
-   "merchant": "ScentsOn",
-   "discount": "Up to 15% off",
-   "description": "Up to 15% off at ScentsOn",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-16 to 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4766",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4495",
-   "bank": "HNB",
-   "merchant": "Selyn",
-   "discount": "Up to 20% off",
-   "description": "Up to 20% off at Selyn",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-12-09 to 2026-12-14 & 2026-12-17 to 2026-12-24",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Selyn/Selyn.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4495",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4769",
-   "bank": "HNB",
-   "merchant": "Panthera Styles",
-   "discount": "25% off",
-   "description": "25% off at Panthera Styles",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 2026-12-18",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Panthera%20Styles/PantheraStyles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4769",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4759",
-   "bank": "HNB",
-   "merchant": "Stripes & Checks",
-   "discount": "10% off",
-   "description": "10% off at Stripes & Checks",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-15 to 2026-12-31",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Stripes%20%26%20Checks/Stripes%26Checks.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4759",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4767",
-   "bank": "HNB",
-   "merchant": "KUMARA ARCADE NEW",
-   "discount": "20% off",
-   "description": "20% off at Kumara Arcade",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-16 & 2026-12-17",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4767",
-   "updated_at": "",
-   "end_date": "2026-12-17",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4768",
-   "bank": "HNB",
-   "merchant": "KUMARA ARCADE NEW",
-   "discount": "10% off",
-   "description": "10% off at Kumara Arcade",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-16 & 2026-12-17",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4768",
-   "updated_at": "",
-   "end_date": "2026-12-17",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4773",
-   "bank": "HNB",
-   "merchant": "DEEDAT",
-   "discount": "20% off",
-   "description": "20% off at DEEDAT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4773",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4774",
-   "bank": "HNB",
-   "merchant": "DEEDAT",
-   "discount": "10% off",
-   "description": "10% off at DEEDAT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4774",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4571",
-   "bank": "HNB",
-   "merchant": "Srina Palace",
-   "discount": "10% off",
-   "description": "10% off on Cosmetics and Jewelry Items at Srina Palace",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/srina-palace-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4571",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "hnb-4491",
    "bank": "HNB",
    "merchant": "Softlogic & Odel & Cotton",
@@ -19206,164 +18923,43 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "hnb-4478",
+   "id": "hnb-4773",
    "bank": "HNB",
-   "merchant": "NOLIMIT",
-   "discount": "25% off",
-   "description": "25% off at NOLIMIT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4478",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4479",
-   "bank": "HNB",
-   "merchant": "NOLIMIT",
-   "discount": "10% off",
-   "description": "10% off at NOLIMIT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4479",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4429",
-   "bank": "HNB",
-   "merchant": "HOUSE OF FASHIONS",
-   "discount": "25% off",
-   "description": "25% off at House of fashions",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-fashion-logo-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4429",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4746",
-   "bank": "HNB",
-   "merchant": "Hemantha Textiles",
+   "merchant": "DEEDAT",
    "discount": "20% off",
-   "description": "20% off at Hemantha Textiles",
+   "description": "20% off at DEEDAT",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Hemantha%20Textiles/HemanthaTextiles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4746",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4773",
    "updated_at": "",
-   "end_date": "2026-12-21",
+   "end_date": "2026-12-18",
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-4747",
+   "id": "hnb-4774",
    "bank": "HNB",
-   "merchant": "Hemantha Textiles",
+   "merchant": "DEEDAT",
    "discount": "10% off",
-   "description": "10% off at Hemantha Textiles",
+   "description": "10% off at DEEDAT",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "period": "Valid on 2026-12-17 & 2026-12-18",
    "card_types": [
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Hemantha%20Textiles/HemanthaTextiles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4747",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4774",
    "updated_at": "",
-   "end_date": "2026-12-21",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4748",
-   "bank": "HNB",
-   "merchant": "OPAL Fashion new",
-   "discount": "20% off",
-   "description": "20% off at OPAL Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-14 & 2026-12-21",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/OPAL%20Fashion%20new/OPALFashionnew.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4748",
-   "updated_at": "",
-   "end_date": "2026-12-21",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4749",
-   "bank": "HNB",
-   "merchant": "OPAL Fashion new",
-   "discount": "10% off",
-   "description": "10% off at OPAL Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-14 & 2026-12-21",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/OPAL%20Fashion%20new/OPALFashionnew.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4749",
-   "updated_at": "",
-   "end_date": "2026-12-21",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4750",
-   "bank": "HNB",
-   "merchant": "The Cult Original",
-   "discount": "15% off",
-   "description": "15% off at The Cult Original",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-14 to 2026-12-16",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Cult%20Original/TheCultOriginal.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4750",
-   "updated_at": "",
-   "end_date": "2026-12-16",
+   "end_date": "2026-12-18",
    "first_seen": "2026-12-02"
   },
   {
@@ -19407,6 +19003,46 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "hnb-4478",
+   "bank": "HNB",
+   "merchant": "NOLIMIT",
+   "discount": "25% off",
+   "description": "25% off at NOLIMIT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4478",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4479",
+   "bank": "HNB",
+   "merchant": "NOLIMIT",
+   "discount": "10% off",
+   "description": "10% off at NOLIMIT",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/NOLIMIT-NEW/NOLIMIT-NEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4479",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-11-20"
+  },
+  {
    "id": "hnb-4801",
    "bank": "HNB",
    "merchant": "Genelle Shoes",
@@ -19445,6 +19081,308 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4429",
+   "bank": "HNB",
+   "merchant": "HOUSE OF FASHIONS",
+   "discount": "25% off",
+   "description": "25% off at House of fashions",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-fashion-logo-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4429",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": ""
+  },
+  {
+   "id": "hnb-4793",
+   "bank": "HNB",
+   "merchant": "Sting",
+   "discount": "20% off",
+   "description": "20% off at Sting",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-18 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Sting/Sting.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4793",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4794",
+   "bank": "HNB",
+   "merchant": "Sting",
+   "discount": "10% off",
+   "description": "10% off at Sting",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-18 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Sting/Sting.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4794",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4795",
+   "bank": "HNB",
+   "merchant": "Amante (In-store)",
+   "discount": "25% off",
+   "description": "25% off at Amante (In-store)",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Amante%20%28In-store%29/Amante%28In-store%29.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4795",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4796",
+   "bank": "HNB",
+   "merchant": "Amante (In-store)",
+   "discount": "10% off",
+   "description": "10% off at Amante (In-store)",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-18 & 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Amante%20%28In-store%29/Amante%28In-store%29.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4796",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4769",
+   "bank": "HNB",
+   "merchant": "Panthera Styles",
+   "discount": "25% off",
+   "description": "25% off at Panthera Styles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-17 2026-12-18",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Panthera%20Styles/PantheraStyles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4769",
+   "updated_at": "",
+   "end_date": "2026-12-18",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4495",
+   "bank": "HNB",
+   "merchant": "Selyn",
+   "discount": "Up to 20% off",
+   "description": "Up to 20% off at Selyn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid From 2026-12-09 to 2026-12-14 & 2026-12-17 to 2026-12-24",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Selyn/Selyn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4495",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "hnb-4765",
+   "bank": "HNB",
+   "merchant": "ScentsOn",
+   "discount": "20% off",
+   "description": "20% off at ScentsOn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-16 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4765",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4766",
+   "bank": "HNB",
+   "merchant": "ScentsOn",
+   "discount": "Up to 15% off",
+   "description": "Up to 15% off at ScentsOn",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-16 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ScentsOn/ScentsOn.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4766",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4718",
+   "bank": "HNB",
+   "merchant": "ASB Fashion",
+   "discount": "20% off",
+   "description": "20% off at ASB Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ASB%20Fashion/ASBFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4718",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-4719",
+   "bank": "HNB",
+   "merchant": "ASB Fashion",
+   "discount": "10% off",
+   "description": "10% off at ASB Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ASB%20Fashion/ASBFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4719",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-4716",
+   "bank": "HNB",
+   "merchant": "DI Shoes",
+   "discount": "20% off",
+   "description": "20% off at DI Shoes",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DI%20Shoes/DIShoes.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4716",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-4717",
+   "bank": "HNB",
+   "merchant": "DI Shoes",
+   "discount": "10% off",
+   "description": "10% off at DI Shoes",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DI%20Shoes/DIShoes.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4717",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-4541",
+   "bank": "HNB",
+   "merchant": "Blooms & Butterflies",
+   "discount": "20% off",
+   "description": "20% off at Blooms & Butterflies",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Blooms%20%26%20Butterflies/Blooms%26Butterflies.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4541",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4542",
+   "bank": "HNB",
+   "merchant": "Blooms & Butterflies",
+   "discount": "10% off",
+   "description": "10% off at Blooms & Butterflies",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Blooms%20%26%20Butterflies/Blooms%26Butterflies.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4542",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "hnb-4811",
@@ -19565,6 +19503,488 @@
    "updated_at": "",
    "end_date": "2026-12-20",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4825",
+   "bank": "HNB",
+   "merchant": "Fabindia",
+   "discount": "15% off",
+   "description": "15% off at FABINDIA",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Fabindia%20New/FabindiaNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4825",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4826",
+   "bank": "HNB",
+   "merchant": "Fabindia",
+   "discount": "5% off",
+   "description": "5% off at FABINDIA",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Fabindia%20New/FabindiaNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4826",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4827",
+   "bank": "HNB",
+   "merchant": "Double XL",
+   "discount": "20% off",
+   "description": "20% off at Double XL",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Double%20XL/DoubleXL.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4827",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4828",
+   "bank": "HNB",
+   "merchant": "Double XL",
+   "discount": "10% off",
+   "description": "10% off at Double XL",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Double%20XL/DoubleXL.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4828",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4831",
+   "bank": "HNB",
+   "merchant": "TonyPelle",
+   "discount": "35% off",
+   "description": "35% off at TonyPelle",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4831",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4832",
+   "bank": "HNB",
+   "merchant": "TonyPelle",
+   "discount": "10% off",
+   "description": "10% off at TonyPelle",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4832",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4833",
+   "bank": "HNB",
+   "merchant": "PALLU",
+   "discount": "20% off",
+   "description": "20% off at PALLU",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/pallu-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4833",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4834",
+   "bank": "HNB",
+   "merchant": "PALLU",
+   "discount": "10% off",
+   "description": "10% off at PALLU",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/pallu-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4834",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4837",
+   "bank": "HNB",
+   "merchant": "Toytopia",
+   "discount": "20% off",
+   "description": "20% off at Toytopia",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Toytopia/Toytopia.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4837",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4838",
+   "bank": "HNB",
+   "merchant": "Toytopia",
+   "discount": "10% off",
+   "description": "10% off at Toytopia",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-19",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Toytopia/Toytopia.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4838",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4757",
+   "bank": "HNB",
+   "merchant": "House of gifts",
+   "discount": "20% off",
+   "description": "20% off at House of Gifts",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4757",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4758",
+   "bank": "HNB",
+   "merchant": "House of gifts",
+   "discount": "15% off",
+   "description": "15% off at House of Gifts",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/house-of-gifts.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4758",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4915",
+   "bank": "HNB",
+   "merchant": "Jazzy Footwear",
+   "discount": "15% off",
+   "description": "15% off on bills above LKR 10,000 at Jazzy Footwear",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-15 & 2026-12-16",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Jazzy%20Footwear/JazzyFootwear.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4915",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "hnb-4755",
+   "bank": "HNB",
+   "merchant": "Tofo",
+   "discount": "20% off",
+   "description": "20% off at TOFO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4755",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4756",
+   "bank": "HNB",
+   "merchant": "Tofo",
+   "discount": "15% off",
+   "description": "15% off at TOFO",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-20",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tofo/Tofo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4756",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4759",
+   "bank": "HNB",
+   "merchant": "Stripes & Checks",
+   "discount": "10% off",
+   "description": "10% off at Stripes & Checks",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-15 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Stripes%20%26%20Checks/Stripes%26Checks.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4759",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4767",
+   "bank": "HNB",
+   "merchant": "KUMARA ARCADE NEW",
+   "discount": "20% off",
+   "description": "20% off at Kumara Arcade",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-17",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4767",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4768",
+   "bank": "HNB",
+   "merchant": "KUMARA ARCADE NEW",
+   "discount": "10% off",
+   "description": "10% off at Kumara Arcade",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-16 & 2026-12-17",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KUMARA%20ARCADE%20NEW/KUMARAARCADENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4768",
+   "updated_at": "",
+   "end_date": "2026-12-17",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4571",
+   "bank": "HNB",
+   "merchant": "Srina Palace",
+   "discount": "10% off",
+   "description": "10% off on Cosmetics and Jewelry Items at Srina Palace",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-19 & 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/srina-palace-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4571",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "hnb-4746",
+   "bank": "HNB",
+   "merchant": "Hemantha Textiles",
+   "discount": "20% off",
+   "description": "20% off at Hemantha Textiles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hemantha%20Textiles/HemanthaTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4746",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4747",
+   "bank": "HNB",
+   "merchant": "Hemantha Textiles",
+   "discount": "10% off",
+   "description": "10% off at Hemantha Textiles",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hemantha%20Textiles/HemanthaTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4747",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4748",
+   "bank": "HNB",
+   "merchant": "OPAL Fashion new",
+   "discount": "20% off",
+   "description": "20% off at OPAL Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/OPAL%20Fashion%20new/OPALFashionnew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4748",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4749",
+   "bank": "HNB",
+   "merchant": "OPAL Fashion new",
+   "discount": "10% off",
+   "description": "10% off at OPAL Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/OPAL%20Fashion%20new/OPALFashionnew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4749",
+   "updated_at": "",
+   "end_date": "2026-12-21",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4750",
+   "bank": "HNB",
+   "merchant": "The Cult Original",
+   "discount": "15% off",
+   "description": "15% off at The Cult Original",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid from 2026-12-14 to 2026-12-16",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Cult%20Original/TheCultOriginal.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4750",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "hnb-4880",
@@ -20047,46 +20467,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4537",
    "updated_at": "",
    "end_date": "2026-12-23",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4541",
-   "bank": "HNB",
-   "merchant": "Blooms & Butterflies",
-   "discount": "20% off",
-   "description": "20% off at Blooms & Butterflies",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Blooms%20%26%20Butterflies/Blooms%26Butterflies.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4541",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4542",
-   "bank": "HNB",
-   "merchant": "Blooms & Butterflies",
-   "discount": "10% off",
-   "description": "10% off at Blooms & Butterflies",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-19",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Blooms%20%26%20Butterflies/Blooms%26Butterflies.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4542",
-   "updated_at": "",
-   "end_date": "2026-12-19",
    "first_seen": "2026-11-25"
   },
   {
@@ -20838,86 +21218,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "hnb-4716",
-   "bank": "HNB",
-   "merchant": "DI Shoes",
-   "discount": "20% off",
-   "description": "20% off at DI Shoes",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DI%20Shoes/DIShoes.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4716",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4717",
-   "bank": "HNB",
-   "merchant": "DI Shoes",
-   "discount": "10% off",
-   "description": "10% off at DI Shoes",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DI%20Shoes/DIShoes.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4717",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4718",
-   "bank": "HNB",
-   "merchant": "ASB Fashion",
-   "discount": "20% off",
-   "description": "20% off at ASB Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ASB%20Fashion/ASBFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4718",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4719",
-   "bank": "HNB",
-   "merchant": "ASB Fashion",
-   "discount": "10% off",
-   "description": "10% off at ASB Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ASB%20Fashion/ASBFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4719",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "hnb-4723",
    "bank": "HNB",
    "merchant": "Kyla and Co. Clothing",
@@ -21359,86 +21659,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-4793",
-   "bank": "HNB",
-   "merchant": "Sting",
-   "discount": "20% off",
-   "description": "20% off at Sting",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-18 to 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sting/Sting.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4793",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4794",
-   "bank": "HNB",
-   "merchant": "Sting",
-   "discount": "10% off",
-   "description": "10% off at Sting",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-18 to 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sting/Sting.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4794",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4795",
-   "bank": "HNB",
-   "merchant": "Amante (In-store)",
-   "discount": "25% off",
-   "description": "25% off at Amante (In-store)",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-18 & 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Amante%20%28In-store%29/Amante%28In-store%29.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4795",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4796",
-   "bank": "HNB",
-   "merchant": "Amante (In-store)",
-   "discount": "10% off",
-   "description": "10% off at Amante (In-store)",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-18 & 2026-12-19",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Amante%20%28In-store%29/Amante%28In-store%29.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4796",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "hnb-4797",
    "bank": "HNB",
    "merchant": "SF Elegance",
@@ -21839,86 +22059,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "hnb-4825",
-   "bank": "HNB",
-   "merchant": "Fabindia",
-   "discount": "15% off",
-   "description": "15% off at FABINDIA",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Fabindia%20New/FabindiaNew.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4825",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4826",
-   "bank": "HNB",
-   "merchant": "Fabindia",
-   "discount": "5% off",
-   "description": "5% off at FABINDIA",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Fabindia%20New/FabindiaNew.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4826",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4827",
-   "bank": "HNB",
-   "merchant": "Double XL",
-   "discount": "20% off",
-   "description": "20% off at Double XL",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Double%20XL/DoubleXL.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4827",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4828",
-   "bank": "HNB",
-   "merchant": "Double XL",
-   "discount": "10% off",
-   "description": "10% off at Double XL",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Double%20XL/DoubleXL.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4828",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "hnb-4829",
    "bank": "HNB",
    "merchant": "Samagi Textile",
@@ -21959,86 +22099,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "hnb-4831",
-   "bank": "HNB",
-   "merchant": "TonyPelle",
-   "discount": "35% off",
-   "description": "35% off at TonyPelle",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4831",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4832",
-   "bank": "HNB",
-   "merchant": "TonyPelle",
-   "discount": "10% off",
-   "description": "10% off at TonyPelle",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4832",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4833",
-   "bank": "HNB",
-   "merchant": "PALLU",
-   "discount": "20% off",
-   "description": "20% off at PALLU",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/pallu-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4833",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4834",
-   "bank": "HNB",
-   "merchant": "PALLU",
-   "discount": "10% off",
-   "description": "10% off at PALLU",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19 & 2026-12-20",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/pallu-new-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4834",
-   "updated_at": "",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "hnb-4835",
    "bank": "HNB",
    "merchant": "Ceylon Choice",
@@ -22074,46 +22134,6 @@
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/ceylon-choice-new-logo.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4836",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4837",
-   "bank": "HNB",
-   "merchant": "Toytopia",
-   "discount": "20% off",
-   "description": "20% off at Toytopia",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Toytopia/Toytopia.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4837",
-   "updated_at": "",
-   "end_date": "2026-12-19",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4838",
-   "bank": "HNB",
-   "merchant": "Toytopia",
-   "discount": "10% off",
-   "description": "10% off at Toytopia",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-19",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Toytopia/Toytopia.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4838",
    "updated_at": "",
    "end_date": "2026-12-19",
    "first_seen": "2026-12-03"
