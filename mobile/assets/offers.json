@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T06:03:36Z",
- "offer_count": 3042,
+ "generated_at": "2026-12-16T11:48:13Z",
+ "offer_count": 3046,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -3968,6 +3968,46 @@
    "first_seen": ""
   },
   {
+   "id": "combank-great-online-deals-at-daraz-with-combank-debit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Great online deals at Daraz with ComBank Debit Cards",
+   "discount": "Up to 10% Off",
+   "description": "Great online deals at Daraz with ComBank Debit Cards",
+   "category": "Online",
+   "city": "",
+   "period": "Offer valid from 8.00 PM on 11th to 20th December 2026",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Daraz-year-end-offer-Debit-card-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/online-shopping/great-online-deals-at-daraz-with-combank-debit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "combank-great-online-deals-at-daraz-with-combank-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Great online deals at Daraz with ComBank Credit Cards",
+   "discount": "Up to 12% Off",
+   "description": "Great online deals at Daraz with ComBank Credit Cards",
+   "category": "Online",
+   "city": "",
+   "period": "Offer valid from 8.00 PM on 11th to 20th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Daraz-year-end-offer-credit-card-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/online-shopping/great-online-deals-at-daraz-with-combank-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "combank-unlock-great-deals-on-online-purchases-via-cargills-online-with-combank-credit-cards",
    "bank": "Commercial Bank",
    "merchant": "Unlock great deals on online purchases via Cargills Online with ComBank Credit Cards",
@@ -4697,6 +4737,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "combank-enjoy-special-discounts-at-sampath-super-with-combank-credit-and-debit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy special discounts at Sampath Super with ComBank Credit and Debit Cards",
+   "discount": "Up to 40% Off",
+   "description": "Enjoy special discounts at Sampath Super with ComBank Credit and Debit Cards",
+   "category": "Education",
+   "city": "",
+   "period": "Offer valid on 12th,13th,19th,20th,26th,27th December 2026 and 02nd and 03rd January 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Sampath-Food-city-offer-credit-cards-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/education/enjoy-special-discounts-at-sampath-super-with-combank-credit-and-debit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "combank-special-credit-card-easy-payment-plans-for-the-student-of-acca",
@@ -35142,6 +35203,24 @@
    "first_seen": "2026-12-02"
   },
   {
+   "id": "ntb-15-savings-42",
+   "bank": "Nations Trust",
+   "merchant": "Cargills Online",
+   "discount": "15% savings",
+   "description": "15% savings at Cargills Online",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Valid till 20th December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4314/New-Project-(3).png",
+   "source_url": "https://www.nationstrust.com/promotions/15-savings-42",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "ntb-25-savings-7",
    "bank": "Nations Trust",
    "merchant": "GLOMARK",
@@ -39264,22 +39343,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-up-to-50-savings-6",
+   "id": "ntb-up-to-30-savings",
    "bank": "Nations Trust",
    "merchant": "Wimaladharma & Sons",
-   "discount": "Up to 50% Savings",
-   "description": "Up to 50% Savings at Wimaladharma & Sons",
+   "discount": "Up to 30% Savings",
+   "description": "Up to 30% Savings at Wimaladharma & Sons",
    "category": "Jewellery",
    "city": "",
    "period": "Valid till 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/4265/New-Project---2026-11-04T171120.898.jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-50-savings-6",
+   "image_url": "https://assets.nationstrust.com/4311/New-Project---2026-11-04T171120.898.jpg",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-30-savings",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-16"
   },
   {
    "id": "ntb-20-savings-61",
@@ -39480,22 +39559,22 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-up-to-50-savings-7",
+   "id": "ntb-20-savings-59",
    "bank": "Nations Trust",
    "merchant": "Makeen Books",
-   "discount": "Up to 50% Savings",
-   "description": "Up to 50% Savings at Makeen Books",
+   "discount": "20% savings",
+   "description": "20% savings at Makeen Books",
    "category": "Other",
    "city": "",
-   "period": "Valid from 12 to 14 December and 17 to 26 December 2026",
+   "period": "Valid from 17 to 26 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/4213/New-Project-(22).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-50-savings-7",
+   "image_url": "https://assets.nationstrust.com/4313/New-Project-(22).jpg",
+   "source_url": "https://www.nationstrust.com/promotions/20-savings-59",
    "updated_at": "",
    "end_date": "2026-12-26",
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-16"
   },
   {
    "id": "ntb-special-savings-with-mastercard-credit-cards",
@@ -45904,26 +45983,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "peoples-amaya-hills-kandy-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaya Hills - Kandy",
-   "discount": "Up to 38% off",
-   "description": "Up to 38% off at Amaya Hills - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to January 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/10/Amaya-Hills.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaya-hills-kandy-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "peoples-oak-ray-elephant-lake-habarana-up-to-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Oak Ray Elephant Lake - Habarana",
@@ -45961,6 +46020,26 @@
    "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-tea-bush-ramboda-up-to-25-off-credit/",
    "updated_at": "",
    "end_date": "2027-04-30",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "peoples-amaya-hills-kandy-30-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Amaya Hills - Kandy",
+   "discount": "Up to 38% off",
+   "description": "Up to 38% off at Amaya Hills - Kandy with Peoples Bank credit cards",
+   "category": "Hotels",
+   "city": "",
+   "period": "From November 25, 2026 to January 31, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2023/10/Amaya-Hills.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/amaya-hills-kandy-30-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-31",
    "first_seen": "2026-12-03"
   },
   {
@@ -47927,26 +48006,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-signature-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Signature",
-   "discount": "25% off",
-   "description": "25% off at Signature with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(28th, 29th November & 21st, 22nd December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Signature.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/signature-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-22",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-envoy-mansion-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Envoy Mansion",
@@ -47962,6 +48021,26 @@
    "terms": "",
    "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Envoy_Mansion.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/envoy-mansion-25-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-22",
+   "first_seen": ""
+  },
+  {
+   "id": "peoples-signature-25-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Signature",
+   "discount": "25% off",
+   "description": "25% off at Signature with Peoples Bank credit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "(28th, 29th November & 21st, 22nd December 2026)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Signature.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/signature-25-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-22",
    "first_seen": ""
@@ -49788,26 +49867,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-signature-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Signature",
-   "discount": "10% off",
-   "description": "10% off at Signature with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(28th, 29th November & 21st, 22nd December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Signature.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/signature-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-22",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-nirmani-dress-point-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Nirmani Dress Point",
@@ -49825,6 +49884,26 @@
    "source_url": "https://www.peoplesbank.lk/promotion/nirmani-dress-point-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "peoples-signature-10-off-debit",
+   "bank": "Peoples Bank",
+   "merchant": "Signature",
+   "discount": "10% off",
+   "description": "10% off at Signature with Peoples Bank debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "(28th, 29th November & 21st, 22nd December 2026)",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2023/11/Signature.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/signature-10-off-debit/",
+   "updated_at": "",
+   "end_date": "2026-12-22",
    "first_seen": ""
   },
   {
@@ -52116,26 +52195,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/diamond-dreams-up-to-40/",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tiesh-up-to-40-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Tiesh",
-   "discount": "Up to 40% off",
-   "description": "Up to 40% off at Tiesh with Peoples Bank debit cards",
-   "category": "Jewellery",
-   "city": "",
-   "period": "From December 7, 2027 to December 13, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2022/11/tiesh-2.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tiesh-up-to-40-off-debit/",
-   "updated_at": "",
-   "end_date": "2027-12-07",
    "first_seen": ""
   },
   {
@@ -54496,23 +54555,83 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-rich-look",
+   "id": "dfcc-sting-clothing",
    "bank": "DFCC",
-   "merchant": "Rich Look for bills above Rs. 7,000/-",
+   "merchant": "Sting",
    "discount": "20%",
-   "description": "20% Savings at Rich Look for bills above Rs. 7,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "description": "20% Savings at Sting. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "14th & 18th December 2026",
+   "period": "16th, 17th and 23rd, 24th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/84979c52-2e05-40c4-8f39-1117d6abc324/Richlook.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/rich-look",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2911bdeb-acfd-49d8-901f-c7862d25eed4/Stingclothing.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sting-clothing",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-cool-kidz-3",
+   "bank": "DFCC",
+   "merchant": "Cool Kidz - Col. 04",
+   "discount": "25%",
+   "description": "25% Savings at Cool Kidz - Col. 04. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "17th, 18th and 21st to 23rd December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9812659b-0631-4c28-a135-09bea8ca4e14/CoolKIdz.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cool-kidz-3",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-choice-park",
+   "bank": "DFCC",
+   "merchant": "Choice Park outlets for bills above Rs. 10,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Choice Park outlets for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "18th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8638ab7e-dc19-40fb-bd17-faf5796ca463/ChoicePark-logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/choice-park",
    "updated_at": "",
    "end_date": "2026-12-18",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-nirmani-dress-point",
+   "bank": "DFCC",
+   "merchant": "Nirmani Dress Point for bills above Rs. 5, 000/-",
+   "discount": "20%",
+   "description": "20% Savings at Nirmani Dress Point for bills above Rs. 5, 000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "18th & 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/15e40676-d56c-484b-a6a2-7e525adce711/NirmaniDresspoint.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/nirmani-dress-point",
+   "updated_at": "",
+   "end_date": "2026-12-31",
    "first_seen": "2026-12-12"
   },
   {
@@ -54553,6 +54672,26 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/piyarathna-tex",
    "updated_at": "",
    "end_date": "2026-12-16",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-rich-look",
+   "bank": "DFCC",
+   "merchant": "Rich Look for bills above Rs. 7,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Rich Look for bills above Rs. 7,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "14th & 18th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/84979c52-2e05-40c4-8f39-1117d6abc324/Richlook.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/rich-look",
+   "updated_at": "",
+   "end_date": "2026-12-18",
    "first_seen": "2026-12-12"
   },
   {
@@ -54840,6 +54979,26 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "dfcc-hameedia-3",
+   "bank": "DFCC",
+   "merchant": "Hameedia outlets",
+   "discount": "15%",
+   "description": "15% Savings at Hameedia outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "16th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecb61158-79ae-48ed-920f-380c068d750e/Hameedia.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/hameedia-3",
+   "updated_at": "",
+   "end_date": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "dfcc-mimosa",
    "bank": "DFCC",
    "merchant": "Mimosa outlets for bills above Rs. 5,000/-",
@@ -54877,26 +55036,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-vanta-studios",
    "updated_at": "",
    "end_date": "2026-12-22",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-cool-kidz-3",
-   "bank": "DFCC",
-   "merchant": "Cool Kidz - Col. 04",
-   "discount": "25%",
-   "description": "25% Savings at Cool Kidz - Col. 04. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th, 13th, 17th, 18th and 21st to 23rd December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9812659b-0631-4c28-a135-09bea8ca4e14/CoolKIdz.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cool-kidz-3",
-   "updated_at": "",
-   "end_date": "2026-12-23",
    "first_seen": "2026-12-12"
   },
   {
@@ -55060,26 +55199,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-sting-clothing",
-   "bank": "DFCC",
-   "merchant": "Sting",
-   "discount": "20%",
-   "description": "20% Savings at Sting. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "16th, 17th and 23rd, 24th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2911bdeb-acfd-49d8-901f-c7862d25eed4/Stingclothing.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sting-clothing",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-u-s-polo-assn",
    "bank": "DFCC",
    "merchant": "U.S. Polo Assn",
@@ -55197,46 +55316,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/domingo-s",
    "updated_at": "",
    "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-choice-park",
-   "bank": "DFCC",
-   "merchant": "Choice Park outlets for bills above Rs. 10,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Choice Park outlets for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8638ab7e-dc19-40fb-bd17-faf5796ca463/ChoicePark-logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/choice-park",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-nirmani-dress-point",
-   "bank": "DFCC",
-   "merchant": "Nirmani Dress Point for bills above Rs. 5, 000/-",
-   "discount": "20%",
-   "description": "20% Savings at Nirmani Dress Point for bills above Rs. 5, 000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "18th & 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/15e40676-d56c-484b-a6a2-7e525adce711/NirmaniDresspoint.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/nirmani-dress-point",
-   "updated_at": "",
-   "end_date": "2026-12-31",
    "first_seen": "2026-12-12"
   },
   {
