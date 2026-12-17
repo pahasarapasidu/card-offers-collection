@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T05:52:16Z",
- "offer_count": 3019,
+ "generated_at": "2026-12-17T17:59:36Z",
+ "offer_count": 3031,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -5609,6 +5609,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "hnb-4924",
+   "bank": "HNB",
+   "merchant": "CINNAMON GRAND COLOMBO",
+   "discount": "20% off",
+   "description": "20% off on dine-in at Cinnamon Grand Colombo (selected restaurants)",
+   "category": "Premium",
+   "city": "",
+   "period": "Valid Until 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/CINNAMON%20GRAND%20COLOMBO/CINNAMONGRANDCOLOMBO.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4924",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "hnb-4842",
    "bank": "HNB",
    "merchant": "Maalu by Fresh Harvest New",
@@ -6413,24 +6433,25 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4208",
+   "id": "hnb-4930",
    "bank": "HNB",
    "merchant": "Thimbiriwewa Resort – Wilpattu",
-   "discount": "15% off",
-   "description": "15% off on BB basis at Thimbiriwewa Resort - Wilpattu",
+   "discount": "25% off",
+   "description": "25% off on BB, HB and FB basis at Thimbiriwewa Resort - Wilpattu",
    "category": "Hotels",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-01-31",
    "card_types": [
-    "credit"
+    "credit",
+    "debit"
    ],
    "details": "",
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/Thimbiriwewa%20Resort%20%E2%80%93%20Wilpattu%20/ThimbiriwewaResort%E2%80%93Wilpattu.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4208",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4930",
    "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "hnb-4220",
@@ -7369,6 +7390,67 @@
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "hnb-4926",
+   "bank": "HNB",
+   "merchant": "Blackwood Hotel Haputale",
+   "discount": "20% off",
+   "description": "20% off on HB and FB basis at Blackwood Hotel",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid From 2027-01-01 to 2027-04-30 & 2027-06-01 to 2027-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/blackwood-hotel-haputale-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4926",
+   "updated_at": "",
+   "end_date": "2027-12-31",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4928",
+   "bank": "HNB",
+   "merchant": "Hotel Sudu Araliya, Polonnaruwa",
+   "discount": "Up to 35% off",
+   "description": "Up to 35% off on BB, HB & FB basis at Hotel Sudu Araliya, Polonnaruwa",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hotel%20Sudu%20Araliya%2C%20Polonnaruwa/HotelSuduAraliya%2CPolonnaruwa.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4928",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4929",
+   "bank": "HNB",
+   "merchant": "OceanFront Condos Galle",
+   "discount": "20% off",
+   "description": "20% off on BB, FB And HB basis at OceanFront Condos Galle",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid From 2027-01-11 to 2027-03-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/oceanfront-condos-galle.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4929",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "hnb-4430",
@@ -9618,6 +9700,89 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "hnb-4927",
+   "bank": "HNB",
+   "merchant": "Champions Table by Tasty Caterers",
+   "discount": "Up to 15% off",
+   "description": "Up to 15% off on dine - in at Champions Table by Tasty Caterers",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/champions-table-by-tasty-caterers-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4927",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4302",
+   "bank": "HNB",
+   "merchant": "Red Orchids",
+   "discount": "20% off",
+   "description": "20% off on bills above LKR 5,000 for din-in at Red Orchids",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/red-orchid-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4302",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-2431",
+   "bank": "HNB",
+   "merchant": "Taco Bell",
+   "discount": "50% off",
+   "description": "50% off on total bill above LKR 4,000 @ Taco Bell",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid On 2026-12-23",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/taco-bell-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2431",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4931",
+   "bank": "HNB",
+   "merchant": "Marine Spice New",
+   "discount": "15% off",
+   "description": "15% off on Christmas Royal Sawan & Christmas Combo Sawan at Marine Spice",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-19",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/marine-spice-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4931",
+   "updated_at": "",
+   "end_date": "2026-12-19",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "hnb-1365",
@@ -13650,7 +13815,7 @@
    "description": "Up to 50% off on selected Watches + Up to 06 months 0% installments at Wimaladharma & Sons",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid From 2026-11-19 to 2026-11-22 & 2026-12-01 to 2026-12-31",
+   "period": "Valid From 2026-12-01 to 2026-12-31",
    "card_types": [
     "credit"
    ],
@@ -13670,7 +13835,7 @@
    "description": "Up to 50% off on selected Watches at Wimaladharma & Sons",
    "category": "Lifestyle",
    "city": "",
-   "period": "Valid From 2026-11-19 to 2026-11-22 & 2026-12-01 to 2026-12-31",
+   "period": "Valid From 2026-12-01 to 2026-12-31",
    "card_types": [
     "debit"
    ],
@@ -13690,7 +13855,7 @@
    "description": "Up to 60% off on selected items + Up to 06 months installments at Teleseen",
    "category": "Lifestyle",
    "city": "",
-   "period": "Valid From 2026-10-01 to 2026-10-31 & 2026-11-01 to 2026-12-31",
+   "period": "Valid Until 2026-12-31",
    "card_types": [
     "credit"
    ],
@@ -13710,7 +13875,7 @@
    "description": "Up to 60% off on selected items at Teleseen",
    "category": "Lifestyle",
    "city": "",
-   "period": "Valid From 2026-10-01 to 2026-10-31 & 2026-11-01 to 2026-12-31",
+   "period": "Valid From 2026-11-01 to 2026-12-31",
    "card_types": [
     "debit"
    ],
@@ -13770,7 +13935,7 @@
    "description": "Up to 50% off on selected curtain & furniture fabrics + Up to 06 months installments at Dilshan Drapers",
    "category": "Electronics & Furniture",
    "city": "",
-   "period": "Valid On 2026-11-15 & 2026-11-17 & 2026-12-22 & 2026-12-23",
+   "period": "Valid On 2026-12-22 & 2026-12-23",
    "card_types": [
     "credit"
    ],
@@ -13790,7 +13955,7 @@
    "description": "Up to 50% off on selected blinds, curtain & furniture fabrics at Dilshan Drapers",
    "category": "Electronics & Furniture",
    "city": "",
-   "period": "Valid From 2026-11-15 & 2026-11-17 & 2026-12-22 & 2026-12-23",
+   "period": "Valid On 2026-12-22 & 2026-12-23",
    "card_types": [
     "debit"
    ],
@@ -14705,7 +14870,7 @@
   {
    "id": "hnb-4455",
    "bank": "HNB",
-   "merchant": "Opsel Phones and Gadgets",
+   "merchant": "Opsel Phones and Gadgets New",
    "discount": "0%",
    "description": "Up to 06 months 0% installments at Opsel Phones and Gadgets",
    "category": "Instalment Plans",
@@ -14716,7 +14881,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Opsel%20Phones%20and%20Gadgets/OpselPhonesandGadgets.png",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/opsel-phones-and-gadgets-new-logo.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4455",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -14990,7 +15155,7 @@
    "description": "Wasi Flash Offer! Get 20% off + up to 24 months 0% installments",
    "category": "Online",
    "city": "",
-   "period": "Valid On 2026-12-11 & 2026-12-28",
+   "period": "Valid On 2026-12-28",
    "card_types": [
     "credit"
    ],
@@ -16052,7 +16217,7 @@
    "description": "20% off on total bill at www.hemasestore.com",
    "category": "Online",
    "city": "",
-   "period": "Valid From 2026-11-20 to 2026-11-30 & 2026-12-20 to 2026-12-31",
+   "period": "Valid From 2026-12-20 to 2026-12-31",
    "card_types": [
     "credit"
    ],
@@ -16072,7 +16237,7 @@
    "description": "15% off on total bill at www.hemasestore.com",
    "category": "Online",
    "city": "",
-   "period": "Valid From 2026-11-20 to 2026-11-30 & 2026-12-20 to 2026-12-31",
+   "period": "Valid From 2026-12-20 to 2026-12-31",
    "card_types": [
     "debit"
    ],
@@ -16113,7 +16278,7 @@
    "description": "20% off at www.vantage.lk",
    "category": "Online",
    "city": "",
-   "period": "Valid From 2026-12-15 to 2026-12-17",
+   "period": "Valid From 2026-12-21 to 2026-12-24",
    "card_types": [
     "credit",
     "debit"
@@ -16123,7 +16288,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Vantage/Vantage.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4515",
    "updated_at": "",
-   "end_date": "2026-12-17",
+   "end_date": "2026-12-24",
    "first_seen": "2026-11-23"
   },
   {
@@ -16226,6 +16391,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "hnb-4925",
+   "bank": "HNB",
+   "merchant": "Daraz.lk",
+   "discount": "Up to 15% off",
+   "description": "Up to 15% off + up to 24 months 0% installments at Daraz.lk",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2026-12-20",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/daraz-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4925",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "hnb-4012",
@@ -19041,7 +19226,7 @@
    "bank": "HNB",
    "merchant": "HOUSE OF FASHIONS",
    "discount": "25% off",
-   "description": "25% off at House of fashions",
+   "description": "25% off at House of Fashions",
    "category": "Fashion",
    "city": "",
    "period": "Valid On 2026-12-19",
@@ -19165,7 +19350,7 @@
    "description": "Up to 20% off at Selyn",
    "category": "Fashion",
    "city": "",
-   "period": "Valid From 2026-12-09 to 2026-12-14 & 2026-12-17 to 2026-12-24",
+   "period": "Valid From 2026-12-17 to 2026-12-24",
    "card_types": [
     "credit",
     "debit"
@@ -19827,7 +20012,7 @@
    "description": "20% off at Hemantha Textiles",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "period": "Valid On 2026-12-21",
    "card_types": [
     "credit"
    ],
@@ -19867,7 +20052,7 @@
    "description": "20% off at OPAL Fashion",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-14 & 2026-12-21",
+   "period": "Valid On 2026-12-21",
    "card_types": [
     "credit"
    ],
@@ -20128,7 +20313,7 @@
    "description": "10% off at Bata Showrooms",
    "category": "Fashion",
    "city": "",
-   "period": "Valid From 2026-12-19 to 2026-12-14 & 2026-12-28 to 2026-12-31",
+   "period": "Valid From 2026-12-19 to 2026-12-24 & 2026-12-28 to 2026-12-31",
    "card_types": [
     "credit",
     "debit"
@@ -23157,6 +23342,48 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4922",
+   "bank": "HNB",
+   "merchant": "Prasad Fashion Square",
+   "discount": "10% off",
+   "description": "10% off on selected items at Prasad Fashion Square",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-23",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Fashion%20Square/PrasadFashionSquare.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4922",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4923",
+   "bank": "HNB",
+   "merchant": "Prasad Textiles",
+   "discount": "10% off",
+   "description": "10% off on selected items at Prasad Textile",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-23",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Textiles/PrasadTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4923",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "hnb-3640",
@@ -51990,6 +52217,26 @@
    "updated_at": "",
    "end_date": "2026-12-30",
    "first_seen": ""
+  },
+  {
+   "id": "peoples-ibmc-edu-hub-10-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "IBMC Edu Hub",
+   "discount": "10% off",
+   "description": "10% off at IBMC Edu Hub with Peoples Bank credit cards",
+   "category": "Other",
+   "city": "",
+   "period": "From December 16, 2026 to December 31, 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/roastoth/2026/12/IBMC.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/ibmc-edu-hub-10-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "peoples-laundromat-up-to-20-off-credit",
