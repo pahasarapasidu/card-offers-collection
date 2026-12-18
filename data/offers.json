@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T05:21:18Z",
- "offer_count": 2995,
+ "generated_at": "2026-12-18T17:45:13Z",
+ "offer_count": 3001,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -7230,8 +7230,8 @@
    "id": "hnb-4900",
    "bank": "HNB",
    "merchant": "ANANTARA KALUTARA RESORT",
-   "discount": "",
-   "description": "Special discount (from rack rates) on Half Board basis",
+   "discount": "15% off",
+   "description": "15% off on (from rack rates) on HB basis at Anantara Kalutara Resort",
    "category": "Hotels",
    "city": "",
    "period": "Valid On 2026-12-07 to 2026-12-18",
@@ -9921,6 +9921,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "hnb-4934",
+   "bank": "HNB",
+   "merchant": "Mark 77",
+   "discount": "5% off",
+   "description": "7.5% off at Mark 77",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid From (Only on Saturday, Sunday & Monday) 2026-12-12 to 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mark-77-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4934",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "hnb-4315",
@@ -16328,6 +16349,47 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "hnb-4933",
+   "bank": "HNB",
+   "merchant": "Green EV",
+   "discount": "20%",
+   "description": "20% bonus on every top-up made through the Green EV App",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/green-ev-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4933",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "hnb-4935",
+   "bank": "HNB",
+   "merchant": "Green EV",
+   "discount": "20%",
+   "description": "Additional 20% bonus on every top-up via GreenEV app",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/green-ev-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4935",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "hnb-4012",
    "bank": "HNB",
    "merchant": "Toyota Lanka",
@@ -18935,6 +18997,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "hnb-4932",
+   "bank": "HNB",
+   "merchant": "Devy Salon",
+   "discount": "10% off",
+   "description": "10% off on selected services & packages at Devy Salon",
+   "category": "Health",
+   "city": "",
+   "period": "Valid From 2026-12-21 to 2027-01-03",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/devy-salon-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4932",
+   "updated_at": "",
+   "end_date": "2027-01-03",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "hnb-4478",
@@ -43656,6 +43739,27 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "ndb-10652",
+   "bank": "NDB",
+   "merchant": "Mayura Fair Wear",
+   "discount": "10% Savings",
+   "description": "10% Savings on Credit and Debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "19th -31st December 2026.",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/59999e6f-8619-4ebe-b475-a90ac8304636-baylee.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10652",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "ndb-70",
    "bank": "NDB",
    "merchant": "Oak Ray Serene Garden - Kandy",
@@ -44065,6 +44169,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "ndb-10651",
+   "bank": "NDB",
+   "merchant": "Villa Tāraa",
+   "discount": "20% Savings",
+   "description": "20% Savings on Reservations",
+   "category": "Hotels",
+   "city": "",
+   "period": "Until 31st March 2027",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/8f7df802-a69c-4565-82a8-19887352a582-villa-taraa.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10651",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "ndb-10635",
