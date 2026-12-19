@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T17:45:13Z",
- "offer_count": 3001,
+ "generated_at": "2026-12-19T05:07:27Z",
+ "offer_count": 2946,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -13,162 +13,6 @@
   "Seylan Bank"
  ],
  "offers": [
-  {
-   "id": "sampath-3951",
-   "bank": "Sampath Bank",
-   "merchant": "The Riverston Grand",
-   "discount": "Up to 20% Discount",
-   "description": "Up to 20% Discount on Double & Triple room bookings on Bed and breakfast basis stays at The Riverston Grand, Rattota for all Sampath Mastercard & Visa Credit Cardholders",
-   "category": "Hotels",
-   "city": "Rattota",
-   "period": "2026-12-10 to 2027-01-31",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period : Valid from 01st January to 31st January 2027 Discount Breakdown Monday to Thursday - 20% Friday to Sunday - 10%",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Cardholder must be present at the duration of booked stay period for the offer to be valid. 5. This offer is non-refundable and Rates are subject to change at any time prior to a confirmed booking. 6. Discount will not be applicable on upgrades, extras and supplements. 7. Reservations will be confirmed subject to availability. 8. The offer is not valid for corporate events / functions. 9. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 10. The offer cannot be combined with any other existing offer. 11. The offer will be valid on local standard room rates and will not apply on any special promotional rates. 12. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 16. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_420a3c6018_ec8623b260_6c59db1c95",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T06:43:03.000Z",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3937",
-   "bank": "Sampath Bank",
-   "merchant": "The Palace by Ocean",
-   "discount": "20% Discount",
-   "description": "20% Discount on double & family room bookings on bed and breakfast, half board & full board basis stays at The Palace by Ocean, Ahungalla for Sampath Mastercard and Visa Credit Cardholders.",
-   "category": "Hotels",
-   "city": "Ahungalla",
-   "period": "2026-12-09 to 2027-02-28",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period : Valid till 28th February 2027",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Cardholder must be present at the duration of booked stay period for the offer to be valid. 5. This offer is non-refundable and Rates are subject to change at any time prior to a confirmed booking. 6. Discount will not be applicable on upgrades, extras and supplements. 7. Reservations will be confirmed subject to availability. 8. The offer is not valid for corporate events / functions. 9. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 10. The offer cannot be combined with any other existing offer. 11. The offer will be valid on local standard room rates and will not apply on any special promotional rates. 12. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 16. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_5c0d037187_9392ec08b3_1da952cb13",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:31:09.000Z",
-   "end_date": "2027-02-28",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3934",
-   "bank": "Sampath Bank",
-   "merchant": "Thimbiri Wewa Resort",
-   "discount": "25% Discount",
-   "description": "25% Discount on double & triple room bookings on bed & breakfast, half board & full board basis stays at Thimbiri Wewa Resort, Wilpattu for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Wilpattu",
-   "period": "2026-12-09 to 2027-01-31",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period: Valid till 31st January 2027",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit/Debit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit/Debit or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. Blackout dates may apply. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 12. The offer cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 15. The general Terms & Conditions of Sampath Bank and Partner shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_3d0891f1d4_fd8b16c81b_4bf42c4c75",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:30:43.000Z",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3933",
-   "bank": "Sampath Bank",
-   "merchant": "Hotel Athgira",
-   "discount": "35% Discount",
-   "description": "35% Discount on Double & Triple room bookings on half board basis stays at Hotel Athgira,Udawalawa for all Sampath Mastercard & Visa Credit Cardholders",
-   "category": "Hotels",
-   "city": "Udawalawa",
-   "period": "2026-12-09 to 2026-12-31",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period: Valid till 31st December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only half board meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_567cfafc15_615913acd9_4d4edffcbc",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:30:32.000Z",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3926",
-   "bank": "Sampath Bank",
-   "merchant": "Hotel Alakamanda",
-   "discount": "40% Discount",
-   "description": "40% Discount on double & triple room bookings on bed and breakfast, half board and full board basis stays at Hotel Alakamanda, Anuradhapura for Sampath Bank Mastercard, Visa Credit Cardholders and Sampath Bank American Expresss® Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Anuradhapura",
-   "period": "2026-12-09 to 2026-12-31",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period – Valid till 31st December 2026 Applicable Room Category - Deluxe Rooms",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Offer is non-refundable. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. The offer will not be applicable for reservations made through any other platforms. 7. Reservations will be confirmed subject to availability. 8. Discount will not be applicable on upgrades, extras and supplements. 9. The offer is not valid for corporate events / functions. 10. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and the partner shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_f96d9625d6_fd83c712e5_de61bdc165",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:28:54.000Z",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3925",
-   "bank": "Sampath Bank",
-   "merchant": "Elephant Trail",
-   "discount": "35% Discount",
-   "description": "35% Discount on Double & Triple room bookings on full board basis stays at Elephant Trail,Udawalawa for all Sampath Mastercard & Visa Credit Cardholders",
-   "category": "Hotels",
-   "city": "Udawalawa",
-   "period": "2026-12-09 to 2026-12-31",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period: Valid till 31st December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only full board meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_7249bdb0d7_e6ffce54cb_600858b5d9",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:28:45.000Z",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "sampath-3924",
-   "bank": "Sampath Bank",
-   "merchant": "Athgira River Camp",
-   "discount": "35% Discount",
-   "description": "35% Discount on Double & Triple room bookings on full board basis stays at Athgira River Camp,Udawalawa for all Sampath Mastercard & Visa Credit Cardholders",
-   "category": "Hotels",
-   "city": "Udawalawa",
-   "period": "2026-12-09 to 2026-12-31",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period: Valid till 31st December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only full board meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_48da215a28_849f63fa5d_b15ee72b00",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T04:28:35.000Z",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-10"
-  },
   {
    "id": "sampath-3880",
    "bank": "Sampath Bank",
@@ -184,11 +28,11 @@
     "mastercard",
     "visa"
    ],
-   "details": "The offer is valid for transactions performed between 12th to 20th December 2026. Only One transaction will be eligible to be converted under this offer per cardholder. This offer is valid for transactions over Rs.100,000/- and maximum value per transaction shall be Rs. 1,000,000/-. Transactions shall not be combined when converting to instalments. This offer is applicable to all eligible transactions performed locally or overseas, including online transactions, except for the transaction categories specifically excluded under this promotion. The offer is not applicable to the following types of transactions: Cash Advances, Casino transactions, Quasi‑Cash transactions, Fuel purchases, Capital Purchases, Leasing Payments or Liquor Purchases.",
-   "terms": "1. This offer is valid only for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Credit Card. 3. The offer is valid for transactions performed between 12th to 20th December 2026. 4. The minimum transaction value shall be LKR 100,000/- and maximum value per trasnaction shall be LKR 1,000,000/-. 5. Only One transactions will be eligible to be converted under this offer per cardholder. 6. Transactions shall not be combined when converting to instalments. 7. The offer is not applicable to the following types of transactions: Cash Advances, Casino transactions, Quasi‑Cash transactions, Fuel purchases, Capital Purchases, Leasing Payments or Liquor Purchases. 8. Cardholder should contact the Bank Customer Care Centre via 0112300604 within 15 days from the transaction date to convert the transaction in to 24 months extended settlement plan after making the payment direct at the partner location. 9. Until the customer request is received and the transaction is converted by the Bank, any interest already charged on account of the transaction will not be reversed. 10. Offer cannot be combined with any other existing offers. 11. All instalment amounts paid are non – refundable and each instalment period of the payment plan as approved by the Bank may not be varied. 12. Once submitted, the details of the instalment plan requested above cannot be changed and part acceleration is not allowed. 13. The Bank accepts no responsibility in any way for any goods / services purchased and any dispute relating to same should be resolved by the Cardholder directly with the merchant and any claim by the Cardholder against the merchant will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partners shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. Terms & Conditions appearing on the application for the Extended Settlement Plan (ESP) for Sampath Credit Cardholders and Standard Credit Card Terms & Conditions shall apply. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 18. This offer is applicable to all eligible transactions performed locally or overseas, including online transactions, except for the transaction categories specifically excluded under this promotion",
+   "details": "The offer is valid for transactions performed between 12th to 20th December 2026. Only One transaction will be eligible to be converted under this offer per cardholder. This offer is valid for transactions over Rs.100,000/- and maximum value per transaction shall be Rs. 1,000,000/-. Transactions shall not be combined when converting to instalments. The offer is not applicable to the following types of transactions: Cash Advances, Casino transactions, Quasi‑Cash transactions, Fuel purchases, Capital Purchases, Leasing Payments or Liquor Purchases.",
+   "terms": "1. This offer is valid only for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Credit Card. 3. The offer is valid for transactions performed between 12th to 20th December 2026. 4. The minimum transaction value shall be LKR 100,000/- and maximum value per trasnaction shall be LKR 1,000,000/-. 5. Only One transactions will be eligible to be converted under this offer per cardholder. 6. Transactions shall not be combined when converting to instalments. 7. The offer is not applicable to the following types of transactions: Cash Advances, Casino transactions, Quasi‑Cash transactions, Fuel purchases, Capital Purchases, Leasing Payments or Liquor Purchases. 8. Cardholder should contact the Bank Customer Care Centre via 0112300604 within 15 days from the transaction date to convert the transaction in to 24 months extended settlement plan after making the payment direct at the partner location. 9. Until the customer request is received and the transaction is converted by the Bank, any interest already charged on account of the transaction will not be reversed. 10. Offer cannot be combined with any other existing offers. 11. All instalment amounts paid are non – refundable and each instalment period of the payment plan as approved by the Bank may not be varied. 12. Once submitted, the details of the instalment plan requested above cannot be changed and part acceleration is not allowed. 13. The Bank accepts no responsibility in any way for any goods / services purchased and any dispute relating to same should be resolved by the Cardholder directly with the merchant and any claim by the Cardholder against the merchant will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partners shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. Terms & Conditions appearing on the application for the Extended Settlement Plan (ESP) for Sampath Credit Cardholders and Standard Credit Card Terms & Conditions shall apply. 17. The Bank reserves the right to modify or change the Terms & Conditions of the offer.",
    "image_url": "https://www.sampath.lk/api/uploads/blob_1ea11251ba_b74b0724ff_ebb1082b12",
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-11T10:23:59.000Z",
+   "updated_at": "2026-12-07T10:26:41.000Z",
    "end_date": "2026-12-20",
    "first_seen": "2026-12-08"
   },
@@ -836,30 +680,6 @@
    "first_seen": ""
   },
   {
-   "id": "sampath-3300",
-   "bank": "Sampath Bank",
-   "merchant": "The Habitat by Asia Leisure",
-   "discount": "35% Discount",
-   "description": "35% Discount on double & triple room bookings on half board & full board basis stays at The Habitat, Kosgoda for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Kosgoda",
-   "period": "2026-09-30 to 2026-12-18",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Booking Period: Valid from 01st November to 18th December 2026 Stay Period: Valid till 18th December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit/Debit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit/Debit or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Reservations should be made directly through the official website. 4. 100% of the room rate will be debited to the cardholder at the time of reservation. 5. Offer is non-refundable & not valid for existing reservations. 6. Cardholder must be present at the duration of booked stay period for the offer to be valid. 7. Reservations will be confirmed subject to availability. 8. Discount will not be applicable on upgrades, extras and supplements. 9. The offer is not valid for corporate events / functions. 10. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and Partner shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_e850f6a4e7_8c349e186f_473a30e7fc",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-02T09:22:27.000Z",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "sampath-3385",
    "bank": "Sampath Bank",
    "merchant": "Oak Ray Hotels & Resorts",
@@ -903,30 +723,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-09-30T14:24:48.000Z",
    "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3302",
-   "bank": "Sampath Bank",
-   "merchant": "Tamarind Hill",
-   "discount": "35% Discount",
-   "description": "35% Discount on double and triple room bookings on bed and breakfast, half board and full board basis stays for Sampath Mastercard, Visa Credit/Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Galle",
-   "period": "2026-09-30 to 2026-12-18",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Booking Period: Valid from 01st November to 18th December 2026 Stay Period: Valid till 18th December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit/Debit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit/Debit Card or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. 50% payment will have to be done from the card at the time of booking to confirm. 5. Cardholder must be present at the duration of booked stay period for the offer to be valid. 6. Reservations will be confirmed subject to availability. 7. Discount will not be applicable on upgrades, extras and supplements 8. The offer is not valid for corporate events / functions. 9. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 10. The offer cannot be combined with any other existing offer. 11. The offer will be valid on local standard room rates and will not apply on any special promotional rate 12. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partner apply. 15. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 16. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_0ae862d7a5_41b76461c1_bd409d64aa",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-09-30T08:30:27.000Z",
-   "end_date": "2026-12-18",
    "first_seen": ""
   },
   {
@@ -1149,47 +945,6 @@
    "updated_at": "2026-11-16T05:11:16.000Z",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "sampath-3963",
-   "bank": "Sampath Bank",
-   "merchant": "Exclusive Offer for Sampath Credit Cardholders",
-   "discount": "Enjoy 15% Discount For Santa’s Christmas Wonderland",
-   "description": "Enjoy 15% Discount for Santa’s Christmas Wonderland at Shangri-la Colombo",
-   "category": "Online",
-   "city": "",
-   "period": "2026-12-15 to 2026-12-20",
-   "card_types": [],
-   "details": "Enjoy 15% discount on ticket purchasing at www.santa.lk for Santa’s Christmas Wonderland at Shangri - La Hotel, Colombo, for all Sampath Bank Mastercard, Visa credit cardholders and Sampath Bank AMEX Platinum Ultramiles credit cardmembers Promo Code: SAMP15",
-   "terms": "1. This offer will be valid for all Sampath Bank Mastercard, Visa Credit Cardholders and Sampath Bank AMEX Platinum Ultramiles Credit Card members. 2. In order to enjoy the promotion, the full payment needs to be settled with Sampath Bank Mastercard, Visa Credit Card or Sampath Bank AMEX Platinum Ultramiles Credit Card. 3. All invitations must be purchased through the official Santa’s Christmas Wonderland ticketing platform. 4. Visit www.santa.lk to purchase event tickets. 5. Use promo code: SAMP15 6. Each invitation is valid only for the date and session selected at the time of booking. 7. All invitations are strictly non-refundable and non-transferable. 8. Once a booking has been confirmed, invitations cannot be exchanged for another date or session, transferred to another person, or refunded. Cardholders are advised to carefully review the selected date, session, and ticket package prior to completing the purchase. 9. All accompanying persons must be included in the booking and possess a valid invitation. 10. Santa’s Christmas Wonderland reserves the right to make reasonable changes to event schedules, activities, programme elements, or operational arrangements where necessary. 11. Offers are not valid for corporate events/functions. 12. Offers cannot be combined with any other existing offers. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under the above promotion will not qualify for the accumulation of Ultra Rewards Loyalty points. 15. The general terms & conditions of Sampath Bank PLC & RN Media (Pvt) Ltd shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_e6d5d2522c_36940597b4_187809c347",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-15T05:02:54.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "sampath-3948",
-   "bank": "Sampath Bank",
-   "merchant": "Daraz.lk",
-   "discount": "Additional Up to 12% Discount",
-   "description": "Daraz 12.12 Campaign Offer 1: Additional 12% OFF sitewide at www.daraz.lk & Daraz Mobile App for the orders above Rs.5,000/- for all Sampath Mastercard & Visa Credit Cardholders Offer 2: Additional 10% OFF sitewide at www.daraz.lk & Daraz Mobile App for the order above Rs.3,500/- for all Sampath Mastercard & Visa Debit Cardholders 1st Rush Hour Offer Offer: Additional 15% OFF sitewide at www.daraz.lk & Daraz Mobile App at Rush Hour for the orders above Rs.3,500/- for all Sampath Mastercard & Visa Credit Cardholders 2nd Rush Hour Offer Offer: Additional 15% OFF sitewide at www.daraz.lk & Daraz Mobile App at Rush Hour for the orders above Rs.3,500/- for all Sampath Mastercard & Visa Credit Cardholders",
-   "category": "Online",
-   "city": "",
-   "period": "2026-12-08 to 2026-12-20",
-   "card_types": [
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Daraz 12.12 Campaign Offer 1 *Max discount will be capped at Rs.1,500/- per transaction for Credit Cards. *Offer will be valid only for orders above Rs.5,000/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Offer 2 *Max discount will be capped at Rs.450/- per transaction for Debit Cards. *Offer will be valid only for orders above Rs.3,500/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 11th December at 8 PM to 20th December 2026 1st Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for orders above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 11th December to 2 AM on 12th December 2026 . *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 11th December to 2 AM on 12th December 2026 2nd Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for orders above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 18th December to 2 AM on 19th December 2026 . *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 18th December to 2 AM on 19th December 2026",
-   "terms": "1. This offer is valid only for Sampath Mastercard/Visa Credit & Debit Cardholders (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard/Visa Credit or Debit Card. 3. Offer is valid from 11th December at 8 PM to 20th November 2026. 4. Daraz 12.12 Campaign Offer 1 *Max discount will be capped at Rs.1,500/- per transaction for Credit Cards. *Offer will be valid only for the order above Rs.5,000/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Offer 2 *Max discount will be capped at Rs.450/- per transaction for Debit Cards. *Offer will be valid only for the orders above Rs.3,500/-. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 11th December 8 PM to 20th December 2026 5. 1st Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for the order above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 11th December to 2 AM on 12th December 2026. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 11th December to 2 AM on 12th December 2026 6. 2nd Rush Hour Offer *Max discount will be capped at Rs.500/- per transaction for Credit Cards. *Offer will be valid only for the order above Rs.3,500/-. *Offer is valid only for Rush Hour at 8 PM on 18th December to 2 AM on 19th December 2026. *Except for Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. *A cardholder can redeem this offer only 01 time during the offer period. Promotion Period - Valid 8 PM on 18th December to 2 AM on 19th December 2026 7. Vouchers are offered based on an allocated budget and may run out once the budget limit is reached. 8. It is mandatory to collect the Bank voucher in order to avail the discount (without collecting, discount will not apply on payment page). 9. Failure to collect the bank voucher, the discount will not apply although the transaction can be completed without discount. 10. If a transaction is performed on a Bank Card without collecting the bank voucher and discount is not availed, it will be treated as final and customer will not be eligible for a discount. 11. This offer cannot be combined with any other existing offers and only one bank voucher can be redeemed on one transaction (multiple bank vouchers cannot be applied on one transaction). 12. Cardholder needs to collect the relevant voucher based on the payment type. 13. Every discount transaction on bank day will require collecting the bank voucher again (01 voucher collection is valid for 01 discount transaction only). 14. A bank voucher can only be collected and redeemed on the specific promotion day, after which it will expire. 15. Discount is not applicable on Easy Payment Plan, utility bill payments, reloads, postpaid bills, lotteries, gift vouchers & selected products. 16. Spending made under above promotion will not qualify for the accumulation of UltraRewards Loyalty points. 17. The Bank accepts no responsibility in any way for any goods or services purchased and any dispute relating to the same should be resolved by the Cardholder directly with the Partner and any claim by the Cardholder against the Partner will not relieve the Cardholder from his/ her obligation or repayment to the Bank. 18. The general Terms & Conditions of Sampath Bank PLC and the Partners shall apply. 19. In the event of any dispute, the decision of the Bank shall be final. 20. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 21. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_e9bf9bfd15_beac5fb2b4_cf62bae499",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-10T06:42:12.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-10"
   },
   {
    "id": "sampath-3814",
@@ -3112,29 +2867,6 @@
    "first_seen": ""
   },
   {
-   "id": "sampath-3960",
-   "bank": "Sampath Bank",
-   "merchant": "Sarasavi Book Shop",
-   "discount": "20% Discount",
-   "description": "Offer 01 20% discount at Sarasavi Bookshop Outlets exclusively for Sampath Mastercard & Visa Credit Cardholders. Offer 02 10% discount at Sarasavi Bookshop Outlets exclusively for all Sampath Debit Cardholders.",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-15 to 2026-12-20",
-   "card_types": [
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Discount will be applicable only up to a maximum bill value of Rs.25,000/- per cardholder during the promotion period.",
-   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit and Sampath Debit Cardholders (Excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card or Sampath Debit Card. 3. Offer will not applicable for Government Publications, Buddhist Cultural Publications, Writing Paper Packets and A4 Paper Bundles and gift voucher purchases. 4. Offer(s) cannot be combined with any other existing offers. 5. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank & Sarasavi Group shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion. 10. Discount will be applicable only up to a maximum bill value of Rs.25,000/- per cardholder during the promotion period.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_4588748cdc_b0f6a19430_123f60f54a",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-16T03:23:26.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "sampath-3752",
    "bank": "Sampath Bank",
    "merchant": "Ultramiles/ UltraRewards Redemption Promotion with Keells",
@@ -3729,24 +3461,6 @@
    "first_seen": ""
   },
   {
-   "id": "combank-escape-into-mountains-at-the-lavender-house-with-combank-mastercards",
-   "bank": "Commercial Bank",
-   "merchant": "Escape into mountains at The Lavender House with ComBank Mastercards",
-   "discount": "Best Offer",
-   "description": "Escape into mountains at The Lavender House with ComBank Mastercards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Offer valid till 18th December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Thumbnail%20OffesLAvender%20House%20-new.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/leisure/escape-into-mountains-at-the-lavender-house-with-combank-mastercards",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "combank-enjoy-your-stay-at-aarunya-nature-resort-with-combank-mastercards",
    "bank": "Commercial Bank",
    "merchant": "Enjoy your stay at Aarunya Nature Resort with ComBank Mastercards",
@@ -3780,24 +3494,6 @@
    "source_url": "https://www.combank.lk/rewards-promotion/leisure/treat-yourself-to-a-memorable-festive-escape-at-shangri-la-with-combank-mastercards",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "combank-enjoy-your-stay-at-aya-castle-1922-padukka-with-combank-mastercards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy your stay at AYA Castle 1922, Padukka with ComBank Mastercards",
-   "discount": "Best Offer",
-   "description": "Enjoy your stay at AYA Castle 1922, Padukka with ComBank Mastercards",
-   "category": "Hotels",
-   "city": "",
-   "period": "Offer valid till 18th December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Thumbnail%20OffesAyer%20Castle.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/leisure/enjoy-your-stay-at-aya-castle-1922-padukka-with-combank-mastercards",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": "2026-12-12"
   },
   {
@@ -6185,27 +5881,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4134",
-   "bank": "HNB",
-   "merchant": "The Habitat Kosgoda",
-   "discount": "35% off",
-   "description": "35% off on FB & HB basis at The Habitat Kosgoda",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid From 2026-11-01 to 2026-12-18",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Habitat%20Kosgoda/TheHabitatKosgoda.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4134",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4138",
    "bank": "HNB",
    "merchant": "Aarunya Nature Resort & Spa Kandy",
@@ -6304,27 +5979,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4154",
    "updated_at": "",
    "end_date": "2026-12-22",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4168",
-   "bank": "HNB",
-   "merchant": "Tamarind Hill Hotel - Galle",
-   "discount": "35% off",
-   "description": "35% off on FB & HB basis at Tamarind Hill Hotel Galle",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid From 2026-11-01 to 2026-12-18",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tamarind%20Hill%20Hotel%20-%20Galle/TamarindHillHotel-Galle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4168",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": ""
   },
   {
@@ -6842,26 +6496,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4449",
-   "bank": "HNB",
-   "merchant": "Sigiriya King's resort",
-   "discount": "Up to 35% off",
-   "description": "Up to 35% off on BB, HB and FB basis at Sigiriya King's resort",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid Until 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sigiriya%20King%27s%20resort/SigiriyaKing%27sresort.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4449",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4450",
    "bank": "HNB",
    "merchant": "Araliya Green City",
@@ -7205,46 +6839,6 @@
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4899",
-   "bank": "HNB",
-   "merchant": "Avani Kalutara Resort",
-   "discount": "",
-   "description": "Special discount on HB Basis at Avani Kalutara Resort",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid On 2026-12-07 to 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Avani%20Kalutara%20Resort/AvaniKalutaraResort.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4899",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "hnb-4900",
-   "bank": "HNB",
-   "merchant": "ANANTARA KALUTARA RESORT",
-   "discount": "15% off",
-   "description": "15% off on (from rack rates) on HB basis at Anantara Kalutara Resort",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid On 2026-12-07 to 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/ANANTARA%20KALUTARA%20RESORT/ANANTARAKALUTARARESORT.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4900",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-07"
   },
   {
    "id": "hnb-4906",
@@ -18816,26 +18410,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4386",
-   "bank": "HNB",
-   "merchant": "HNB Credit Cards New",
-   "discount": "0%",
-   "description": "03 Months 0% Installments for RHYTHMS of NWR 2026 tickets on purchases above LKR 9,000 at North Western Sports Club",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid From 2026-11-03 to 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4386",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4397",
    "bank": "HNB",
    "merchant": "HNB Credit Cards New",
@@ -19200,86 +18774,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "hnb-4491",
-   "bank": "HNB",
-   "merchant": "Softlogic & Odel & Cotton",
-   "discount": "25% off",
-   "description": "25% off at ODEL | Cotton Collection | Softlogic Brands",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4491",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4492",
-   "bank": "HNB",
-   "merchant": "Softlogic & Odel & Cotton",
-   "discount": "10% off",
-   "description": "10% off at ODEL | Cotton Collection | Softlogic Brands",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4492",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4773",
-   "bank": "HNB",
-   "merchant": "DEEDAT",
-   "discount": "20% off",
-   "description": "20% off at DEEDAT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4773",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4774",
-   "bank": "HNB",
-   "merchant": "DEEDAT",
-   "discount": "10% off",
-   "description": "10% off at DEEDAT",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DEEDAT/DEEDAT.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4774",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "hnb-4801",
    "bank": "HNB",
    "merchant": "Genelle Shoes",
@@ -19398,27 +18892,6 @@
    "updated_at": "",
    "end_date": "2026-12-19",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4769",
-   "bank": "HNB",
-   "merchant": "Panthera Styles",
-   "discount": "25% off",
-   "description": "25% off at Panthera Styles",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 2026-12-18",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Panthera%20Styles/PantheraStyles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4769",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "hnb-4495",
@@ -21451,86 +20924,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4764",
    "updated_at": "",
    "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4771",
-   "bank": "HNB",
-   "merchant": "Piyarathna Tex",
-   "discount": "20% off",
-   "description": "20% off at Piyarathna Tex",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Piyarathna%20Tex/PiyarathnaTex.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4771",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4772",
-   "bank": "HNB",
-   "merchant": "Piyarathna Tex",
-   "discount": "10% off",
-   "description": "10% off at Piyarathna Tex",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Piyarathna%20Tex/PiyarathnaTex.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4772",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4775",
-   "bank": "HNB",
-   "merchant": "Sirasa Garments",
-   "discount": "20% off",
-   "description": "20% off at Sirasa Garments",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/sirasa-garments.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4775",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4776",
-   "bank": "HNB",
-   "merchant": "Sirasa Garments",
-   "discount": "10% off",
-   "description": "10% off at Sirasa Garments",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-17 & 2026-12-18",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/sirasa-garments.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4776",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": "2026-12-02"
   },
   {
@@ -30590,67 +29983,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-tonypelle-1",
-   "bank": "Seylan Bank",
-   "merchant": "TONYPELLE",
-   "discount": "20% OFF",
-   "description": "20% OFF FOR SEYLAN CREDIT & DEBIT CARDS...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-08 to 2026-12-18",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/TONY-PELLE.jpg",
-   "source_url": "https://www.seylan.lk/tonypelle-1",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "seylan-gifted-by-nolimit-1",
-   "bank": "Seylan Bank",
-   "merchant": "GIFTED BY NOLIMIT",
-   "discount": "25% off",
-   "description": "25% off on total bill for Credit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-18 to 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1764646969_692e60395e996_GIFTED-BY-NO-LIMIT.jpg",
-   "source_url": "https://www.seylan.lk/gifted-by-nolimit-1",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-nolimit-1",
-   "bank": "Seylan Bank",
-   "merchant": "NOLIMIT",
-   "discount": "25% off",
-   "description": "25% off on Total bill for Credit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-18 to 2026-12-18",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1764742734_692fd64eb9fd9_NOLIMIT.jpg",
-   "source_url": "https://www.seylan.lk/nolimit-1",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-avirate",
    "bank": "Seylan Bank",
    "merchant": "Avirate",
@@ -35018,24 +34350,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "ntb-25-savings-7",
-   "bank": "Nations Trust",
-   "merchant": "GLOMARK",
-   "discount": "25% Savings",
-   "description": "25% Savings at GLOMARK",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Valid on 20 November & 18 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3593/New-Project-(3).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/25-savings-7",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-up-to-15-savings-7",
    "bank": "Nations Trust",
    "merchant": "DSI Premier",
@@ -35159,24 +34473,6 @@
    "source_url": "https://www.nationstrust.com/promotions/25-savings-2",
    "updated_at": "",
    "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-15-savings-14",
-   "bank": "Nations Trust",
-   "merchant": "House of Fashion",
-   "discount": "15% Savings",
-   "description": "15% Savings at House of Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 21 & 29 November and 5 & 18 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3290/New-Project-(18).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/15-savings-14",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": ""
   },
   {
@@ -35846,24 +35142,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-up-to-25-savings-3",
-   "bank": "Nations Trust",
-   "merchant": "Shirtworks",
-   "discount": "Up to 25% Savings",
-   "description": "Up to 25% Savings at Shirtworks",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 18 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3373/New-Project-(47).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-3",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-up-to-20-savings-11",
    "bank": "Nations Trust",
    "merchant": "Sultan by be desi",
@@ -35972,24 +35250,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-up-to-25-savings-4",
-   "bank": "Nations Trust",
-   "merchant": "Crocodile",
-   "discount": "Up to 25% Savings",
-   "description": "Up to 25% Savings at Crocodile",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 18 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3330/New-Project-(34).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-4",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-up-to-15-savings-6",
    "bank": "Nations Trust",
    "merchant": "DSI",
@@ -36005,24 +35265,6 @@
    "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-6",
    "updated_at": "",
    "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-25-savings-5",
-   "bank": "Nations Trust",
-   "merchant": "Emerald",
-   "discount": "Up to 25% Savings",
-   "description": "Up to 25% Savings at Emerald",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 18 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3321/New-Project-(31).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-5",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": ""
   },
   {
@@ -44046,27 +43288,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-187",
-   "bank": "NDB",
-   "merchant": "Kingsman Perennial",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/a8c475f2-b815-4033-9337-24a0bce83429_whatsapp-image-2024-11-20-at-10.23.49-am-(4).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/187",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "ndb-122",
    "bank": "NDB",
    "merchant": "Signature",
@@ -44522,26 +43743,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/the-royal-peak-resort-35-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "peoples-sigiriya-kings-resort-by-araliya-35-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Sigiriya King's Resort By Araliya",
-   "discount": "35% off",
-   "description": "35% off at Sigiriya King's Resort By Araliya with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to December 18, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2026/11/Sigiriya_Kings_Resort.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/sigiriya-kings-resort-by-araliya-35-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": "2026-12-03"
   },
   {
@@ -47586,26 +46787,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-house-of-fashions-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "House of Fashions",
-   "discount": "25% off",
-   "description": "25% off at House of Fashions with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(22nd November & 5th, 13th, 18th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/Houseoffashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/house-of-fashions-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-spring-summer-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Spring & Summer",
@@ -48443,46 +47624,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/ama-dresspoint-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-24",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-asb-fashion-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "ASB Fashion",
-   "discount": "20% off",
-   "description": "20% off at ASB Fashion with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(13rd & 18th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/ASB_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/asb-fashion-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-asb-glamour-gate-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "ASB Glamour Gate",
-   "discount": "20% off",
-   "description": "20% off at ASB Glamour Gate with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(13rd & 18th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Glamour_Gate.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/asb-glamour-gate-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": ""
   },
   {
@@ -49764,46 +48905,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/ama-dresspoint/",
    "updated_at": "",
    "end_date": "2026-12-24",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-asb-fashion-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "ASB Fashion",
-   "discount": "10% off",
-   "description": "10% off at ASB Fashion with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(13rd & 18th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2024/03/ASB_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/asb-fashion-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-asb-glamour-gate-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "ASB Glamour Gate",
-   "discount": "10% off",
-   "description": "10% off at ASB Glamour Gate with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(13rd & 18th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/roastoth/2025/11/Glamour_Gate.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/asb-glamour-gate-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": ""
   },
   {
@@ -53317,26 +52418,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-www-avi-lk",
-   "bank": "DFCC",
-   "merchant": "www.avi.lk",
-   "discount": "25%",
-   "description": "25% Savings at www.avi.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/81957c22-91f8-4555-a315-a138c73d2c5e/_AVI.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-avi-lk",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-nilsonline-lk",
    "bank": "DFCC",
    "merchant": "nilsonline.lk for bills above Rs. 5,000/-",
@@ -53755,26 +52836,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-cotton-island",
-   "bank": "DFCC",
-   "merchant": "Cotton Island outlets for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Cotton Island outlets for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "16th to 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/928040e3-c206-4e5b-9dd2-984bd7af1ea7/Cottonislandnewlogo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cotton-island",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-sting-clothing",
    "bank": "DFCC",
    "merchant": "Sting",
@@ -53815,26 +52876,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-choice-park",
-   "bank": "DFCC",
-   "merchant": "Choice Park outlets for bills above Rs. 10,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Choice Park outlets for bills above Rs. 10,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8638ab7e-dc19-40fb-bd17-faf5796ca463/ChoicePark-logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/choice-park",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-nirmani-dress-point",
    "bank": "DFCC",
    "merchant": "Nirmani Dress Point for bills above Rs. 5, 000/-",
@@ -53852,26 +52893,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/nirmani-dress-point",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-rich-look",
-   "bank": "DFCC",
-   "merchant": "Rich Look for bills above Rs. 7,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Rich Look for bills above Rs. 7,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "14th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/84979c52-2e05-40c4-8f39-1117d6abc324/Richlook.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/rich-look",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": "2026-12-12"
   },
   {
@@ -54279,26 +53300,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-piyara-fashion",
-   "bank": "DFCC",
-   "merchant": "Piyara Fashion - Moratuwa for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Piyara Fashion - Moratuwa for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/e0f8746d-2d68-4094-bfed-8bef8dcfa83a/Piyaralogo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/piyara-fashion",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-absolute",
    "bank": "DFCC",
    "merchant": "ABSOLUTE Basics - OGF & Thimbirigasyaya outlets",
@@ -54316,126 +53317,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/absolute",
    "updated_at": "",
    "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-u-s-polo-assn",
-   "bank": "DFCC",
-   "merchant": "U.S. Polo Assn",
-   "discount": "25%",
-   "description": "25% Savings at U.S. Polo Assn. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b47a4f3e-8110-46e6-a641-cef08bdf8a72/POLOASSSN.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/u-s-polo-assn",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-asics-2",
-   "bank": "DFCC",
-   "merchant": "Asics - OGF & Col. 07 outlets",
-   "discount": "25%",
-   "description": "25% Savings at Asics - OGF & Col. 07 outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ffad30da-82fb-46a9-82bb-7db89ea7ce1d/ASICS.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/asics-2",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-puma",
-   "bank": "DFCC",
-   "merchant": "Puma - OGF and Colombo 07 outlets",
-   "discount": "25%",
-   "description": "25% Savings at Puma - OGF and Colombo 07 outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/76b5da83-b023-4d74-afbb-bb621ac66a11/Puma.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/puma",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-infinity",
-   "bank": "DFCC",
-   "merchant": "Infinity - City of Dreams - Level 07 outlet",
-   "discount": "25%",
-   "description": "25% Savings at Infinity - City of Dreams - Level 07 outlet. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ed9a2435-74d2-4b0d-8de5-4a5983a715fc/Infinity.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/infinity",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-avi",
-   "bank": "DFCC",
-   "merchant": "all AVI outlets and www.avi.lk",
-   "discount": "25%",
-   "description": "25% Savings at all AVI outlets and www.avi.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/000e9125-27a1-4ffb-a66f-d01c35389ef7/AVI.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/avi",
-   "updated_at": "",
-   "end_date": "2026-12-18",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-domingo-s",
-   "bank": "DFCC",
-   "merchant": "Domingo’s for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Domingo’s for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "17th & 18th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6427572c-2375-4d11-9e0f-6341770adf2d/domingo.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/domingo-s",
-   "updated_at": "",
-   "end_date": "2026-12-18",
    "first_seen": "2026-12-12"
   },
   {
