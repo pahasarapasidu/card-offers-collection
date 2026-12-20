@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T04:57:03Z",
- "offer_count": 2837,
+ "generated_at": "2026-12-20T17:22:16Z",
+ "offer_count": 2841,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -451,30 +451,6 @@
    "first_seen": ""
   },
   {
-   "id": "sampath-3680",
-   "bank": "Sampath Bank",
-   "merchant": "Aprota Villas",
-   "discount": "25% Discount",
-   "description": "25% Discount on double & triple room bookings on half board & full board basis stays at Aprota Villas, Arugambay for Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Arugambay",
-   "period": "2026-11-06 to 2026-12-20",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "Promotion Period : Valid till 20th December 2026",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit or Debit Card or Sampath Bank American Express Platinum Ultramile Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Offer is non-refundable and Blackout dates will apply. 5. Offer is only valid for half Board & full Board bookings. 6. Cardholder must be present at the duration of booked stay period for the offer to be valid. 7. The offer will not be applicable for reservations made through any other platforms. 8. Reservations will be confirmed subject to availability. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with hotel and any claim by the Cardholder against hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_17611e81cc_9976ecb255_84b886a8df",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-11T14:27:00.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
    "id": "sampath-3492",
    "bank": "Sampath Bank",
    "merchant": "Inidi Leisure",
@@ -634,75 +610,6 @@
    "first_seen": ""
   },
   {
-   "id": "sampath-2743",
-   "bank": "Sampath Bank",
-   "merchant": "Centauria Wild",
-   "discount": "20% Discount",
-   "description": "20% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Centauria Wild, Udawalawa for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Udawalawa",
-   "period": "2026-07-16 to 2026-12-20",
-   "card_types": [
-    "amex",
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Reservations to be made in advance by way of making a call to the hotel reservations. 4. The offer will not be applicable for reservations made through any other platforms. 5. Reservations will be confirmed subject to availability. 6. The special rates are applicable only for base room categories. For higher room categories, relevant supplement(s) will be added and to be fully borne by the Cardholder. 7. Discount will not be applicable on upgrades, extras and supplements. 8. The offer is not valid for corporate events / functions. 9. The offer cannot be combined with any other existing offers. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner hotel and any claim by the Cardholder against the hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. Spending made under above promotion will not qualify for the accumulation of Ultra Rewards loyalty points. 12. The general Terms & Conditions of Sampath Bank and the partner hotel shall apply. 13. In the event of any dispute, the decision of the Bank shall be final. 14. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 15. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_a83a916376_cacd04b73e_7bcc5b0c52",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-07-17T06:03:51.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-2742",
-   "bank": "Sampath Bank",
-   "merchant": "Centauria Lake Resort",
-   "discount": "15% Discount",
-   "description": "15% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Centauria Lake Resort, Embilipitiya for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Embilipitiya",
-   "period": "2026-07-16 to 2026-12-20",
-   "card_types": [
-    "amex",
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Reservations to be made in advance by way of making a call to the hotel reservations. 4. The offer will not be applicable for reservations made through any other platforms. 5. Reservations will be confirmed subject to availability. 6. 50% of the discounted room rate will be debited to the Cardholder at the time of reservation in order to confirm the booking. 7. Discount will not be applicable on upgrades, extras and supplements. 8. The offer is not valid for corporate events / functions. 9. The offer cannot be combined with any other existing offers. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner hotel and any claim by the Cardholder against the hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. Spending made under above promotion will not qualify for the accumulation of Ultra Rewards loyalty points. 12. The general Terms & Conditions of Sampath Bank and the partner hotel shall apply. 13. In the event of any dispute, the decision of the Bank shall be final. 14. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 15. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_96ae155e26_ecde858009_6a6c29e06a",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-07-17T06:02:46.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-2737",
-   "bank": "Sampath Bank",
-   "merchant": "Centauria Hill",
-   "discount": "15% Discount",
-   "description": "15% Discount on double and triple room bookings on bed and breakfast, half board & full board basis stays at Centauria Hill,Rathnapura for Sampath Mastercard, Visa Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers.",
-   "category": "Hotels",
-   "city": "Rathnapura",
-   "period": "2026-07-16 to 2026-12-20",
-   "card_types": [
-    "amex",
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "",
-   "terms": "1. The offer will be valid only for all Sampath Mastercard, Visa Credit Cardholders & Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Reservations to be made in advance by way of making a call to the hotel reservations. 4. Cardholder must be present at the duration of booked stay period for the offer to be valid. 5. The offer will not be applicable for reservations made through any other platforms. 6. Reservations will be confirmed subject to availability. 7. This offer is non-refundable. 8. The special rates are applicable only for base room categories. For higher room categories, relevant supplement(s) will be added and to be fully borne by the Cardholder. 9. Discount will not be applicable on upgrades, extras and supplements. 10. The offer is not valid for corporate events / functions. 11. The offer cannot be combined with any other existing offers. 12. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner hotel and any claim by the Cardholder against the hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 13. Spending made under above promotion will not qualify for the accumulation of Ultra Rewards loyalty points. 14. The general Terms & Conditions of Sampath Bank and the partner hotel shall apply. 15. In the event of any dispute, the decision of the Bank shall be final. 16. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 17. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_5dba0194ea_eea0a88ae1_8ea7ea18e7",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-07-17T06:01:15.000Z",
-   "end_date": "2026-12-20",
-   "first_seen": ""
-  },
-  {
    "id": "sampath-3817",
    "bank": "Sampath Bank",
    "merchant": "SPAR Supermarket",
@@ -766,28 +673,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-11-16T06:05:12.000Z",
    "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3743",
-   "bank": "Sampath Bank",
-   "merchant": "Cargills Food City",
-   "discount": "10% Discount",
-   "description": "10% Discount on the TOTAL BILL at all Cargills Food City outlets for all Sampath Mastercard & Visa Credit Cardholders.",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "2026-11-13 to 2026-12-20",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "· Valid from 11th December to 20th December 2026 · Valid for bills over Rs.5,000/- · Maximum discount amount capped at Rs.2,000/- during the promotional period · Maximum Bill Value Rs.20,000/-",
-   "terms": "1. This offer is valid only for all Sampath Mastercard & Visa Credit Cardholders (Excluding Sampath Corporate Cards) from 11th December to 20th December 2026. 2. In order to enjoy the promotion, the full payment needs to be settled using a Sampath Mastercard or Visa Credit Card (Excluding Sampath Corporate Cards). 3. The discount is applicable only for bills over Rs.5,000 and valid only up to a maximum bill value of Rs.20,000 per cardholder during the promotion period (in the event where the cumulative bill value/s exceeds the eligible maximum bill value during the promotion period, the bank may charge the excess discount value from the cardholder on a subsequent date). 4. Multiple or Split transactions where the cumulative bill value/s exceeds the eligible Maximum Bill value during the promotion period per single customer will not be qualified for the discount. 5. The discount will be extended for goods purchased for personal use, therefore purchases in large quantities for commercial purpose will not be allowed. Maximum Quantities per bill - 05kg/05 items per bill 6. Limitations on the maximum quantities per bill are subject to change pertaining to the rules impose by the government on essentials time to time and the Cargills Retail (Pvt) Ltd also may apply certain boundaries based on the concerns such as high demand/limited stock Ect:. 7. The discount will not be applicable for any packed and bulk rice, tobacco products, alcoholic beverages, utility bill payments and gift voucher purchases. 8. This offer cannot be used in conjunction with any other promotional offers and cannot be exchanged for cash. 9. Spending made under above promotion will not qualify for the accumulation of Ultra Rewards Loyalty points. 10. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Partner and any claim by the Cardholder against the Partner will not relieve the Cardholder from his/ her obligation or repayment to the Bank. 11. The bank reserves the right to modify or change the Terms & Conditions applicable for the offer. 12. In the event of any dispute, the decision of the bank shall be final. 13. General Terms and Conditions of Sampath Bank PLC and Cargills Retail (Pvt) Ltd shall apply.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_c77d1233b5_72160843e2_fdc48be4d1",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-16T06:04:23.000Z",
-   "end_date": "2026-12-20",
    "first_seen": ""
   },
   {
@@ -2841,6 +2726,66 @@
    "first_seen": ""
   },
   {
+   "id": "combank-shop-duty-free-with-more-savings-at-china-duty-free-with-combank-prestige-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Shop duty free with more savings at China Duty Free with ComBank Prestige Credit Cards",
+   "discount": "Up to 12.5% Off",
+   "description": "Shop duty free with more savings at China Duty Free with ComBank Prestige Credit Cards",
+   "category": "Travel",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/CDF-Prestige-Dec-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/prestige-offers/shop-duty-free-with-more-savings-at-china-duty-free-with-combank-prestige-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "combank-timeless-elegance-at-chatham-luxury-watches-with-combank-prestige-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Timeless elegance at Chatham Luxury watches with ComBank Prestige Credit Cards",
+   "discount": "Up to 15% Off",
+   "description": "Timeless elegance at Chatham Luxury watches with ComBank Prestige Credit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Chatham-Luxury-December-prestige-credit-card-offer-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/prestige-offers/timeless-elegance-at-chatham-luxury-watches-with-combank-prestige-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "combank-sail-into-the-sunset-with-sail-lanka-charter-using-combank-prestige-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Sail into the sunset with Sail Lanka Charter using ComBank Prestige Credit Cards",
+   "discount": "Up to 15% Off",
+   "description": "Sail into the sunset with Sail Lanka Charter using ComBank Prestige Credit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Sail-Lanka-Charter-Dec-2026-prestige-card-offers-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/prestige-offers/sail-into-the-sunset-with-sail-lanka-charter-using-combank-prestige-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-20"
+  },
+  {
    "id": "combank-enjoy-unbeatable-discounts-with-combank-cards-when-you-pay-using-the-mintpay-app",
    "bank": "Commercial Bank",
    "merchant": "Enjoy unbeatable discounts with ComBank Cards when you pay using the MintPay App",
@@ -3327,6 +3272,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "combank-relax-recharge-and-unwind-at-sheraton-kosgoda-with-combank-credit-and-debit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Relax, recharge and unwind at Sheraton Kosgoda with ComBank Credit and Debit Cards",
+   "discount": "Up to 25% Off",
+   "description": "Relax, recharge and unwind at Sheraton Kosgoda with ComBank Credit and Debit Cards",
+   "category": "Hotels",
+   "city": "",
+   "period": "Booking valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Sheraton-Kosgoda-Turtle-Beach-Resort-December-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/leisure/relax-recharge-and-unwind-at-sheraton-kosgoda-with-combank-credit-and-debit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-20"
   },
   {
    "id": "combank-enjoy-your-stay-at-aarunya-nature-resort-with-combank-mastercards",
@@ -4415,6 +4381,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "combank-enjoy-15-cashback-on-your-weekend-spending-with-combank-unionpay-asia-prestige-platinum-and-diamond-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy 15% Cashback on your weekend spending with ComBank UnionPay Asia Prestige Platinum and Diamond Credit Cards",
+   "discount": "Up to 15% Off",
+   "description": "Enjoy 15% Cashback on your weekend spending with ComBank UnionPay Asia Prestige Platinum and Diamond Credit Cards",
+   "category": "Premium",
+   "city": "",
+   "period": "Offer valid on 19th and 20th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/UnionPay-Card_card-offers-Christmas2-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/premium-card-offers/enjoy-15-cashback-on-your-weekend-spending-with-combank-unionpay-asia-prestige-platinum-and-diamond-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-20"
   },
   {
    "id": "combank-enjoy-the-art-of-dining-at-hilton-colombo-with-combank-premium-credit-cards",
@@ -33352,7 +33338,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/4144/New-Project-(3).jpg",
+   "image_url": "https://assets.nationstrust.com/4315/New-Project-(3).jpg",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-39",
    "updated_at": "",
    "end_date": "2026-12-30",
@@ -33942,11 +33928,11 @@
    "description": "20% Savings at Arienti",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 11, 12, 22, 23, 30 & 31 December 2026",
+   "period": "Valid on 22, 23, 30 & 31 December 2026",
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/4204/New-Project-(84).jpg",
+   "image_url": "https://assets.nationstrust.com/4312/New-Project-(84).jpg",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-52",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -34684,7 +34670,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3396/New-Project-(46).jpg",
+   "image_url": "https://assets.nationstrust.com/4317/80-club.png",
    "source_url": "https://www.nationstrust.com/promotions/10-savings-3",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -35627,6 +35613,24 @@
    "first_seen": ""
   },
   {
+   "id": "ntb-special-savings-11",
+   "bank": "Nations Trust",
+   "merchant": "Elephant Reach Hotel",
+   "discount": "Special savings",
+   "description": "Special savings at Elephant Reach Hotel",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid till 25 February 2027",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4398/Elephant-Rachnew-one-1.jpg",
+   "source_url": "https://www.nationstrust.com/promotions/special-savings-11",
+   "updated_at": "",
+   "end_date": "2027-02-25",
+   "first_seen": "2026-12-20"
+  },
+  {
    "id": "ntb-30-off-with-mastercard-credit-cards-10-1",
    "bank": "Nations Trust",
    "merchant": "Araliya Green Hills Hotel, Nuwara Eliya",
@@ -36545,6 +36549,24 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "ntb-20-savings-69",
+   "bank": "Nations Trust",
+   "merchant": "PickMe",
+   "discount": "20% savings",
+   "description": "20% savings at PickMe",
+   "category": "Online",
+   "city": "",
+   "period": "Valid till 31 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4342/PickMe.png",
+   "source_url": "https://www.nationstrust.com/promotions/20-savings-69",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-20"
+  },
+  {
    "id": "ntb-20-off-with-mastercard-credit-cards-52-1",
    "bank": "Nations Trust",
    "merchant": "Sleep Makers by Valentino",
@@ -37101,6 +37123,24 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "ntb-up-to-10-savings-1",
+   "bank": "Nations Trust",
+   "merchant": "Damro",
+   "discount": "Up to 10% savings",
+   "description": "Up to 10% savings at Damro",
+   "category": "Electronics & Furniture",
+   "city": "",
+   "period": "Valid till 31 December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.nationstrust.com/4306/Damro.png",
+   "source_url": "https://www.nationstrust.com/promotions/up-to-10-savings-1",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-20"
   },
   {
    "id": "ntb-5-off-with-mastercard-credit-cards-1-1",
@@ -38133,6 +38173,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "boc-pizza-hut",
+   "bank": "BOC",
+   "merchant": "Pizza Hut",
+   "discount": "BUY 1 GET 1 FREE*",
+   "description": "Buy 1 Large Pan/Thin Crust Pizza & Get 1 Pizza Free (Same or Lesser Range) for BOC Credit Cardholders",
+   "category": "Dining",
+   "city": "",
+   "period": "Until 20 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9859/media-261218092832.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/dining/pizza-hut/product",
+   "updated_at": "",
+   "end_date": "2026-12-20",
+   "first_seen": "2026-12-20"
   },
   {
    "id": "boc-mama-roma-cafe-restaurant",
