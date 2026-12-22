@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T21:06:24Z",
- "offer_count": 2616,
+ "generated_at": "2026-12-22T06:44:31Z",
+ "offer_count": 2618,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -7532,24 +7532,44 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "hnb-61",
+   "id": "hnb-2431",
    "bank": "HNB",
-   "merchant": "Maharaja Palace",
-   "discount": "20% off",
-   "description": "20% off on Dine-In, Delivery and Take-Away Orders at Maharaja Palace Restaurant",
+   "merchant": "Taco Bell",
+   "discount": "50% off",
+   "description": "50% off on total bill above LKR 4,000 @ Taco Bell",
    "category": "Dining",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid On 2026-12-23",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/maharaja-palace-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=61",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/taco-bell-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2431",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4391",
+   "bank": "HNB",
+   "merchant": "Dindigul Thalappakatti",
+   "discount": "20% off",
+   "description": "20% off on dine-in & take-away at Dindigul Thalappakatti Restaurants",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid From 2026-11-15 to 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Dindigul%20Thalappakatti/DindigulThalappakatti.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4391",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-01"
+   "first_seen": ""
   },
   {
    "id": "hnb-854",
@@ -7570,6 +7590,126 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-60",
+   "bank": "HNB",
+   "merchant": "THE MANGO TREE",
+   "discount": "20% Off",
+   "description": "20% Off ON FOOD FOR DINE-IN & TAKE-AWAY AT THE MANGO TREE",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/THE%20MANGO%20TREE/THEMANGOTREE.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=60",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-61",
+   "bank": "HNB",
+   "merchant": "Maharaja Palace",
+   "discount": "20% off",
+   "description": "20% off on Dine-In, Delivery and Take-Away Orders at Maharaja Palace Restaurant",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/maharaja-palace-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=61",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-51",
+   "bank": "HNB",
+   "merchant": "ISSO Restaurant",
+   "discount": "20% off",
+   "description": "20% off on dine-in at ISSO Restaurant",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/isso-restaurant-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=51",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-1280",
+   "bank": "HNB",
+   "merchant": "PappaRich",
+   "discount": "20% off",
+   "description": "20% off on food and beverages at PappaRich",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/PappaRich/PappaRich.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1280",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4225",
+   "bank": "HNB",
+   "merchant": "Burley's Restaurant",
+   "discount": "15% off",
+   "description": "15% off on total bill at Burley's Restaurant",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid On 2026-11-27 & 2026-11-28, 2026-12-30 & 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Burley%27s%20Restaurant/Burley%27sRestaurant.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4225",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "hnb-4226",
+   "bank": "HNB",
+   "merchant": "Burley's Restaurant",
+   "discount": "10% off",
+   "description": "10% off on total bill at Burley's Restaurant",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid On 2026-11-27 & 2026-11-28, 2026-12-30 & 2026-12-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Burley%27s%20Restaurant/Burley%27sRestaurant.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4226",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
   },
   {
    "id": "hnb-3856",
@@ -7852,46 +7992,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-4225",
-   "bank": "HNB",
-   "merchant": "Burley's Restaurant",
-   "discount": "15% off",
-   "description": "15% off on total bill at Burley's Restaurant",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid On 2026-11-27 & 2026-11-28, 2026-12-30 & 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Burley%27s%20Restaurant/Burley%27sRestaurant.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4225",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4226",
-   "bank": "HNB",
-   "merchant": "Burley's Restaurant",
-   "discount": "10% off",
-   "description": "10% off on total bill at Burley's Restaurant",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid On 2026-11-27 & 2026-11-28, 2026-12-30 & 2026-12-31",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Burley%27s%20Restaurant/Burley%27sRestaurant.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4226",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4574",
    "bank": "HNB",
    "merchant": "Artisan Diletto",
@@ -7911,26 +8011,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4391",
-   "bank": "HNB",
-   "merchant": "Dindigul Thalappakatti",
-   "discount": "20% off",
-   "description": "20% off on dine-in & take-away at Dindigul Thalappakatti Restaurants",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid From 2026-11-15 to 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Dindigul%20Thalappakatti/DindigulThalappakatti.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4391",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
   },
   {
    "id": "hnb-4409",
@@ -8380,66 +8460,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-60",
-   "bank": "HNB",
-   "merchant": "THE MANGO TREE",
-   "discount": "20% Off",
-   "description": "20% Off ON FOOD FOR DINE-IN & TAKE-AWAY AT THE MANGO TREE",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid Until 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/THE%20MANGO%20TREE/THEMANGOTREE.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=60",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-1280",
-   "bank": "HNB",
-   "merchant": "PappaRich",
-   "discount": "20% off",
-   "description": "20% off on food and beverages at PappaRich",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid Until 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/PappaRich/PappaRich.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1280",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-51",
-   "bank": "HNB",
-   "merchant": "ISSO Restaurant",
-   "discount": "20% off",
-   "description": "20% off on dine-in at ISSO Restaurant",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid Until 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/isso-restaurant-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=51",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "hnb-1367",
    "bank": "HNB",
    "merchant": "Solo Bowl",
@@ -8580,26 +8600,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4302",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "hnb-2431",
-   "bank": "HNB",
-   "merchant": "Taco Bell",
-   "discount": "50% off",
-   "description": "50% off on total bill above LKR 4,000 @ Taco Bell",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid On 2026-12-23",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/taco-bell-new-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2431",
-   "updated_at": "",
-   "end_date": "2026-12-23",
    "first_seen": "2026-12-17"
   },
   {
@@ -14088,6 +14088,26 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "hnb-4942",
+   "bank": "HNB",
+   "merchant": "HNB Credit Cards New",
+   "discount": "0%",
+   "description": "Up to 12 Months 0% Installments at Wanigarathna Trade Centre",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4942",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "hnb-4416",
    "bank": "HNB",
    "merchant": "Lassana.com",
@@ -18044,6 +18064,428 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "hnb-4482",
+   "bank": "HNB",
+   "merchant": "Thilakma",
+   "discount": "25% off",
+   "description": "25% off at Thilakma",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-23",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4482",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4483",
+   "bank": "HNB",
+   "merchant": "Thilakma",
+   "discount": "10% off",
+   "description": "10% off at Thilakma",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4483",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "hnb-4880",
+   "bank": "HNB",
+   "merchant": "Sriyani Dress Point",
+   "discount": "20% off",
+   "description": "20% off at Sriyani Dress Point",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Sriyani%20Dress%20Point/SriyaniDressPoint.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4880",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4881",
+   "bank": "HNB",
+   "merchant": "Avirate",
+   "discount": "25% off",
+   "description": "25% off at Avirate",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/avirate-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4881",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4870",
+   "bank": "HNB",
+   "merchant": "Kadapatha Clothing",
+   "discount": "20% off",
+   "description": "20% off at Kadapatha",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Kadapatha%20Clothing/KadapathaClothing.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4870",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4742",
+   "bank": "HNB",
+   "merchant": "Rich Look",
+   "discount": "20% off",
+   "description": "20% off at Rich Look",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-25",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Rich%20Look/RichLook.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4742",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4743",
+   "bank": "HNB",
+   "merchant": "Rich Look",
+   "discount": "10% off",
+   "description": "10% off at Rich Look",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-25",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Rich%20Look/RichLook.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4743",
+   "updated_at": "",
+   "end_date": "2026-12-25",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "hnb-4868",
+   "bank": "HNB",
+   "merchant": "New Manel Fashion",
+   "discount": "25% off",
+   "description": "25% off at New Manel Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/New%20Manel%20Fashion/NewManelFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4868",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4869",
+   "bank": "HNB",
+   "merchant": "New Manel Fashion",
+   "discount": "10% off",
+   "description": "10% off at New Manel Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/New%20Manel%20Fashion/NewManelFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4869",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4399",
+   "bank": "HNB",
+   "merchant": "Tavy Elegance",
+   "discount": "Up to 31% off",
+   "description": "Up to 31% off on Selected items at Tavy Elegance",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid From 2026-11-13 to 2027-01-10",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tavy%20Elegance%20/TavyElegance.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4399",
+   "updated_at": "",
+   "end_date": "2027-01-10",
+   "first_seen": ""
+  },
+  {
+   "id": "hnb-4400",
+   "bank": "HNB",
+   "merchant": "Tavy Elegance",
+   "discount": "Up to 21% off",
+   "description": "Up to 21% off on Selected items at Tavy Elegance",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid From 2026-11-13 to 2027-01-10",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Tavy%20Elegance%20/TavyElegance.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4400",
+   "updated_at": "",
+   "end_date": "2027-01-10",
+   "first_seen": ""
+  },
+  {
+   "id": "hnb-4923",
+   "bank": "HNB",
+   "merchant": "Prasad Textiles",
+   "discount": "10% off",
+   "description": "10% off on selected items at Prasad Textile",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-23",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Textiles/PrasadTextiles.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4923",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4922",
+   "bank": "HNB",
+   "merchant": "Prasad Fashion Square",
+   "discount": "10% off",
+   "description": "10% off on selected items at Prasad Fashion Square",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-23",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Fashion%20Square/PrasadFashionSquare.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4922",
+   "updated_at": "",
+   "end_date": "2026-12-23",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "hnb-4871",
+   "bank": "HNB",
+   "merchant": "Hameedia",
+   "discount": "15% off",
+   "description": "15% off at Hameedia | Envoy Mansion | Signature | H - Sports",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/hameedia-envoy-mansion-logo-new.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4871",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4630",
+   "bank": "HNB",
+   "merchant": "Mags - Ja Ela outlet",
+   "discount": "25% off",
+   "description": "25% off at Mags",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-27",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Mags%20-%20Ja%20Ela%20outlet/Mags-JaElaoutlet.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4630",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "hnb-4878",
+   "bank": "HNB",
+   "merchant": "Helanka",
+   "discount": "20% off",
+   "description": "20% off at Helanka (selected outlets)",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/helanka.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4878",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4879",
+   "bank": "HNB",
+   "merchant": "Helanka",
+   "discount": "10% off",
+   "description": "10% off at Helanka (selected outlets)",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/helanka.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4879",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4890",
+   "bank": "HNB",
+   "merchant": "TonyPelle",
+   "discount": "25% off",
+   "description": "25% off at TonyPelle",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-26 & 2026-12-27",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4890",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4891",
+   "bank": "HNB",
+   "merchant": "TonyPelle",
+   "discount": "10% off",
+   "description": "10% off at TonyPelle",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-26 & 2026-12-27",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4891",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4876",
+   "bank": "HNB",
+   "merchant": "Super Fashion",
+   "discount": "25% off",
+   "description": "25% off at Super Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Super%20Fashion/SuperFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4876",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "hnb-4877",
+   "bank": "HNB",
+   "merchant": "Super Fashion",
+   "discount": "10% off",
+   "description": "10% off at Super Fashion",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid on 2026-12-23 & 2026-12-24",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Super%20Fashion/SuperFashion.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4877",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "hnb-4649",
    "bank": "HNB",
    "merchant": "la perfumerie lk",
@@ -18122,46 +18564,6 @@
    "updated_at": "",
    "end_date": "2026-12-22",
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4482",
-   "bank": "HNB",
-   "merchant": "Thilakma",
-   "discount": "25% off",
-   "description": "25% off at Thilakma",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-23",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4482",
-   "updated_at": "",
-   "end_date": "2026-12-23",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "hnb-4483",
-   "bank": "HNB",
-   "merchant": "Thilakma",
-   "discount": "10% off",
-   "description": "10% off at Thilakma",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-31",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Thilakma/Thilakma.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4483",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-11-20"
   },
   {
    "id": "hnb-4854",
@@ -18364,246 +18766,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "hnb-4876",
-   "bank": "HNB",
-   "merchant": "Super Fashion",
-   "discount": "25% off",
-   "description": "25% off at Super Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Super%20Fashion/SuperFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4876",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4877",
-   "bank": "HNB",
-   "merchant": "Super Fashion",
-   "discount": "10% off",
-   "description": "10% off at Super Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Super%20Fashion/SuperFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4877",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4868",
-   "bank": "HNB",
-   "merchant": "New Manel Fashion",
-   "discount": "25% off",
-   "description": "25% off at New Manel Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/New%20Manel%20Fashion/NewManelFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4868",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4869",
-   "bank": "HNB",
-   "merchant": "New Manel Fashion",
-   "discount": "10% off",
-   "description": "10% off at New Manel Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/New%20Manel%20Fashion/NewManelFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4869",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4870",
-   "bank": "HNB",
-   "merchant": "Kadapatha Clothing",
-   "discount": "20% off",
-   "description": "20% off at Kadapatha",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Kadapatha%20Clothing/KadapathaClothing.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4870",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4878",
-   "bank": "HNB",
-   "merchant": "Helanka",
-   "discount": "20% off",
-   "description": "20% off at Helanka (selected outlets)",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-31",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/helanka.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4878",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4879",
-   "bank": "HNB",
-   "merchant": "Helanka",
-   "discount": "10% off",
-   "description": "10% off at Helanka (selected outlets)",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-31",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/helanka.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4879",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4871",
-   "bank": "HNB",
-   "merchant": "Hameedia",
-   "discount": "15% off",
-   "description": "15% off at Hameedia | Envoy Mansion | Signature | H - Sports",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/hameedia-envoy-mansion-logo-new.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4871",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4880",
-   "bank": "HNB",
-   "merchant": "Sriyani Dress Point",
-   "discount": "20% off",
-   "description": "20% off at Sriyani Dress Point",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sriyani%20Dress%20Point/SriyaniDressPoint.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4880",
-   "updated_at": "",
-   "end_date": "2026-12-23",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4881",
-   "bank": "HNB",
-   "merchant": "Avirate",
-   "discount": "25% off",
-   "description": "25% off at Avirate",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-23 & 2026-12-24",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/avirate-logo-new.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4881",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4890",
-   "bank": "HNB",
-   "merchant": "TonyPelle",
-   "discount": "25% off",
-   "description": "25% off at TonyPelle",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-26 & 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4890",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4891",
-   "bank": "HNB",
-   "merchant": "TonyPelle",
-   "discount": "10% off",
-   "description": "10% off at TonyPelle",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-26 & 2026-12-27",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4891",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "hnb-4495",
    "bank": "HNB",
    "merchant": "Selyn",
@@ -18686,46 +18848,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-4742",
-   "bank": "HNB",
-   "merchant": "Rich Look",
-   "discount": "20% off",
-   "description": "20% off at Rich Look",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-25",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Rich%20Look/RichLook.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4742",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4743",
-   "bank": "HNB",
-   "merchant": "Rich Look",
-   "discount": "10% off",
-   "description": "10% off at Rich Look",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-25",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Rich%20Look/RichLook.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4743",
-   "updated_at": "",
-   "end_date": "2026-12-25",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "hnb-4597",
    "bank": "HNB",
    "merchant": "Jia Moda",
@@ -18766,26 +18888,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4630",
-   "bank": "HNB",
-   "merchant": "Mags - Ja Ela outlet",
-   "discount": "25% off",
-   "description": "25% off at Mags",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Mags%20-%20Ja%20Ela%20outlet/Mags-JaElaoutlet.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4630",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-11-30"
   },
   {
    "id": "hnb-4497",
@@ -18888,46 +18990,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4399",
-   "bank": "HNB",
-   "merchant": "Tavy Elegance",
-   "discount": "Up to 31% off",
-   "description": "Up to 31% off on Selected items at Tavy Elegance",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-11-13 to 2027-01-10",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tavy%20Elegance%20/TavyElegance.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4399",
-   "updated_at": "",
-   "end_date": "2027-01-10",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4400",
-   "bank": "HNB",
-   "merchant": "Tavy Elegance",
-   "discount": "Up to 21% off",
-   "description": "Up to 21% off on Selected items at Tavy Elegance",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-11-13 to 2027-01-10",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tavy%20Elegance%20/TavyElegance.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4400",
-   "updated_at": "",
-   "end_date": "2027-01-10",
-   "first_seen": ""
   },
   {
    "id": "hnb-4427",
@@ -20258,48 +20320,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4922",
-   "bank": "HNB",
-   "merchant": "Prasad Fashion Square",
-   "discount": "10% off",
-   "description": "10% off on selected items at Prasad Fashion Square",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-23",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Fashion%20Square/PrasadFashionSquare.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4922",
-   "updated_at": "",
-   "end_date": "2026-12-23",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "hnb-4923",
-   "bank": "HNB",
-   "merchant": "Prasad Textiles",
-   "discount": "10% off",
-   "description": "10% off on selected items at Prasad Textile",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-23",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Prasad%20Textiles/PrasadTextiles.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4923",
-   "updated_at": "",
-   "end_date": "2026-12-23",
-   "first_seen": "2026-12-17"
   },
   {
    "id": "hnb-3640",
@@ -36978,6 +36998,26 @@
    "updated_at": "",
    "end_date": "2027-06-30",
    "first_seen": ""
+  },
+  {
+   "id": "ndb-10633",
+   "bank": "NDB",
+   "merchant": "Special IPP Promotions",
+   "discount": "0%",
+   "description": "Up to 36-month 0% installment plans on any purchase, anywhere.",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "23rd - 26th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/484fa547-8b6d-45db-a61f-db2041a903ec-anything-anywhere-december-artwork.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10633",
+   "updated_at": "",
+   "end_date": "2026-12-26",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "ndb-28",
