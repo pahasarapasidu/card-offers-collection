@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T19:24:51Z",
- "offer_count": 2550,
+ "generated_at": "2026-12-23T05:59:58Z",
+ "offer_count": 2556,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -2693,6 +2693,24 @@
    "first_seen": "2026-12-20"
   },
   {
+   "id": "combank-better-watch-out-at-kcc-you-might-just-buy-it-all-with-combank-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Better Watch Out at KCC - You Might Just Buy It All with ComBank Cards!",
+   "discount": "Up to 60% Off",
+   "description": "Better Watch Out at KCC - You Might Just Buy It All with ComBank Cards!",
+   "category": "Seasonal",
+   "city": "",
+   "period": "Offer valid till 31st December 2026",
+   "card_types": [],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/DECEMBER-SEASONAL-CAMPAIGN-2026-KCC-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/seasonal-offers/better-watch-out-at-kcc-you-might-just-buy-it-all-with-combank-cards",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "combank-enjoy-unbeatable-discounts-with-combank-cards-when-you-pay-using-the-mintpay-app",
    "bank": "Commercial Bank",
    "merchant": "Enjoy unbeatable discounts with ComBank Cards when you pay using the MintPay App",
@@ -3646,6 +3664,26 @@
    "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-fresh-deals-at-spar-supermarket-with-combank-credit-cards",
    "updated_at": "",
    "end_date": "2026-12-29",
+   "first_seen": ""
+  },
+  {
+   "id": "combank-enjoy-the-best-supermarket-deals-at-laugfs-super-with-combank-credit-cards",
+   "bank": "Commercial Bank",
+   "merchant": "Enjoy the best supermarket deals at Laugfs Super with ComBank Credit Cards",
+   "discount": "Up to 20% Off",
+   "description": "Enjoy the best supermarket deals at Laugfs Super with ComBank Credit Cards",
+   "category": "Supermarkets",
+   "city": "",
+   "period": "Offer valid on 23rd December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Laugfs-Total-credit-card-offer-thumb.jpg",
+   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-deals-at-laugfs-super-with-combank-credit-cards",
+   "updated_at": "",
+   "end_date": "2026-12-23",
    "first_seen": ""
   },
   {
@@ -32717,7 +32755,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3281/Sheraton-Colombo-Hotel-%E2%80%93-Colombo-Kitchen.png",
+   "image_url": "https://assets.nationstrust.com/4406/Sheraton-Colombo-Hotel-%E2%80%93-Colombo-Kitchen.png",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-16",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -32861,7 +32899,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.nationstrust.com/3280/Sheraton-Colombo-Hotel-%E2%80%93-Colombo-Kitchen.png",
+   "image_url": "https://assets.nationstrust.com/4405/Sheraton-Colombo-Hotel-%E2%80%93-Colombo-Kitchen.png",
    "source_url": "https://www.nationstrust.com/promotions/20-savings-9",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -33727,24 +33765,6 @@
    "terms": "",
    "image_url": "https://assets.nationstrust.com/4186/New-Project.jpg",
    "source_url": "https://www.nationstrust.com/promotions/25-savings-4",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "ntb-20-savings-64",
-   "bank": "Nations Trust",
-   "merchant": "Pickme Food",
-   "discount": "20% Savings",
-   "description": "20% Savings at Pickme Food",
-   "category": "Online",
-   "city": "",
-   "period": "Valid every Thursday till 31 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4267/New-Project-(3).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-64",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-07"
@@ -34815,13 +34835,13 @@
    "first_seen": ""
   },
   {
-   "id": "boc-anantaya-resort-spa-1",
+   "id": "boc-anantaya-resort-spa",
    "bank": "BOC",
    "merchant": "Anantaya Resort & Spa",
-   "discount": "UP TP 40% OFF*",
+   "discount": "UP TO 40% OFF*",
    "description": "Reservations : 011 724 7325 Up to 40% off for BOC Credit & Debit Cardholders",
    "category": "Hotels",
-   "city": "Pasikudah, Sri Lanka",
+   "city": "Chilaw, Sri Lanka",
    "period": "Until 31 Dec 2026",
    "card_types": [
     "credit",
@@ -34829,11 +34849,11 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7924/media-250910120031.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa-1/product",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7922/media-250910115730.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/anantaya-resort-spa/product",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
+   "first_seen": "2026-12-23"
   },
   {
    "id": "boc-sennya-resort",
@@ -34920,27 +34940,6 @@
    "first_seen": ""
   },
   {
-   "id": "boc-uppuveli-beach-by-dsk",
-   "bank": "BOC",
-   "merchant": "Uppuveli Beach By DSK",
-   "discount": "20% OFF*",
-   "description": "Reservations : 077 714 0488 / 074 411 0823 20% off on full board basis for BOC Credit & Debit Cardholders",
-   "category": "Hotels",
-   "city": "Trincomalee, Sri Lanka",
-   "period": "Until 31 Mar 2027",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6832/media-240920083834.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/uppuveli-beach-by-dsk/product",
-   "updated_at": "",
-   "end_date": "2027-03-31",
-   "first_seen": ""
-  },
-  {
    "id": "boc-era-beach-thalpe",
    "bank": "BOC",
    "merchant": "Era Beach Thalpe",
@@ -34962,6 +34961,27 @@
    "first_seen": ""
   },
   {
+   "id": "boc-uppuveli-beach-by-dsk",
+   "bank": "BOC",
+   "merchant": "Uppuveli Beach By DSK",
+   "discount": "20% OFF*",
+   "description": "Reservations : 077 714 0488 / 074 411 0823 20% off on full board basis for BOC Credit & Debit Cardholders",
+   "category": "Hotels",
+   "city": "Trincomalee, Sri Lanka",
+   "period": "Until 31 Mar 2027",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/6832/media-240920083834.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/uppuveli-beach-by-dsk/product",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": ""
+  },
+  {
    "id": "boc-joes-resort-unawatuna",
    "bank": "BOC",
    "merchant": "Joe’s Resort Unawatuna",
@@ -34978,27 +34998,6 @@
    "terms": "",
    "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/5144/media-230615100309.JPG",
    "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/joes-resort-unawatuna/product",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "boc-lotus-estate-colombo",
-   "bank": "BOC",
-   "merchant": "Lotus Estate Colombo",
-   "discount": "20% OFF*",
-   "description": "Reservations : 011 258 1132 | 077 959 4545 20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
-   "category": "Hotels",
-   "city": "Hokandara, Sri Lanka",
-   "period": "Until 31 Dec 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7144/media-241230113143.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lotus-estate-colombo/product",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -35025,6 +35024,27 @@
    "first_seen": ""
   },
   {
+   "id": "boc-lotus-estate-colombo",
+   "bank": "BOC",
+   "merchant": "Lotus Estate Colombo",
+   "discount": "20% OFF*",
+   "description": "Reservations : 011 258 1132 | 077 959 4545 20% off on full board, half board and bed & breakfast basis for BOC Credit & Debit Cardholders",
+   "category": "Hotels",
+   "city": "Hokandara, Sri Lanka",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/7144/media-241230113143.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/lotus-estate-colombo/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
    "id": "boc-andriyala-haputale",
    "bank": "BOC",
    "merchant": "Andriyala, Haputale",
@@ -35044,6 +35064,48 @@
    "updated_at": "",
    "end_date": "2027-03-31",
    "first_seen": ""
+  },
+  {
+   "id": "boc-arika-villa",
+   "bank": "BOC",
+   "merchant": "Arika Villa",
+   "discount": "15% OFF*",
+   "description": "Inquiries: 077 125 6694 15% off for BOC Credit & Debit Cardholders",
+   "category": "Hotels",
+   "city": "Dambulla, Sri Lanka",
+   "period": "Until 30 Apr 2027",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9883/media-261221113834.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/arika-villa/product",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "boc-windy-hills-glamping",
+   "bank": "BOC",
+   "merchant": "Windy Hills Glamping",
+   "discount": "15% OFF*",
+   "description": "Inquiries: 076 205 7050 15% off for BOC Credit & Debit Cardholders",
+   "category": "Hotels",
+   "city": "Belihuloya, Sri Lanka",
+   "period": "Until 31 Mar 2027",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9885/media-261221114651.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/travel-and-leisure/windy-hills-glamping/product",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "boc-gr-plaza",
@@ -35229,6 +35291,68 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "boc-daraz-rush-hour",
+   "bank": "BOC",
+   "merchant": "Daraz - Rush Hour",
+   "discount": "EXTRA 15% OFF*",
+   "description": "Extra 15% discount sitewide for BOC Credit Cardholders From 25th (8PM) to 26th (2AM) December 2026",
+   "category": "Online",
+   "city": "",
+   "period": "Until 26 Dec 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9353/media-261008105827.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/online/daraz-rush-hour/product",
+   "updated_at": "",
+   "end_date": "2026-12-26",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "boc-neranjana-secret",
+   "bank": "BOC",
+   "merchant": "Neranjana Secret",
+   "discount": "15% OFF*",
+   "description": "15% off for BOC Credit & Debit Cardholders",
+   "category": "Online",
+   "city": "",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9857/media-261216030256.jpg",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/online/neranjana-secret/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "boc-daraz",
+   "bank": "BOC",
+   "merchant": "Daraz",
+   "discount": "EXTRA 10% OFF*",
+   "description": "Extra 10% discount sitewide for BOC Credit & Debit Cardholders From 25th (8PM) to 31st December 2026",
+   "category": "Online",
+   "city": "",
+   "period": "Until 31 Dec 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4557/media-230429090515.JPG",
+   "source_url": "https://www.boc.lk/personal-banking/card-offers/online/daraz/product",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "boc-crazy-jets",
