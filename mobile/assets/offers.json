@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T19:03:41Z",
- "offer_count": 2510,
+ "generated_at": "2026-12-24T06:04:02Z",
+ "offer_count": 2514,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -37981,6 +37981,27 @@
    "first_seen": ""
   },
   {
+   "id": "ndb-116",
+   "bank": "NDB",
+   "merchant": "Envoy Mansion",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "26th & 27th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/97e50526-b441-4fff-8f86-696a2ce858cb_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/116",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "ndb-118",
    "bank": "NDB",
    "merchant": "Prasad Textile",
@@ -38323,6 +38344,27 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "ndb-117",
+   "bank": "NDB",
+   "merchant": "Hameedia",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "26th & 27th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/9d469c17-59ea-4a17-ba0b-591e996594a2_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/117",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "ndb-313",
    "bank": "NDB",
    "merchant": "JADE Restaurant",
@@ -38465,6 +38507,27 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "ndb-122",
+   "bank": "NDB",
+   "merchant": "Signature",
+   "discount": "15% Savings",
+   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
+   "category": "Other",
+   "city": "",
+   "period": "26th & 27th December 2026",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5f9eae87-1ea0-4f53-90ba-0d5ec39120e7_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/122",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "ndb-10639",
@@ -45254,7 +45317,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/26cd34a1-0402-41bb-aa58-364f6812b5ee/Absolute.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/73d00a77-a338-457f-b304-e2bec0e44efc/Absolute.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-absolutebasics-lk",
    "updated_at": "",
    "end_date": "2026-12-24",
@@ -45294,7 +45357,7 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7d6d4695-8478-4343-81cb-f59f83ba3aed/Street82logo.jpg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/bcccec5f-6b0d-42b0-8937-ad430f37c41f/Street82.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/street-82",
    "updated_at": "",
    "end_date": "2026-12-24",
@@ -45619,107 +45682,104 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-sting-clothing",
+   "id": "dfcc-crocodile",
    "bank": "DFCC",
-   "merchant": "Sting",
-   "discount": "20%",
-   "description": "20% Savings at Sting. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Crocodile showrooms and www.crocodilesrilanka.com",
+   "discount": "25%",
+   "description": "25% Savings at Crocodile showrooms and www.crocodilesrilanka.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "16th, 17th and 23rd, 24th December 2026",
+   "period": "23rd & 24th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2911bdeb-acfd-49d8-901f-c7862d25eed4/Stingclothing.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sting-clothing",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8173c983-e4f4-4273-aa33-9c0659e32f33/Crocodile.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crocodile",
    "updated_at": "",
    "end_date": "2026-12-24",
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-nirmani-dress-point",
+   "id": "dfcc-emerald",
    "bank": "DFCC",
-   "merchant": "Nirmani Dress Point for bills above Rs. 5, 000/-",
-   "discount": "20%",
-   "description": "20% Savings at Nirmani Dress Point for bills above Rs. 5, 000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Emerald showrooms and www.emerald.lk",
+   "discount": "25%",
+   "description": "25% Savings at Emerald showrooms and www.emerald.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "18th & 31st December 2026",
+   "period": "23rd & 24th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/15e40676-d56c-484b-a6a2-7e525adce711/NirmaniDresspoint.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/nirmani-dress-point",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d171beda-9134-48fc-8745-2f044f95b87e/emeraldloo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/emerald",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2026-12-24",
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-spring-and-summer-2493",
+   "id": "dfcc-shirtworks",
    "bank": "DFCC",
-   "merchant": "Spring & Summer",
-   "discount": "10%",
-   "description": "10% Savings on Total bill at Spring & Summer. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Shirtworks",
+   "discount": "25%",
+   "description": "25% Savings at Shirtworks. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
+   "period": "23rd & 24th December 2026",
    "card_types": [
-    "credit",
-    "visa"
+    "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/da1565b9-b0c8-48d5-801f-785924ff051f/SpringandSummer.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/spring-and-summer-2493",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d1641aa4-446a-4728-8ddd-90c57401dffe/Swxlogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/shirtworks",
    "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-fusion-forteen",
+   "id": "dfcc-absolute",
    "bank": "DFCC",
-   "merchant": "Fusion Forteen",
-   "discount": "15%",
-   "description": "15% Savings for bills above Rs. 15,000/- at Fusion Forteen. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1ff3ae16-b628-43e9-a395-7ccbb0a873b7/Fusionfourteen.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/fusion-forteen",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-stripes-and-checks-3",
-   "bank": "DFCC",
-   "merchant": "Strips & Checks",
+   "merchant": "ABSOLUTE Basics - OGF & Thimbirigasyaya outlets",
    "discount": "20%",
-   "description": "20% Savings on the total bill for a maximum discount of Rs. 5,000/- at Strips & Checks. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "description": "20% Savings at ABSOLUTE Basics - OGF & Thimbirigasyaya outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
+   "period": "24th December 2026",
    "card_types": [
-    "credit",
-    "visa"
+    "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8ed4a5b9-9551-4460-8147-3bebdd992681/StripesandChecks.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/stripes-and-checks-3",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/73d00a77-a338-457f-b304-e2bec0e44efc/Absolute.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/absolute",
    "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-ama-dresspoint",
+   "bank": "DFCC",
+   "merchant": "AMA DressPoint",
+   "discount": "10%",
+   "description": "10% Savings at AMA DressPoint. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "23rd & 24th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ed9c277d-e82f-400d-b5a9-3272d4002652/AmaDressPoint.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ama-dresspoint",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-12"
   },
   {
    "id": "dfcc-celcius-luxury-bedding-3",
@@ -45743,6 +45803,87 @@
    "first_seen": "2026-12-12"
   },
   {
+   "id": "dfcc-tiesh-jewellery-credit",
+   "bank": "DFCC",
+   "merchant": "Tiesh",
+   "discount": "Up to 40%",
+   "description": "Up to 40% Savings and 12 & 24 Months 0% Easy Payment Plans at Tiesh. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "21st to 27th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0792dd2d-07f5-4d4c-975a-8ac29f80ecad/Tiesh-Web-Banners_760-X-6001.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tiesh-jewellery-credit",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "dfcc-fusion-forteen",
+   "bank": "DFCC",
+   "merchant": "Fusion Forteen",
+   "discount": "15%",
+   "description": "15% Savings for bills above Rs. 15,000/- at Fusion Forteen. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1ff3ae16-b628-43e9-a395-7ccbb0a873b7/Fusionfourteen.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/fusion-forteen",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-nirmani-dress-point",
+   "bank": "DFCC",
+   "merchant": "Nirmani Dress Point for bills above Rs. 5, 000/-",
+   "discount": "20%",
+   "description": "20% Savings at Nirmani Dress Point for bills above Rs. 5, 000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "18th & 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/15e40676-d56c-484b-a6a2-7e525adce711/NirmaniDresspoint.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/nirmani-dress-point",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-sting-clothing",
+   "bank": "DFCC",
+   "merchant": "Sting",
+   "discount": "20%",
+   "description": "20% Savings at Sting. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "23rd & 24th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2911bdeb-acfd-49d8-901f-c7862d25eed4/Stingclothing.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sting-clothing",
+   "updated_at": "",
+   "end_date": "2026-12-24",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "dfcc-nithijaya-saree-2",
    "bank": "DFCC",
    "merchant": "Nithijaya Saree - Nugegoda",
@@ -45750,13 +45891,13 @@
    "description": "25% Savings at Nithijaya Saree - Nugegoda. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "18th, 24th & 28th December 2026",
+   "period": "24th & 28th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/99e86ee7-7c70-44e9-bacd-9c93db64839e/NithijayaSaree.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/25ef6be7-262e-43c5-820e-d502e1f9a542/nithijayasaree2.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/nithijaya-saree-2",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -45770,13 +45911,13 @@
    "description": "10% Savings at Queen Nithijaya Saree. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "18th, 24th & 28th December 2026",
+   "period": "24th & 28th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/062fda72-b92a-41e1-9a0b-487c6b8ddd06/Queennititjayasaree.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4ebf3e14-d8f4-43cc-b2bf-cb2e4f562ba7/queennitijaya.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/queen-nithijaya-saree",
    "updated_at": "",
    "end_date": "2026-12-28",
@@ -45810,7 +45951,7 @@
    "description": "20% Savings at Nadiya's Textile outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "19th & 31st December 2026",
+   "period": "31st December 2026",
    "card_types": [
     "credit"
    ],
@@ -45823,26 +45964,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-absolute",
-   "bank": "DFCC",
-   "merchant": "ABSOLUTE Basics - OGF & Thimbirigasyaya outlets",
-   "discount": "20%",
-   "description": "20% Savings at ABSOLUTE Basics - OGF & Thimbirigasyaya outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "12th, 13th & 24th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/73d00a77-a338-457f-b304-e2bec0e44efc/Absolute.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/absolute",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-isira-fashion",
    "bank": "DFCC",
    "merchant": "Isira Fashion - Ratmalana for bills above Rs. 5,000/-",
@@ -45850,13 +45971,13 @@
    "description": "20% Savings at Isira Fashion - Ratmalana for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "19th & 26th December 2026",
+   "period": "26th December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b32ecb32-9288-487a-9f4d-3ba9e9eb79f2/isira.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/52cbd0a4-9b92-4fbb-a435-dcc5644da5aa/Isirafashion.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/isira-fashion",
    "updated_at": "",
    "end_date": "2026-12-26",
@@ -45870,13 +45991,13 @@
    "description": "15% Savings at Matara Traders. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "19th, 20th, 30th & 31st December 2026",
+   "period": "30th & 31st December 2026",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fec99f47-2403-491a-8e92-51e35e843253/MataraTraders.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9c07b5a3-0a00-4410-81b7-69272053901e/mataratraders.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/matara-traders",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -45890,7 +46011,7 @@
    "description": "15% Savings at Calista Clothing for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "10th to 15th November and 20th to 31st December 2026",
+   "period": "20th to 31st December 2026",
    "card_types": [
     "credit"
    ],
@@ -45980,66 +46101,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/opal-fashion",
    "updated_at": "",
    "end_date": "2026-12-28",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-crocodile",
-   "bank": "DFCC",
-   "merchant": "Crocodile showrooms and www.crocodilesrilanka.com",
-   "discount": "25%",
-   "description": "25% Savings at Crocodile showrooms and www.crocodilesrilanka.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "23rd & 24th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8173c983-e4f4-4273-aa33-9c0659e32f33/Crocodile.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crocodile",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-emerald",
-   "bank": "DFCC",
-   "merchant": "Emerald showrooms and www.emerald.lk",
-   "discount": "25%",
-   "description": "25% Savings at Emerald showrooms and www.emerald.lk. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "23rd & 24th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d171beda-9134-48fc-8745-2f044f95b87e/emeraldloo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/emerald",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-shirtworks",
-   "bank": "DFCC",
-   "merchant": "Shirtworks",
-   "discount": "25%",
-   "description": "25% Savings at Shirtworks. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "23rd & 24th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d1641aa4-446a-4728-8ddd-90c57401dffe/Swxlogo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/shirtworks",
-   "updated_at": "",
-   "end_date": "2026-12-24",
    "first_seen": "2026-12-12"
   },
   {
@@ -46263,31 +46324,11 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-chamathka-jewellers",
+   "id": "dfcc-selyn",
    "bank": "DFCC",
-   "merchant": "20% Savings and 12 & 24 Months 0% Easy Payment Plans with Ch",
-   "discount": "20%",
-   "description": "20% Savings and 12 & 24 Months 0% Easy Payment Plans with Chamathka Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "15th November to 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c882cdf8-0112-45bf-bb4f-62f5249ba6a1/Chamathka.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/chamathka-jewellers",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-ama-dresspoint",
-   "bank": "DFCC",
-   "merchant": "AMA DressPoint",
-   "discount": "10%",
-   "description": "10% Savings at AMA DressPoint. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Selyn outlets for bills above Rs. 25,000/-",
+   "discount": "Up to 20%",
+   "description": "Up to 20% Savings at Selyn outlets for bills above Rs. 25,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
    "period": "23rd & 24th December 2026",
@@ -46296,11 +46337,31 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ed9c277d-e82f-400d-b5a9-3272d4002652/AmaDressPoint.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ama-dresspoint",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9bc126ad-3ed0-4cdb-aa18-8d66ee1712d8/Selyn.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/selyn",
    "updated_at": "",
    "end_date": "2026-12-24",
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-the-kids-warehouse",
+   "bank": "DFCC",
+   "merchant": "The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/59d27d80-2e0d-4d74-9aeb-8fdec21ecc4a/Mataratraders2.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-kids-warehouse",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-11-20"
   },
   {
    "id": "dfcc-the-factory-outlet",
@@ -46316,31 +46377,32 @@
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c7867352-f132-49cb-84ac-43e26eee7167/TFO.jpeg",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cb44240f-becc-4a8e-bccc-0c412f069fc7/THEFACTORY.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-factory-outlet",
    "updated_at": "",
    "end_date": "2026-12-29",
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-selyn",
+   "id": "dfcc-stripes-and-checks-3",
    "bank": "DFCC",
-   "merchant": "Selyn outlets for bills above Rs. 25,000/-",
-   "discount": "Up to 20%",
-   "description": "Up to 20% Savings at Selyn outlets for bills above Rs. 25,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "merchant": "Strips & Checks",
+   "discount": "20%",
+   "description": "20% Savings on the total bill for a maximum discount of Rs. 5,000/- at Strips & Checks. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
    "category": "Fashion",
    "city": "",
-   "period": "12th & 13th and 23rd & 24th December 2026",
+   "period": "Valid Every Thursday from 01st August 2026 to 31st January 2027",
    "card_types": [
-    "credit"
+    "credit",
+    "visa"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9bc126ad-3ed0-4cdb-aa18-8d66ee1712d8/Selyn.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/selyn",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8ed4a5b9-9551-4460-8147-3bebdd992681/StripesandChecks.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/stripes-and-checks-3",
    "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-12"
+   "end_date": "2027-01-31",
+   "first_seen": ""
   },
   {
    "id": "dfcc-amante-3",
@@ -46362,6 +46424,26 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": ""
+  },
+  {
+   "id": "dfcc-jiamoda-clothing-credit",
+   "bank": "DFCC",
+   "merchant": "JIA MODA",
+   "discount": "15%",
+   "description": "15% Savings at JIA MODA. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "27th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/81294246-c5b9-4877-9d74-79168de5fcc0/JIAMODA.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/jiamoda-clothing-credit",
+   "updated_at": "",
+   "end_date": "2026-12-27",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "dfcc-radisson-blu-resort-galle-2461",
@@ -47354,7 +47436,7 @@
    "card_types": [],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c9b3e526-018f-4e10-aff9-8958e35cff86/Hairskiin_Gold.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3179ca37-3102-4d16-bf74-c9400ddb9932/LUXASELLALOGOFORVIDS.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/luxasella-by-hairskiin-colombo-03",
    "updated_at": "",
    "end_date": "2026-12-31",
@@ -47523,26 +47605,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "dfcc-the-kids-warehouse",
-   "bank": "DFCC",
-   "merchant": "The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Shopping",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/95174e9f-6097-4338-9f33-6388cb3e967d/TKW.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-kids-warehouse",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "dfcc-lamaa-world",
    "bank": "DFCC",
    "merchant": "www.lamaaworld.lk for order above Rs. 10,000/-",
@@ -47630,7 +47692,7 @@
    "description": "30% Savings on selected spectacles & Contact Lenses at George Gooneratne Opticians. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
    "category": "Health",
    "city": "",
-   "period": "15th November to 30th December 2026",
+   "period": "15th November to 31st December 2026",
    "card_types": [
     "credit"
    ],
@@ -47639,7 +47701,7 @@
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/40fdee35-edf1-4f43-a370-e288c4fbd5a0/George-Gooneratne.jpg",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/george-gooneratne-opticians",
    "updated_at": "",
-   "end_date": "2026-12-30",
+   "end_date": "2026-12-31",
    "first_seen": ""
   },
   {
@@ -47743,6 +47805,26 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-chamathka-jewellers",
+   "bank": "DFCC",
+   "merchant": "20% Savings and 12 & 24 Months 0% Easy Payment Plans with Ch",
+   "discount": "20%",
+   "description": "20% Savings and 12 & 24 Months 0% Easy Payment Plans with Chamathka Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a67af6f1-f34e-4427-8a5b-615c82e77d73/Chamathka.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/chamathka-jewellers",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-dinidu-promotions",
    "bank": "DFCC",
    "merchant": "10% Savings and 12 & 24 Months 0% Easy Payment Plans with DI",
@@ -47841,6 +47923,26 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "dfcc-crazyjets-credit",
+   "bank": "DFCC",
+   "merchant": "www.crazyjets.com",
+   "discount": "",
+   "description": "Enjoy Chennai Travel Packages starting from Rs. 140,990/- per person and up to 24 months Easy Payment Plans at www.crazyjets.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Travel",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fad8d388-4811-487f-9adc-81590d4528e8/Crazyjets.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crazyjets-credit",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "dfcc-www-findmyfare-com",
@@ -49621,6 +49723,27 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-spring-and-summer-2493",
+   "bank": "DFCC",
+   "merchant": "Spring & Summer",
+   "discount": "10%",
+   "description": "10% Savings on Total bill at Spring & Summer. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
+   "category": "Other",
+   "city": "",
+   "period": "Valid every Thursday from 01st Aug 2026 to 31st Jan 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3ba8cc9b-538a-4d0b-83b7-cf09840f7c22/SpringSummer.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/spring-and-summer-2493",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-celcius-bedding",
    "bank": "DFCC",
    "merchant": "Celcius Bedding",
@@ -49640,27 +49763,6 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": ""
-  },
-  {
-   "id": "dfcc-bc-lifestyle-studio",
-   "bank": "DFCC",
-   "merchant": "BC Lifestyle Studio with DFCC Mastercard Credit Card",
-   "discount": "10%",
-   "description": "10% Savings on hair, beauty and nail services for bills above Rs. 10.000/- at BC Lifestyle Studio with DFCC Mastercard Credit Card.",
-   "category": "Health",
-   "city": "",
-   "period": "Valid from 25th to 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/21564d96-8814-40f8-a475-b38a52a6191d/Lifestylebc.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bc-lifestyle-studio",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
   },
   {
    "id": "dfcc-crystal-jade-2746",
@@ -49721,6 +49823,27 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f4a9f7f3-93b3-4f29-8bea-de40a56b1e79/Baskinrobbins.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/baskin-robbins-3",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "dfcc-bc-lifestyle-studio",
+   "bank": "DFCC",
+   "merchant": "BC Lifestyle Studio with DFCC Mastercard Credit Card",
+   "discount": "10%",
+   "description": "10% Savings on hair, beauty and nail services for bills above Rs. 10.000/- at BC Lifestyle Studio with DFCC Mastercard Credit Card.",
+   "category": "Health",
+   "city": "",
+   "period": "Valid from 25th to 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/21564d96-8814-40f8-a475-b38a52a6191d/Lifestylebc.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bc-lifestyle-studio",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-07"
@@ -49787,27 +49910,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-09"
-  },
-  {
-   "id": "dfcc-ministry-of-crab",
-   "bank": "DFCC",
-   "merchant": "Ministry of Crab with DFCC Mastercard Credit Card",
-   "discount": "20%",
-   "description": "20% Savings on dine-in food at Ministry of Crab with DFCC Mastercard Credit Card.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid from 14th to 24th December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/472f4742-1fe7-433a-a6d3-edee5827f59e/crabofministry.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/ministry-of-crab",
-   "updated_at": "",
-   "end_date": "2026-12-24",
-   "first_seen": "2026-12-07"
   },
   {
    "id": "dfcc-noelines-wellness",
@@ -49931,27 +50033,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5b7085be-c43d-41e5-a4ce-c8664b10f3ad/AntmuriumRestaurant-logo.jpg",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/anturium-restaurant-club-waskaduwa-beach-resort-and-spa",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-the-bavarian-german-restaurant-pub",
-   "bank": "DFCC",
-   "merchant": "The Bavarian German Restaurant & Pub with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "Enjoy 15% Savings dine-in at The Bavarian German Restaurant & Pub with DFCC Mastercard Credit Card.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid till 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5db2d253-6f53-4c16-b1b2-41799944d619/TheBavarianGermanRestaurantandPub-Logo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-bavarian-german-restaurant-pub",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
