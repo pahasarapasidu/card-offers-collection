@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T18:50:21Z",
- "offer_count": 2445,
+ "generated_at": "2026-12-25T06:00:44Z",
+ "offer_count": 2449,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -13,6 +13,50 @@
   "Seylan Bank"
  ],
  "offers": [
+  {
+   "id": "sampath-3926",
+   "bank": "Sampath Bank",
+   "merchant": "The Riverston Grand",
+   "discount": "Up to 20% Discount",
+   "description": "Up to 20% Discount on Double & Triple room bookings on Bed and breakfast basis stays at The Riverston Grand, Rattota for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Hotels",
+   "city": "Rattota",
+   "period": "2026-12-10 to 2027-01-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period : Valid from 01st January to 31st January 2027 Discount Breakdown Monday to Thursday - 20% Friday to Sunday - 10%",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made only by way of calling the central reservations. 4. Cardholder must be present at the duration of booked stay period for the offer to be valid. 5. This offer is non-refundable and Rates are subject to change at any time prior to a confirmed booking. 6. Discount will not be applicable on upgrades, extras and supplements. 7. Reservations will be confirmed subject to availability. 8. The offer is not valid for corporate events / functions. 9. The offer will not be applicable on pre-confirmed bookings made prior to the promotional date. 10. The offer cannot be combined with any other existing offer. 11. The offer will be valid on local standard room rates and will not apply on any special promotional rates. 12. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. The general Terms & Conditions of Sampath Bank and Partner Hotel shall apply. 15. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 16. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_950ad3d203_968e7d5a5e_5740ae9c38.png",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-24T23:19:01.241Z",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "sampath-3925",
+   "bank": "Sampath Bank",
+   "merchant": "Blue Sand Beach Resort and Restaurant",
+   "discount": "15% Discount",
+   "description": "15% Discount on Double & Triple room bookings on bed and brakfast basis stays at Blue Sand Beach Resort and Restaurant,Trincomalee for all Sampath Mastercard & Visa Credit Cardholders",
+   "category": "Hotels",
+   "city": "Trincomalee",
+   "period": "2026-12-24 to 2027-03-31",
+   "card_types": [
+    "credit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "Promotion Period: Valid till 31st March 2027",
+   "terms": "1. The offer will be valid only for all Sampath Mastercard & Visa Credit Cardholders. (Excluding corporate cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard or Visa Credit Card. 3. All bookings to be made by way of making call to central reservation. 4. 100% of the room rate will be debited to the Cardholder at the time of reservation. 5. The discount applicable only bed and breakfast meal basis. 6. The promotional offer will be valid only during the agreed periods. 7. Cardholder must be present at the duration of booked stay period for the offer to be valid. 8. Blackout dates may apply. 9. The offer will not be applicable for reservations made through any other platforms. 10. Reservations will be confirmed subject to availability. 11. Discount will not be applicable on upgrades, extras and supplements. 12. The offer is not valid for corporate events / functions. 13. The offer will not be applicable on pre-confirmed bookings made prior to the promotional dates. 14. The offer cannot be combined with any other existing offers. 15. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 16. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 17. The general Terms & Conditions of Sampath Bank and Partner shall apply. 18. In the event of any dispute, the decision of the Bank shall be final. 19. The Bank reserves the right to modify or change the Terms & Conditions of the offer. 20. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_8efcca9048_b8e3f4c881_ec52284462.jpeg",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-24T23:18:51.429Z",
+   "end_date": "2027-03-31",
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "sampath-3870",
    "bank": "Sampath Bank",
@@ -2201,6 +2245,29 @@
    "first_seen": ""
   },
   {
+   "id": "sampath-3934",
+   "bank": "Sampath Bank",
+   "merchant": "Leisure World",
+   "discount": "20% Discount",
+   "description": "Offer 01 20% discount at Leisure World for all Sampath Mastercard, Visa Credit and Sampath Debit Cardholders.",
+   "category": "Travel",
+   "city": "",
+   "period": "2026-12-21 to 2027-02-14",
+   "card_types": [
+    "credit",
+    "debit",
+    "mastercard",
+    "visa"
+   ],
+   "details": "",
+   "terms": "1. This offer is valid only for all Sampath Mastercard, Visa Credit Cardholders & Debit Cardholders (Excluding Sampath Corporate Cards). 2. To enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard, Visa Credit Card & Debit Card. 3. Offer will not applicable for gift voucher purchases and already discounted items and Offer(s) cannot be combined with any other existing offers. 4. The offer is exclusively applicable to the specified packages and shall not be valid for entrance ticket purchases made separately. 5. The Bank accepts no responsibility in any way for any goods/ services purchased and any dispute relating to same should be resolved by the cardholder directly with the Partner and any claim by the cardholder against the Partner will not relieve the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotions will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank & Leisure World shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_6b87dfb579_67da6fcf9c_b579148723.png",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-25T00:21:02.808Z",
+   "end_date": "2027-02-14",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "sampath-3695",
    "bank": "Sampath Bank",
    "merchant": "DUFRY - Sri Lanka Duty Free",
@@ -2314,6 +2381,24 @@
    "updated_at": "2026-10-21T11:38:31.000Z",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "sampath-3927",
+   "bank": "Sampath Bank",
+   "merchant": "Radisson Collection Resort & Spa, Galle",
+   "discount": "Enjoy 20% Discount",
+   "description": "20% Discount On The Events at Radisson Collection Resort & Spa, Galle",
+   "category": "Hotels",
+   "city": "",
+   "period": "2026-12-17 to 2027-01-01",
+   "card_types": [],
+   "details": "20% discount on all the Christmas & New Year events at Radisson Collection Resort & Spa, Galle for all Sampath Bank Visa Infinite Metal, COYLE Mastercard World Metal, Visa Infinite, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers · Christmas Tree Lighting – 18th December · Christmas Eve Dinner- 24th December · Christmas Eve Dinner + Wine Pairing · Christmas Day Dining - Hybrid Buffet · Christmas Day Dining - Buffet + 4 Hour Beverage Package · Christmas Day Picnic- 25th December · New Year's Eve Gala Buffet- 31st December · New Year's Eve Gala Buffet + 4-Hour Beverage Package · New Year's Day Pool Pass- 1st January",
+   "terms": "1. The offer will be valid only for Sampath Bank Visa Infinite Metal, COYLE Mastercard World Metal, Visa Infinite, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Bank Visa Infinite Metal, COYLE Mastercard World Metal, Visa Infinite, Visa Signature, Mastercard World Credit card or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Reservations must be made in advance and are subject to availability. 4. This offer cannot be exchanged for cash or used in conjunction with other promotional programs or offers conducted by the Bank or the Hotel or to acquire gift vouchers. 5. Cardholder shall present the Sampath Bank credit card used for booking and a valid NIC/Passport (Sri Lankan) upon check-in for verification. 6. The offer is not valid for corporate events / functions. 7. 100% of payment is required at point of booking to confirm the reservation. 8. The general terms & conditions of Sampath Bank PLC & Serenia Limited shall apply. 9. Discounts /Offer will not be applicable for extras & meals other than those entitled for on the basis booked, child or other supplements. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 12. In the event of any dispute, the decision of the Bank shall be final. 13. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
+   "image_url": "https://www.sampath.lk/api/uploads/blob_e20bb17464_d3b9da79b2_e149669b23.jpeg",
+   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
+   "updated_at": "2026-12-24T23:19:35.393Z",
+   "end_date": "2027-01-01",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "sampath-3918",
