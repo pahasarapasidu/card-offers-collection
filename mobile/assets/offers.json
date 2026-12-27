@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:07:22Z",
- "offer_count": 2385,
+ "generated_at": "2026-12-27T05:43:43Z",
+ "offer_count": 2358,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -2828,24 +2828,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "combank-enjoy-a-little-seasonal-taste-at-cloe-cafe-with-combank-mastercards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy a little seasonal taste at Cloe Cafe with ComBank Mastercards",
-   "discount": "Up to 10% Off",
-   "description": "Enjoy a little seasonal taste at Cloe Cafe with ComBank Mastercards",
-   "category": "Dining",
-   "city": "",
-   "period": "Offer valid from 20th to 26th December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Thumbnail%20OffesCole%20Cafe.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/food-restaurants/enjoy-a-little-seasonal-taste-at-cloe-cafe-with-combank-mastercards",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "combank-a-tase-of-something-special-awaits-at-crystal-jade-with-combank-mastercards",
    "bank": "Commercial Bank",
    "merchant": "A tase of something special awaits at Crystal Jade with ComBank Mastercards",
@@ -3585,26 +3567,6 @@
    "updated_at": "",
    "end_date": "2026-12-27",
    "first_seen": ""
-  },
-  {
-   "id": "combank-enjoy-the-best-supermarket-deals-at-keells-with-combank-credit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy the best supermarket deals at Keells with ComBank Credit Cards",
-   "discount": "Up to 25% Off",
-   "description": "Enjoy the best supermarket deals at Keells with ComBank Credit Cards",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Offer valid on every Saturday till 26th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/Keels-Super-Credit-card-offers-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-deals-at-keells-with-combank-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "combank-enjoy-the-best-supermarket-fresh-deals-at-spar-supermarket-with-combank-credit-cards",
@@ -8298,26 +8260,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-4046",
-   "bank": "HNB",
-   "merchant": "Arpico Supercentres, Superstore & Daily Outlets",
-   "discount": "25%",
-   "description": "25% on selected fresh vegetables, fruits, seafood and meat items for bills above LKR 4,000 at Arpico Supercentres, Superstore & Daily Outlets",
-   "category": "Shopping",
-   "city": "",
-   "period": "Valid Until (Every Saturday) 2026-12-26",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/arpico-daily-supercentre-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4046",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-2522",
    "bank": "HNB",
    "merchant": "HNB, VISA",
@@ -8337,26 +8279,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2522",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-4371",
-   "bank": "HNB",
-   "merchant": "FLI Super",
-   "discount": "10% off",
-   "description": "10% off on total bill above LKR 10,000 at FLI Super",
-   "category": "Shopping",
-   "city": "",
-   "period": "Valid On 2026-12-25 & 2026-12-26",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/FLI%20Super/FLISuper.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4371",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -13602,27 +13524,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "hnb-4267",
-   "bank": "HNB",
-   "merchant": "TING APP",
-   "discount": "10% off",
-   "description": "10% off on orders made at Ting (Every Saturday)",
-   "category": "Online",
-   "city": "",
-   "period": "Valid Until (Every Saturday) 2026-12-26",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TING%20APP%20/TINGAPP.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4267",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-4912",
    "bank": "HNB",
    "merchant": "Wasi.lk",
@@ -17374,48 +17275,6 @@
    "updated_at": "",
    "end_date": "2026-12-27",
    "first_seen": "2026-11-30"
-  },
-  {
-   "id": "hnb-4886",
-   "bank": "HNB",
-   "merchant": "Mikigans",
-   "discount": "25% off",
-   "description": "25% off at Mikigans",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-26",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/mikigans.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4886",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4597",
-   "bank": "HNB",
-   "merchant": "Jia Moda",
-   "discount": "15% off",
-   "description": "15% off on selected items at Jia Moda",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-26",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Jia%20Moda/JiaModa.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4597",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "hnb-4884",
@@ -23771,66 +23630,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-keells",
-   "bank": "Seylan Bank",
-   "merchant": "Keells",
-   "discount": "10% off",
-   "description": "Enjoy 10% off on Total Bill every Saturday with your Seylan Cards....",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "2026-10-03 to 2026-12-26",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/kU8lYQoK1sewIePMqmhuKH91PrXV__Keells-Seylan%20logo.png",
-   "source_url": "https://www.seylan.lk/promotions/cards/supermarket/keells",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-keells-2",
-   "bank": "Seylan Bank",
-   "merchant": "Keells - Visa Infinite Offer",
-   "discount": "30% off",
-   "description": "Enjoy 30% off on Total Bill every Saturday with your Seylan Visa Infinite Card...",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "2026-10-03 to 2026-12-26",
-   "card_types": [
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1767336316_6957697c80bc8_kU8lYQoK1sewIePMqmhuKH91PrXV__Keells-Seylan-logo.png",
-   "source_url": "https://www.seylan.lk/keells-2",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-keells-seylan-premier-credit-cards",
-   "bank": "Seylan Bank",
-   "merchant": "Keells Seylan Premier Credit Cards",
-   "discount": "20%",
-   "description": "Enjoy 20% savings on the total bill at Keells with your Seylan Visa Signature & World Mastercard Credit Cards...",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "2026-10-03 to 2026-12-26",
-   "card_types": [
-    "credit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/SfHuSEq1MijAwyXLezX7nyeWZVVp__Keells-Seylan%20logo.png",
-   "source_url": "https://www.seylan.lk/promotions/cards/supermarket/keells-seylan-premier-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-dsi-premier",
    "bank": "Seylan Bank",
    "merchant": "DSI OFFER",
@@ -25426,27 +25225,6 @@
    "source_url": "https://www.seylan.lk/oak-ray-hotels-resorts-1",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-sarathchandra-textiles-1_",
-   "bank": "Seylan Bank",
-   "merchant": "SARATHCHANDRA TEXTILES",
-   "discount": "15%",
-   "description": "15% for Credit Cards and 10% for Debit Cards on Total Bill....",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-21 to 2026-12-26",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/SARATHCHANDRA-TEX.jpg",
-   "source_url": "https://www.seylan.lk/sarathchandra-textiles-1_",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -29706,24 +29484,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "ntb-up-to-15-savings-20",
-   "bank": "Nations Trust",
-   "merchant": "Samanmal Textiles",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at Samanmal Textiles",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 12, 24 & 26 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4253/New-Project-(26).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-20",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "ntb-10-savings-20",
    "bank": "Nations Trust",
    "merchant": "K.L.P. Heaven City",
@@ -29793,24 +29553,6 @@
    "source_url": "https://www.nationstrust.com/promotions/20-savings-34",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-20-savings-10",
-   "bank": "Nations Trust",
-   "merchant": "KFC",
-   "discount": "20% savings",
-   "description": "20% savings at KFC",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid every Saturday till 26 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3275/New-Project-(6).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-10",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -32514,24 +32256,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-20-savings-59",
-   "bank": "Nations Trust",
-   "merchant": "Makeen Books",
-   "discount": "20% savings",
-   "description": "20% savings at Makeen Books",
-   "category": "Other",
-   "city": "",
-   "period": "Valid from 17 to 26 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4313/New-Project-(22).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-59",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "ntb-special-savings-with-mastercard-credit-cards",
    "bank": "Nations Trust",
    "merchant": "Imperial College of Business Studies",
@@ -33097,26 +32821,6 @@
    "first_seen": ""
   },
   {
-   "id": "boc-daraz-rush-hour",
-   "bank": "BOC",
-   "merchant": "Daraz - Rush Hour",
-   "discount": "EXTRA 15% OFF*",
-   "description": "Extra 15% discount sitewide for BOC Credit Cardholders From 25th (8PM) to 26th (2AM) December 2026",
-   "category": "Online",
-   "city": "",
-   "period": "Until 26 Dec 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9353/media-261008105827.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/online/daraz-rush-hour/product",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "boc-neranjana-secret",
    "bank": "BOC",
    "merchant": "Neranjana Secret",
@@ -33660,26 +33364,6 @@
    "source_url": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/baskin-robbins-1/product",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "boc-cloe-cafe",
-   "bank": "BOC",
-   "merchant": "Cloe Cafe",
-   "discount": "10% OFF*",
-   "description": "10% off for BOC Mastercard Cardholders on All Dine-In Orders",
-   "category": "Dining",
-   "city": "",
-   "period": "Until 26 Dec 2026",
-   "card_types": [
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9779/media-261204105238.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/cloe-cafe/product",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": "2026-12-07"
   },
   {
@@ -34422,26 +34106,6 @@
    "updated_at": "",
    "end_date": "2027-06-30",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-10633",
-   "bank": "NDB",
-   "merchant": "Special IPP Promotions",
-   "discount": "0%",
-   "description": "Up to 36-month 0% installment plans on any purchase, anywhere.",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "23rd - 26th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/484fa547-8b6d-45db-a61f-db2041a903ec-anything-anywhere-december-artwork.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10633",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-22"
   },
   {
    "id": "ndb-28",
@@ -36073,27 +35737,6 @@
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "ndb-182",
-   "bank": "NDB",
-   "merchant": "Samanmal",
-   "discount": "20% Savings",
-   "description": "20% Savings Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "13th, 20th & 26th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/86328d45-4ec9-4bfa-aef3-767caf0ed3eb_whatsapp-image-2024-11-20-at-10.23.49-am-(10).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/182",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-11"
   },
   {
    "id": "ndb-68",
@@ -39628,26 +39271,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-hemantha-textiles-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Hemantha Textiles",
-   "discount": "20% off",
-   "description": "20% off at Hemantha Textiles with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(10th , 15th & 26th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/03/Hemantha.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/hemantha-textiles-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-diliganzcolpetty-gampaha-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Diliganz(Colpetty & Gampaha)",
@@ -39685,46 +39308,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/diralicolpetty-25-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-front-line-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Front Line",
-   "discount": "20% off",
-   "description": "20% off at Front Line with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(18th & 26th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Front_Line.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/front-line-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-opal-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Opal",
-   "discount": "20% off",
-   "description": "20% off at Opal with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(10th , 15th & 26th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/03/Opal.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/opal-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -39805,26 +39388,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/rich-look-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-molly-the-fashion-circle-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Molly The Fashion Circle",
-   "discount": "20% off",
-   "description": "20% off at Molly The Fashion Circle with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "( 22nd & 26th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Molly-Fashion-Circle.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/molly-the-fashion-circle-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -40069,26 +39632,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-hemantha-textiles-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Hemantha Textiles",
-   "discount": "10% off",
-   "description": "10% off at Hemantha Textiles with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(10th , 15th & 26th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/03/Hemantha.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/hemantha-textiles-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-nirmani-dress-point-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Nirmani Dress Point",
@@ -40146,46 +39689,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/diralicolpetty-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-front-line-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Front Line",
-   "discount": "10% off",
-   "description": "10% off at Front Line with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(18th & 26th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Front_Line.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/front-line-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-opal-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Opal",
-   "discount": "10% off",
-   "description": "10% off at Opal with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(10th , 15th & 26th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/03/Opal.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/opal-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -40346,26 +39849,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/rich-look-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-molly-the-fashion-circle-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Molly The Fashion Circle",
-   "discount": "10% off",
-   "description": "10% off at Molly The Fashion Circle with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "( 22nd & 26th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Molly-Fashion-Circle.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/molly-the-fashion-circle-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": ""
   },
   {
@@ -43355,6 +42838,66 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-tony-pelle",
+   "bank": "DFCC",
+   "merchant": "TONY PELLE - Nugegoda",
+   "discount": "25%",
+   "description": "25% Savings at TONY PELLE - Nugegoda. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a50a72c5-a379-4906-82f2-6d12f8fbbbd1/Tony.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tony-pelle",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "dfcc-the-kids-warehouse",
+   "bank": "DFCC",
+   "merchant": "The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/59d27d80-2e0d-4d74-9aeb-8fdec21ecc4a/Mataratraders2.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-kids-warehouse",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "dfcc-super-kids",
+   "bank": "DFCC",
+   "merchant": "Super Kids - Panadura",
+   "discount": "25%",
+   "description": "25% Savings at Super Kids - Panadura. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecb61158-79ae-48ed-920f-380c068d750e/Superkids.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/super-kids",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": ""
+  },
+  {
    "id": "dfcc-thirteen-thirtyone",
    "bank": "DFCC",
    "merchant": "Thirteen Thirtyone",
@@ -43412,26 +42955,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/avirate",
    "updated_at": "",
    "end_date": "2026-12-29",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-sarathchandra-textiles",
-   "bank": "DFCC",
-   "merchant": "Sarathchandra Textiles for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Sarathchandra Textiles for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c52b7086-6262-4574-b358-12d7148315d2/Sarathchandra.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sarathchandra-textiles",
-   "updated_at": "",
-   "end_date": "2026-12-26",
    "first_seen": "2026-12-12"
   },
   {
@@ -43657,26 +43180,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-isira-fashion",
-   "bank": "DFCC",
-   "merchant": "Isira Fashion - Ratmalana for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Isira Fashion - Ratmalana for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/52cbd0a4-9b92-4fbb-a435-dcc5644da5aa/Isirafashion.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/isira-fashion",
-   "updated_at": "",
-   "end_date": "2026-12-26",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-matara-traders",
    "bank": "DFCC",
    "merchant": "Matara Traders",
@@ -43895,26 +43398,6 @@
    "updated_at": "",
    "end_date": "2026-12-30",
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-the-kids-warehouse",
-   "bank": "DFCC",
-   "merchant": "The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/59d27d80-2e0d-4d74-9aeb-8fdec21ecc4a/Mataratraders2.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-kids-warehouse",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-20"
   },
   {
    "id": "dfcc-the-factory-outlet",
@@ -45116,26 +44599,6 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "dfcc-super-kids",
-   "bank": "DFCC",
-   "merchant": "Super Kids - Panadura",
-   "discount": "25%",
-   "description": "25% Savings at Super Kids - Panadura. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Shopping",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b7a37351-cfcb-4f58-ad52-1a241be8ea8b/Superkids.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/super-kids",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
   },
   {
    "id": "dfcc-tiny-togs",
