@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T18:29:46Z",
- "offer_count": 2300,
+ "generated_at": "2026-12-28T06:24:34Z",
+ "offer_count": 2285,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -3567,26 +3567,6 @@
    "first_seen": ""
   },
   {
-   "id": "combank-enjoy-the-best-supermarket-deals-at-laugfs-super-with-combank-credit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy the best supermarket deals at Laugfs Super with ComBank Credit Cards",
-   "discount": "Up to 10% Off",
-   "description": "Enjoy the best supermarket deals at Laugfs Super with ComBank Credit Cards",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Offer valid on every Sunday till 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/September/Laugfs-Total-bill-offer-credit-cards-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-deals-at-laugfs-super-with-combank-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "combank-enjoy-the-best-supermarket-fresh-deals-at-spar-supermarket-with-combank-credit-cards",
    "bank": "Commercial Bank",
    "merchant": "Enjoy the best supermarket fresh deals at Spar Supermarket with ComBank Credit Cards",
@@ -3625,26 +3605,6 @@
    "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-fresh-deals-at-softlogic-glomark-with-combank-credit-and-debit-cards",
    "updated_at": "",
    "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "combank-enjoy-the-best-supermarket-fresh-deals-at-arpico-with-combank-credit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy the best supermarket fresh deals at Arpico with ComBank Credit Cards",
-   "discount": "Up to 25% Off",
-   "description": "Enjoy the best supermarket fresh deals at Arpico with ComBank Credit Cards",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Offer valid on every Sunday till 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/January/Arpico-supermarket-offer-ComBank-credit-cards-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-fresh-deals-at-arpico-with-combank-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -3910,27 +3870,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-07"
-  },
-  {
-   "id": "combank-enjoy-special-discounts-at-sampath-super-with-combank-credit-and-debit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy special discounts at Sampath Super with ComBank Credit and Debit Cards",
-   "discount": "Up to 40% Off",
-   "description": "Enjoy special discounts at Sampath Super with ComBank Credit and Debit Cards",
-   "category": "Education",
-   "city": "",
-   "period": "Offer valid on 12th,13th,19th,20th,26th,27th December 2026 and 02nd and 03rd January 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Sampath-Food-city-offer-credit-cards-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/education/enjoy-special-discounts-at-sampath-super-with-combank-credit-and-debit-cards",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-16"
   },
   {
    "id": "combank-special-credit-card-easy-payment-plans-for-the-student-of-acca",
@@ -7979,7 +7918,7 @@
    "description": "Up to 50% off on dine-in for up to 10 pax basis at Seven Seas Restaurant",
    "category": "Dining",
    "city": "",
-   "period": "Valid From 2026-11-01 to 2026-12-31",
+   "period": "Valid Until 2027-01-31",
    "card_types": [
     "credit"
    ],
@@ -7988,7 +7927,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Blue%20Water%20Hotel%20%26%20Spa%2C%20Wadduwa%20-%20Seven%20Seas%20Restaurant/TheBlueWaterHotel%26Spa%2CWadduwa-SevenSeasRestaurant.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4338",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-01-31",
    "first_seen": ""
   },
   {
@@ -8225,7 +8164,7 @@
    "description": "20% Off On 300 + Dairy Items For Bills Above LKR 4,000 At Cargills Food City, Express & Food Hall Outlets",
    "category": "Shopping",
    "city": "",
-   "period": "Valid On (Monday) 2026-12-07 & 2026-12-28",
+   "period": "Valid On (Monday) 2026-12-28, 2027-01-11 & 2027-01-25",
    "card_types": [
     "credit"
    ],
@@ -8234,7 +8173,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/CARGILLS%20FOOD%20CITY/CARGILLSFOODCITY.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1365",
    "updated_at": "",
-   "end_date": "2026-12-28",
+   "end_date": "2027-01-25",
    "first_seen": ""
   },
   {
@@ -8245,7 +8184,7 @@
    "description": "25% off on fresh Vegetables, Fruits, Meat & Seafood for bills above LKR 5,000 at Keells outlets",
    "category": "Shopping",
    "city": "",
-   "period": "Valid Until (Every Tuesday) 2026-12-29",
+   "period": "Valid Until (Every Tuesday) 2027-01-26",
    "card_types": [
     "credit"
    ],
@@ -8254,7 +8193,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/keells.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2369",
    "updated_at": "",
-   "end_date": "2026-12-29",
+   "end_date": "2027-01-26",
    "first_seen": "2026-12-01"
   },
   {
@@ -8265,7 +8204,7 @@
    "description": "10% off on total bill above LKR 5,000 at Laugfs Super (Every Thursday)",
    "category": "Shopping",
    "city": "",
-   "period": "Valid Until (Every Thursday from 3pm to 9pm only) 2026-12-31",
+   "period": "Valid Until (Every Thursday from 3pm to 9pm only) 2027-01-28",
    "card_types": [
     "credit"
    ],
@@ -8274,7 +8213,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/laugfs-super.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2374",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-01-28",
    "first_seen": ""
   },
   {
@@ -17235,64 +17174,84 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "hnb-4890",
+   "id": "hnb-4539",
    "bank": "HNB",
-   "merchant": "TonyPelle",
-   "discount": "25% off",
-   "description": "25% off at TonyPelle",
+   "merchant": "SALE HOUSE NEW",
+   "discount": "20% off",
+   "description": "20% off at Sale House",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-26 & 2026-12-27",
+   "period": "Valid On 2026-12-28",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4890",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SALE%20HOUSE%20NEW/SALEHOUSENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4539",
    "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
+   "end_date": "2026-12-28",
+   "first_seen": "2026-11-25"
   },
   {
-   "id": "hnb-4891",
+   "id": "hnb-4540",
    "bank": "HNB",
-   "merchant": "TonyPelle",
+   "merchant": "SALE HOUSE NEW",
    "discount": "10% off",
-   "description": "10% off at TonyPelle",
+   "description": "10% off at Sale House",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-26 & 2026-12-27",
+   "period": "Valid On 2026-12-28",
    "card_types": [
     "debit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TonyPelle/TonyPelle.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4891",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SALE%20HOUSE%20NEW/SALEHOUSENEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4540",
    "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
+   "end_date": "2026-12-28",
+   "first_seen": "2026-11-25"
   },
   {
-   "id": "hnb-4630",
+   "id": "hnb-4797",
    "bank": "HNB",
-   "merchant": "Mags - Ja Ela outlet",
-   "discount": "25% off",
-   "description": "25% off at Mags",
+   "merchant": "SF Elegance",
+   "discount": "20% off",
+   "description": "20% off at SF Elegance",
    "category": "Fashion",
    "city": "",
-   "period": "Valid on 2026-12-27",
+   "period": "Valid On 2026-12-29",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Mags%20-%20Ja%20Ela%20outlet/Mags-JaElaoutlet.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4630",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SF%20Elegance/SFElegance.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4797",
    "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-11-30"
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "hnb-4798",
+   "bank": "HNB",
+   "merchant": "SF Elegance",
+   "discount": "10% off",
+   "description": "10% off at SF Elegance",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2026-12-29",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SF%20Elegance/SFElegance.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4798",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "hnb-4884",
@@ -17354,46 +17313,6 @@
    "updated_at": "",
    "end_date": "2027-01-10",
    "first_seen": ""
-  },
-  {
-   "id": "hnb-4779",
-   "bank": "HNB",
-   "merchant": "Samanmal",
-   "discount": "25% off",
-   "description": "25% off at Samanmal",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Samanmal/Samanmal.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4779",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "hnb-4780",
-   "bank": "HNB",
-   "merchant": "Samanmal",
-   "discount": "10% off",
-   "description": "10% off at Samanmal",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-27",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Samanmal/Samanmal.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4780",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "hnb-4878",
@@ -17904,187 +17823,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "hnb-4525",
-   "bank": "HNB",
-   "merchant": "K P L Hevan City",
-   "discount": "10% off",
-   "description": "10% off at K P L Hevan City",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid From 2026-12-23 to 2026-12-27",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/K%20P%20L%20Hevan%20City/KPLHevanCity.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4525",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4539",
-   "bank": "HNB",
-   "merchant": "SALE HOUSE NEW",
-   "discount": "20% off",
-   "description": "20% off at Sale House",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SALE%20HOUSE%20NEW/SALEHOUSENEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4539",
-   "updated_at": "",
-   "end_date": "2026-12-28",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4540",
-   "bank": "HNB",
-   "merchant": "SALE HOUSE NEW",
-   "discount": "10% off",
-   "description": "10% off at Sale House",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-28",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SALE%20HOUSE%20NEW/SALEHOUSENEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4540",
-   "updated_at": "",
-   "end_date": "2026-12-28",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "hnb-4599",
-   "bank": "HNB",
-   "merchant": "THE CASUAL CLUB NEW",
-   "discount": "20% off",
-   "description": "20% off at The Casual Club",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/THE%20CASUAL%20CLUB%20NEW/THECASUALCLUBNEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4599",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4600",
-   "bank": "HNB",
-   "merchant": "THE CASUAL CLUB NEW",
-   "discount": "10% off",
-   "description": "10% off at The Casual Club",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-27",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/THE%20CASUAL%20CLUB%20NEW/THECASUALCLUBNEW.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4600",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4676",
-   "bank": "HNB",
-   "merchant": "DOMINGO'S",
-   "discount": "20% off",
-   "description": "20% off at Domingo's",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DOMINGO%27S/DOMINGO%27S.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4676",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4677",
-   "bank": "HNB",
-   "merchant": "DOMINGO'S",
-   "discount": "10% off",
-   "description": "10% off at Domingo's",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-27",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DOMINGO%27S/DOMINGO%27S.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4677",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4797",
-   "bank": "HNB",
-   "merchant": "SF Elegance",
-   "discount": "20% off",
-   "description": "20% off at SF Elegance",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SF%20Elegance/SFElegance.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4797",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4798",
-   "bank": "HNB",
-   "merchant": "SF Elegance",
-   "discount": "10% off",
-   "description": "10% off at SF Elegance",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SF%20Elegance/SFElegance.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4798",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "hnb-4807",
    "bank": "HNB",
    "merchant": "Sunimals Handloom",
@@ -18405,46 +18143,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "hnb-4872",
-   "bank": "HNB",
-   "merchant": "TKS Fashion",
-   "discount": "15% off",
-   "description": "15% off at TKS Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TKS%20Fashion/TKSFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4872",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4873",
-   "bank": "HNB",
-   "merchant": "TKS Fashion",
-   "discount": "10% off",
-   "description": "10% off at TKS Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-27",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/TKS%20Fashion/TKSFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4873",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "hnb-4882",
    "bank": "HNB",
    "merchant": "MOLLY FASHION CIRCLE",
@@ -18463,46 +18161,6 @@
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4882",
    "updated_at": "",
    "end_date": "2026-12-28",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4888",
-   "bank": "HNB",
-   "merchant": "Rashmi Dress Point",
-   "discount": "25% off",
-   "description": "25% off at Rashmi Dress Point",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-26 & 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Rashmi%20Dress%20Point/RashmiDressPoint.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4888",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4889",
-   "bank": "HNB",
-   "merchant": "Rashmi Dress Point",
-   "discount": "15% off",
-   "description": "15% off at Rashmi Dress Point",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-26 & 2026-12-27",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Rashmi%20Dress%20Point/RashmiDressPoint.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4889",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": "2026-12-05"
   },
   {
@@ -23648,48 +23306,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-dsi-premier",
-   "bank": "Seylan Bank",
-   "merchant": "DSI OFFER",
-   "discount": "25% off",
-   "description": "Upto 25% off on total bill for Credit Card & 10% off for Debit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-26 to 2026-12-27",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/LyGgf9Jts7oehJvo8CFx5XP4izcr__DSI%20PREMIER.jpg",
-   "source_url": "https://www.seylan.lk/promotions/cards/shoes-accessories/dsi-premier",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-galis-1_",
-   "bank": "Seylan Bank",
-   "merchant": "GALIS",
-   "discount": "20% off",
-   "description": "20% off for Seylan Credit Cards & 10% Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-26 to 2026-12-27",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/GALIS-LINGERIE.jpg",
-   "source_url": "https://www.seylan.lk/galis-1_",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-piyarathna-tex",
    "bank": "Seylan Bank",
    "merchant": "Piyarathna Tex",
@@ -25243,68 +24859,6 @@
    "source_url": "https://www.seylan.lk/oak-ray-hotels-resorts-1",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-hemantha-textiles-1",
-   "bank": "Seylan Bank",
-   "merchant": "HEMANTHA TEXTILES",
-   "discount": "25% off",
-   "description": "25% off on total bill for Credit & 10% off for Debit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-13 to 2026-12-27",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/HEMANTHA-TEX.jpg",
-   "source_url": "https://www.seylan.lk/hemantha-textiles-1",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-opal-1",
-   "bank": "Seylan Bank",
-   "merchant": "OPAL",
-   "discount": "25% off",
-   "description": "25% off on total bill for Credit & 10% off for Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-13 to 2026-12-27",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/OPAL.jpg",
-   "source_url": "https://www.seylan.lk/opal-1",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-tiyana-fashion-1",
-   "bank": "Seylan Bank",
-   "merchant": "Tiyana Fashion",
-   "discount": "15% off",
-   "description": "15% off with your Seylan Credit Cards...",
-   "category": "Fashion",
-   "city": "",
-   "period": "2026-12-24 to 2026-12-27",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1773216221_69b121dd040c2_New-Project-(36).jpg",
-   "source_url": "https://www.seylan.lk/tiyana-fashion-1",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -29142,78 +28696,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "ntb-up-to-15-savings-7",
-   "bank": "Nations Trust",
-   "merchant": "DSI Premier",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at DSI Premier",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3322/images.png",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-7",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-25-savings-6",
-   "bank": "Nations Trust",
-   "merchant": "Tony Pelle",
-   "discount": "Up to 25% Savings",
-   "description": "Up to 25% Savings at Tony Pelle",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 24, 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3293/New-Project-(58).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-25-savings-6",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-25-savings-2",
-   "bank": "Nations Trust",
-   "merchant": "Kelly Felder",
-   "discount": "25% Savings",
-   "description": "25% Savings at Kelly Felder",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 and 27 December",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4236/New-Project-(18).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/25-savings-2",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-10-savings-8",
-   "bank": "Nations Trust",
-   "merchant": "Double XL",
-   "discount": "10% Savings",
-   "description": "10% Savings at Double XL",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 25 to 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3677/New-Project---2026-11-08T215759.971.jpg",
-   "source_url": "https://www.nationstrust.com/promotions/10-savings-8",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-25-savings-11",
    "bank": "Nations Trust",
    "merchant": "Thirteen. Thirtyone",
@@ -29229,42 +28711,6 @@
    "source_url": "https://www.nationstrust.com/promotions/25-savings-11",
    "updated_at": "",
    "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-10-savings-9",
-   "bank": "Nations Trust",
-   "merchant": "Fabindia",
-   "discount": "10% Savings",
-   "description": "10% Savings at Fabindia",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 25, 26 and 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3521/New-Project-(94).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/10-savings-9",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-20-savings-50",
-   "bank": "Nations Trust",
-   "merchant": "Sting",
-   "discount": "20% Savings",
-   "description": "20% Savings at Sting",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 21, 22, 25, 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3519/New-Project-(91).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-50",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -29286,24 +28732,6 @@
    "first_seen": ""
   },
   {
-   "id": "ntb-15-savings-31",
-   "bank": "Nations Trust",
-   "merchant": "Mags Collection",
-   "discount": "15% Savings",
-   "description": "15% Savings at Mags Collection",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3510/New-Project-(68).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/15-savings-31",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "ntb-20-savings-52",
    "bank": "Nations Trust",
    "merchant": "Arienti",
@@ -29320,204 +28748,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ntb-10-savings-10",
-   "bank": "Nations Trust",
-   "merchant": "Prasad Fashion Square",
-   "discount": "10% Savings",
-   "description": "10% Savings at Prasad Fashion Square",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3316/New-Project-(26).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/10-savings-10",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-10-savings-11",
-   "bank": "Nations Trust",
-   "merchant": "Prasad Textiles",
-   "discount": "10% Savings",
-   "description": "10% Savings at Prasad Textiles",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3314/New-Project-(24).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/10-savings-11",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-15-savings-4",
-   "bank": "Nations Trust",
-   "merchant": "Asics",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at Asics",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3345/New-Project-(38).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-4",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-15-savings-5",
-   "bank": "Nations Trust",
-   "merchant": "AVI",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at AVI",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3333/New-Project-(37).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-5",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-15-savings-6",
-   "bank": "Nations Trust",
-   "merchant": "DSI",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at DSI",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3324/New-Project-(32).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-6",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-15-savings-8",
-   "bank": "Nations Trust",
-   "merchant": "PUMA",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at PUMA",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3300/images-(5).png",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-8",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-15-savings-9",
-   "bank": "Nations Trust",
-   "merchant": "Infinity Fashion",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at Infinity Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 & 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3319/Infinity_Logo.png",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-9",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-up-to-15-savings-11",
-   "bank": "Nations Trust",
-   "merchant": "U.S. Polo Assn.",
-   "discount": "Up to 15% Savings",
-   "description": "Up to 15% Savings at U.S. Polo Assn.",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 26 and 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3299/New-Project-(23).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/up-to-15-savings-11",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "ntb-20-savings-68",
-   "bank": "Nations Trust",
-   "merchant": "Birkenstock",
-   "discount": "20% Savings",
-   "description": "20% Savings at Birkenstock",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 24 to 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4237/New-Project-(19).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-68",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "ntb-20-savings-36",
-   "bank": "Nations Trust",
-   "merchant": "Wilson",
-   "discount": "20% Savings",
-   "description": "20% Savings at Wilson",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 24 to 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4254/New-Project-(27).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/20-savings-36",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "ntb-10-savings-20",
-   "bank": "Nations Trust",
-   "merchant": "K.L.P. Heaven City",
-   "discount": "10% Savings",
-   "description": "10% Savings at K.L.P. Heaven City",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 23 to 27 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/4175/New-Project-(9).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/10-savings-20",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "ntb-30-savings-8",
@@ -32753,27 +31983,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "boc-softlogic-glomark",
-   "bank": "BOC",
-   "merchant": "Softlogic Glomark",
-   "discount": "25% OFF*",
-   "description": "25% off on Total Bill for BOC Credit Cards & 15% off for Debit Cards On 13th & 27th December 2026 | In-Stores & Online",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Until 27 Dec 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/4595/media-230429121625.JPG",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/supermarkets/softlogic-glomark/product",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "boc-keells",
    "bank": "BOC",
    "merchant": "Keells",
@@ -34614,27 +33823,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-110",
-   "bank": "NDB",
-   "merchant": "The Factory Outlet (TFO)",
-   "discount": "20% Savings",
-   "description": "20% Savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/f3953901-485f-4e25-86a2-a087fb2149f3_whatsapp-image-2024-11-20-at-10.23.49-am-(10).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/110",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "ndb-235",
    "bank": "NDB",
    "merchant": "Nawaloka Hospital",
@@ -35917,48 +35105,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-116",
-   "bank": "NDB",
-   "merchant": "Envoy Mansion",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/97e50526-b441-4fff-8f86-696a2ce858cb_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/116",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "ndb-118",
-   "bank": "NDB",
-   "merchant": "Prasad Textile",
-   "discount": "10% Savings",
-   "description": "10% Savings on Credit & Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/a576504b-6f5a-4ba5-9003-187b552177ed_whatsapp-image-2024-11-20-at-10.23.49-am-(10).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/118",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "ndb-176",
    "bank": "NDB",
    "merchant": "Sting",
@@ -36219,27 +35365,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "ndb-119",
-   "bank": "NDB",
-   "merchant": "Prasad Fashion Square",
-   "discount": "10% Savings",
-   "description": "10% Savings on Credit & Debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e6ce8d08-34ee-4a2c-a486-611e15b96e95_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/119",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "ndb-441",
    "bank": "NDB",
    "merchant": "Siddhalepa Clinic",
@@ -36278,27 +35403,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "ndb-117",
-   "bank": "NDB",
-   "merchant": "Hameedia",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/9d469c17-59ea-4a17-ba0b-591e996594a2_whatsapp-image-2024-11-20-at-10.23.49-am-(5).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/117",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-24"
   },
   {
    "id": "ndb-313",
@@ -36422,27 +35526,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-122",
-   "bank": "NDB",
-   "merchant": "Signature",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit Cards & 10% Savings on Debit Cards",
-   "category": "Other",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/5f9eae87-1ea0-4f53-90ba-0d5ec39120e7_whatsapp-image-2024-11-20-at-10.23.49-am-(6).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/122",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-24"
   },
   {
    "id": "ndb-214",
@@ -37204,6 +36287,26 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "peoples-amaya-hills-kandy-30-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Amaya Hills - Kandy",
+   "discount": "Up to 38% off",
+   "description": "Up to 38% off at Amaya Hills - Kandy with Peoples Bank credit cards",
+   "category": "Hotels",
+   "city": "",
+   "period": "From November 25, 2026 to January 31, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2023/10/Amaya-Hills.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/amaya-hills-kandy-30-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "peoples-oak-ray-regency-kandy-up-to-25-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Oak Ray Regency - Kandy",
@@ -37381,26 +36484,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/oak-ray-tea-bush-ramboda-up-to-25-off-credit/",
    "updated_at": "",
    "end_date": "2027-04-30",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "peoples-amaya-hills-kandy-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaya Hills - Kandy",
-   "discount": "Up to 38% off",
-   "description": "Up to 38% off at Amaya Hills - Kandy with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to January 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2023/10/Amaya-Hills.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaya-hills-kandy-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
    "first_seen": "2026-12-03"
   },
   {
@@ -37924,26 +37007,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "peoples-weekend-high-tea-at-cinnamon-red-colombo-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Weekend High Tea at Cinnamon Red Colombo",
-   "discount": "30% off",
-   "description": "30% off at Weekend High Tea at Cinnamon Red Colombo with Peoples Bank credit cards",
-   "category": "Dining",
-   "city": "",
-   "period": "Till December 27, 2026 (Weekend Only)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/10/Cinnamon_Red.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/weekend-high-tea-at-cinnamon-red-colombo-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-11-25"
   },
   {
    "id": "peoples-boardwalk-by-waters-edge-20-off-credit",
@@ -39007,26 +38070,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-piyarathna-tex-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Piyarathna Tex",
-   "discount": "30% off",
-   "description": "30% off at Piyarathna Tex with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(23rd, 26th & 27th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/piyarathna.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/piyarathna-tex-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-fashion-enuli-30-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Fashion Enuli",
@@ -39124,46 +38167,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/isira-fashion-25-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-28",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-g-c-s-fashion-polonnaruwa-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "G C S Fashion - Polonnaruwa",
-   "discount": "25% off",
-   "description": "25% off at G C S Fashion - Polonnaruwa with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 24, 2026 to December 27, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/GCS.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/g-c-s-fashion-polonnaruwa-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-galle-city-stores-polonnaruwa-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Galle City Stores - Polonnaruwa",
-   "discount": "25% off",
-   "description": "25% off at Galle City Stores - Polonnaruwa with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 24, 2026 to December 27, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Galle-City-Stores.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/galle-city-stores-polonnaruwa-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -39294,7 +38297,7 @@
    "description": "20% off at Hemara Rich Look - Galle with Peoples Bank credit cards",
    "category": "Fashion",
    "city": "",
-   "period": "(28th & 31st December 2026)",
+   "period": "From December 28, 2026 to December 31, 2026",
    "card_types": [
     "credit"
    ],
@@ -39304,86 +38307,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/hemara-rich-look-galle-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-diliganzcolpetty-gampaha-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Diliganz(Colpetty & Gampaha)",
-   "discount": "20% off",
-   "description": "20% off at Diliganz(Colpetty & Gampaha) with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 26, 2026 to December 27, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/Damro_Diliganz.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/diliganzcolpetty-gampaha-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-diralicolpetty-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Dirali(Colpetty)",
-   "discount": "20% off",
-   "description": "20% off at Dirali(Colpetty) with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 26, 2026 to December 27, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Dirali.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/diralicolpetty-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tiyana-fashion-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Tiyana Fashion",
-   "discount": "20% off",
-   "description": "20% off at Tiyana Fashion with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "( 22nd & 27th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Tiyana-Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tiyana-fashion-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tiyana-big-city-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Tiyana Big City",
-   "discount": "20% off",
-   "description": "20% off at Tiyana Big City with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "( 22nd & 27th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Tiyana-Big-City.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tiyana-big-city-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -39484,26 +38407,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/jia-moda-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-outfit-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Outfit",
-   "discount": "20% off",
-   "description": "20% off at Outfit with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(20th & 27th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/03/Outfit-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/outfit-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -39628,26 +38531,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-piyarathna-tex-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Piyarathna Tex",
-   "discount": "10% off",
-   "description": "10% off at Piyarathna Tex with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(23rd, 26th & 27th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/piyarathna.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/piyarathna-tex-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-saman-mal-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Saman Mal",
@@ -39688,46 +38571,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-diliganzcolpetty-gampaha-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Diliganz(Colpetty & Gampaha)",
-   "discount": "10% off",
-   "description": "10% off at Diliganz(Colpetty & Gampaha) with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 26, 2026 to December 27, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/Damro_Diliganz.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/diliganzcolpetty-gampaha-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-diralicolpetty-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Dirali(Colpetty)",
-   "discount": "10% off",
-   "description": "10% off at Dirali(Colpetty) with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 26, 2026 to December 27, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Dirali.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/diralicolpetty-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-isira-fashion-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Isira Fashion",
@@ -39748,46 +38591,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-tiyana-fashion-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Tiyana Fashion",
-   "discount": "10% off",
-   "description": "10% off at Tiyana Fashion with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "( 22nd & 27th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Tiyana-Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tiyana-fashion-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-tiyana-big-city-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Tiyana Big City",
-   "discount": "10% off",
-   "description": "10% off at Tiyana Big City with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "( 22nd & 27th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Tiyana-Big-City.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/tiyana-big-city-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-cool-planet-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Cool Planet",
@@ -39805,46 +38608,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/cool-planet-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-g-c-s-fashion-polonnaruwa-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "G C S Fashion - Polonnaruwa",
-   "discount": "10% off",
-   "description": "10% off at G C S Fashion - Polonnaruwa with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 24, 2026 to December 27, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/GCS.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/g-c-s-fashion-polonnaruwa-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-galle-city-stores-polonnaruwa-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Galle City Stores - Polonnaruwa",
-   "discount": "10% off",
-   "description": "10% off at Galle City Stores - Polonnaruwa with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 24, 2026 to December 27, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Galle-City-Stores.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/galle-city-stores-polonnaruwa-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -39885,26 +38648,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/rich-look-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-jump-clothing-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Jump Clothing",
-   "discount": "10% off",
-   "description": "10% off at Jump Clothing with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "From December 25, 2026 to December 27, 2026",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/Jump_Clothing-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/jump-clothing-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -40048,26 +38791,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-outfit-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Outfit",
-   "discount": "10% off",
-   "description": "10% off at Outfit with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(20th & 27th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/03/Outfit-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/outfit-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-forever-21-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Forever 21",
@@ -40185,26 +38908,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/www-giggles-lk-25-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-28",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-www-jumpclothing-lk-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "www.jumpclothing.lk",
-   "discount": "20% off",
-   "description": "20% off at www.jumpclothing.lk with Peoples Bank credit cards",
-   "category": "Online",
-   "city": "",
-   "period": "From December 25, 2026 to December 27, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/Jump_Clothing-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/www-jumpclothing-lk-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": ""
   },
   {
@@ -41120,6 +39823,1442 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-fantazy-by-race-course-restaurant",
+   "bank": "DFCC",
+   "merchant": "Fantazy by Race Course Restaurant - Colombo 07 for bills over Rs. 7,500/-",
+   "discount": "15%",
+   "description": "15% Savings on food at Fantazy by Race Course Restaurant - Colombo 07 for bills over Rs. 7,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "14th to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/31c4b399-10cb-4ce7-af0a-23caf214f2cb/Racecourse.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/fantazy-by-race-course-restaurant",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-hilton-colombo-1",
+   "bank": "DFCC",
+   "merchant": "Hilton Colombo",
+   "discount": "Up to 25%",
+   "description": "Up to 25% Savings at Hilton Colombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "01st to 30th December 2026 (Blackout Dates: 24th & 25th December)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/916050f6-d99c-44e5-a576-3abd9b8e4d62/Hiltoncolombo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/hilton-colombo-1",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-pullman-colombo-downtown",
+   "bank": "DFCC",
+   "merchant": "Pullman Colombo DownTown",
+   "discount": "Up to 20%",
+   "description": "Up to 20% Savings on Lunch and Dinner at Pullman Colombo DownTown. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0f1483af-6b4d-44ec-88e0-d4eed4e5397f/Pullman-Logo2.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/pullman-colombo-downtown",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-the-blue-water-hotel-seven-seas-restaurant",
+   "bank": "DFCC",
+   "merchant": "The Blue Water Hotel - Seven Seas Restaurant",
+   "discount": "Up to 50%",
+   "description": "Up to 50% Savings on dine-in at The Blue Water Hotel - Seven Seas Restaurant. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c2a5b398-4f9a-4de6-88b2-1fae5edacff6/TheBlueWaterResortSpa.PNG",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-blue-water-hotel-seven-seas-restaurant",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-radisson-hotel-colombo",
+   "bank": "DFCC",
+   "merchant": "Radisson Hotel - Colombo",
+   "discount": "20%",
+   "description": "20% Savings on Dinner buffets for minimum 2 Pax at Radisson Hotel - Colombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 30th December 2026 (7:00 PM - 10:30 PM)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5b404dac-c836-4320-a571-40752783964e/RadissonHotelColombo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-hotel-colombo",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-radisson-hotel-kandy",
+   "bank": "DFCC",
+   "merchant": "Radisson Hotel - Kandy",
+   "discount": "20%",
+   "description": "20% Savings on Dinner buffets for minimum 2 Pax at Radisson Hotel - Kandy. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 30th December 2026 (7:00 PM - 10:30 PM)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c3c3238c-e397-4ee7-b776-68f1bee0d6b2/RadissonHotelKandy.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-hotel-kandy",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-radisson-blu-resort-galle",
+   "bank": "DFCC",
+   "merchant": "Radisson Blu Resort Galle",
+   "discount": "20%",
+   "description": "20% Savings on Dinner buffets for minimum 2 Pax at Radisson Blu Resort Galle. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 30th December 2026 (7:00 PM - 10:30 PM)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d4ae3075-fd03-4b98-93e9-f9686d0a03fa/RadissonBluResortGalle1.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-blu-resort-galle",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-maradha-colombo",
+   "bank": "DFCC",
+   "merchant": "MaRadha Colombo for bills above Rs. 20,000/-",
+   "discount": "15%",
+   "description": "15% Savings on dine-in at MaRadha Colombo for bills above Rs. 20,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dfc288c1-5428-4a62-970e-8665806ef76a/Maradha.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/maradha-colombo",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-the-emperor-s-den",
+   "bank": "DFCC",
+   "merchant": "Emperor's Den - Colombo 03 for bills above Rs. 5,000/-",
+   "discount": "15%",
+   "description": "15% Savings on dine-in at Emperor's Den - Colombo 03 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ea9d983a-7f76-4b74-a1b0-0699aff11d43/TheEmperorsDen-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-emperor-s-den",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-cafe-kinross",
+   "bank": "DFCC",
+   "merchant": "Cafe Kinross for bills above Rs. 2,500/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Cafe Kinross for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "16th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d4c1a5fa-7efe-41af-98ae-b3ea47c6a5d3/Kinross.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cafe-kinross",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-great-wall-restaurants",
+   "bank": "DFCC",
+   "merchant": "Great Wall Restaurants for bills above Rs.3,000/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Great Wall Restaurants for bills above Rs.3,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/09bf302f-229e-417c-8549-d7dc17aa1bd8/Greatwallrestaurants-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/great-wall-restaurants",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-allstar-sports-lounge",
+   "bank": "DFCC",
+   "merchant": "AllStar Sports Lounge - Colombo 07 for bills above Rs. 3,000/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at AllStar Sports Lounge - Colombo 07 for bills above Rs. 3,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c3d15766-d243-4f8e-9c9d-915a69c90a5e/Image3.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/allstar-sports-lounge",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-carnival-ice-cream-colombo-03",
+   "bank": "DFCC",
+   "merchant": "Carnival Ice Cream – Colombo 03 for bills above Rs. 1,500/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Carnival Ice Cream – Colombo 03 for bills above Rs. 1,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid from 15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/474b8a40-4856-4a42-9cb1-9c61bb94c138/Carnivallogo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/carnival-ice-cream-colombo-03",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-siam-house",
+   "bank": "DFCC",
+   "merchant": "Siam House for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Siam House for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Monday to Thursday from 16th November to 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1164f7c0-3d28-4032-809b-0d2ba91cab3a/Siamhouse.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/siam-house",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-colombo-steak-house",
+   "bank": "DFCC",
+   "merchant": "Colombo Steak House",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Colombo Steak House. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Monday to Thursday from 16th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fc002172-0e61-4e6e-8daa-be88f38480ec/Stekhouse.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/colombo-steak-house",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-crystal-jade",
+   "bank": "DFCC",
+   "merchant": "Crystal Jade - One Galle Face Mall",
+   "discount": "25%",
+   "description": "25% Savings at Crystal Jade - One Galle Face Mall. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Tuesday from 01st to 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8bc6c0dc-85bc-43ee-8b0b-e99fb4467c48/Crystal-Jade.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crystal-jade",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-burger-king",
+   "bank": "DFCC",
+   "merchant": "Burger King",
+   "discount": "25%",
+   "description": "25% Savings at Burger King. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Tuesday from 01st to 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8d13f3af-eb69-48ad-bc6c-12b315fe00d4/Burger-King.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/burger-king",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-baskin-robbins",
+   "bank": "DFCC",
+   "merchant": "Baskin Robbins",
+   "discount": "25%",
+   "description": "25% Savings at Baskin Robbins. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Tuesday from 01st to 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dfdda8c1-22e1-42fc-b412-bf4ea1178c76/Baskin-Robbins.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/baskin-robbins",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-popeyes",
+   "bank": "DFCC",
+   "merchant": "POPEYES",
+   "discount": "25%",
+   "description": "25% Savings at POPEYES. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Tuesday from 01st to 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6d72ba78-0fe1-49a0-957f-5ccc960e5360/Popeyes.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/popeyes",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-delifrance",
+   "bank": "DFCC",
+   "merchant": "Delifrance for bills above Rs. 2,500/-",
+   "discount": "25%",
+   "description": "25% Savings at Delifrance for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Tuesday from 01st to 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5ad8a3b7-267e-41ba-8e43-0b6bf4780886/Delifrance.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/delifrance",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-subway",
+   "bank": "DFCC",
+   "merchant": "Subway",
+   "discount": "25%",
+   "description": "25% Savings at Subway. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Tuesday from 01st to 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/42c7e0bb-74aa-4cb0-acae-28bc80ce89d1/Subway.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/subway",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-domino-s-pizza",
+   "bank": "DFCC",
+   "merchant": "Domino’s Pizza for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Domino’s Pizza for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Wednesday from 18th November to 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c90bc249-53b3-403d-b499-4e60f3db160f/Dominos.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/domino-s-pizza",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-kfc",
+   "bank": "DFCC",
+   "merchant": "KFC for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in and takeaway at KFC for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 19th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/528b75ba-e765-4a44-a74d-8abf8d89955c/kfc.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kfc",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-shangri-la-colombo",
+   "bank": "DFCC",
+   "merchant": "Central Restaurant, Shangri-La Colombo",
+   "discount": "20%",
+   "description": "20% Savings on the lunch and dinner buffet at Central Restaurant, Shangri-La Colombo. Offer valid on DFCC Visa Signature, Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid every Thursday from 01st June 2026 to 31st May 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c1e25b7f-0d62-45a4-9fdd-d0b69485dcfc/ShangriLacolombo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/shangri-la-colombo",
+   "updated_at": "",
+   "end_date": "2027-05-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-tilapiya-colombo",
+   "bank": "DFCC",
+   "merchant": "Tilapiya - Colombo",
+   "discount": "15%",
+   "description": "15% Savings on Lunch - À la carte menu at Tilapiya - Colombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7576da21-0ca5-468f-8920-92a4cf16b5f5/Tilapiya.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tilapiya-colombo",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-galle-face-hotel",
+   "bank": "DFCC",
+   "merchant": "Galle Face Hotel - 1864 Limited Edition with DFCC Mastercard Credit Cards",
+   "discount": "15%",
+   "description": "15% Savings dine-in at Galle Face Hotel - 1864 Limited Edition with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/00d4370b-8777-4a88-b171-be9f8d67eef2/1864LimitedEdition-GalleFaceHotel_05c6df17-5a72-4ad4-8087-4e0247e44c8b.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/galle-face-hotel",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-galle-face-hotel-2",
+   "bank": "DFCC",
+   "merchant": "Galle Face Hotel - Travellers' Bar with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Galle Face Hotel - Travellers' Bar with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3d0b72f3-5c9a-456a-9815-44e04cc6d9d8/TravellersBar-GalleFaceHotel_84aded9c-7c76-4156-a4e3-0f1d099c18eb.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/galle-face-hotel-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-galle-face-hotel-in-on-the-green",
+   "bank": "DFCC",
+   "merchant": "Galle Face Hotel - In...on the Green with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Galle Face Hotel - In...on the Green with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2d7cea23-b051-4066-9ff8-1bda4a6f9ef7/GalleFacehotel-InOnTheGreen1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/galle-face-hotel-in-on-the-green",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-galle-face-hotel-king-of-the-mambo",
+   "bank": "DFCC",
+   "merchant": "Galle Face Hotel - King of the Mambo with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Galle Face Hotel - King of the Mambo with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5928fe88-f99a-4cff-b185-8e4e048957b1/Screenshot_6-10-2026_133019_.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/galle-face-hotel-king-of-the-mambo",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-galle-face-hotel-firebeach",
+   "bank": "DFCC",
+   "merchant": "Galle Face Hotel - Firebeach with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Galle Face Hotel - Firebeach with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9e2a60cb-214d-4f85-b829-7eabce761bd3/firebeach-updated_logo_15042111.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/galle-face-hotel-firebeach",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-oasis-lounge-ramada-by-wyndham-colombo",
+   "bank": "DFCC",
+   "merchant": "Oasis Lounge, Ramada by Wyndham Colombo",
+   "discount": "20%",
+   "description": "20% Savings on food and beverage at Oasis Lounge, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1b9ca160-048d-4602-a684-4ff865ad1447/OasisLounge.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/oasis-lounge-ramada-by-wyndham-colombo",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-mizu-japnese-fusion-ramada-by-wyndham-colombo",
+   "bank": "DFCC",
+   "merchant": "Mizu Japanese Fusion, Ramada by Wyndham Colombo",
+   "discount": "20%",
+   "description": "20% Savings on Food & Beverages at Mizu Japanese Fusion, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7eb27bda-7f47-4b71-8bba-fd54b2b98e8d/MizuJapaneseFusion.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/mizu-japnese-fusion-ramada-by-wyndham-colombo",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-mitsi-s-delicacies",
+   "bank": "DFCC",
+   "merchant": "Mitsi’s Delicacies",
+   "discount": "20%",
+   "description": "20% Savings on Total Bill at Mitsi’s Delicacies. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 28th February 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/38dba52a-cacd-4c54-b437-77abe1742d99/Mitsislogo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/mitsi-s-delicacies",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-gardenia-coffeshop-ramada-by-wyndham-colombo",
+   "bank": "DFCC",
+   "merchant": "Gardenia Coffeshop, Ramada by Wyndham Colombo",
+   "discount": "20%",
+   "description": "20% Savings on food and beverage at Gardenia Coffeshop, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/706004a2-5cc6-4825-9a8d-c2b7660e8dc3/GardeniaCoffeeShop1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/gardenia-coffeshop-ramada-by-wyndham-colombo",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-the-secret-garden-ramada-by-wyndham-colombo",
+   "bank": "DFCC",
+   "merchant": "The Secret Garden, Ramada by Wyndham Colombo",
+   "discount": "20%",
+   "description": "20% Savings on food and beverage at The Secret Garden, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2b508f86-5501-442d-81d7-d6ef65bbfa25/SecretGardenLogo1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-secret-garden-ramada-by-wyndham-colombo",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-cocktail-bar-and-restaurant",
+   "bank": "DFCC",
+   "merchant": "at Shoulders Cocktail Bar & Restaurant for orders above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "Enjoy 20% Savings at at Shoulders Cocktail Bar & Restaurant for orders above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 28th February 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/48310b67-a0fb-4751-8673-aa2d46ca5dd7/ShouldersLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cocktail-bar-and-restaurant",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-the-bayleaf-restaurant",
+   "bank": "DFCC",
+   "merchant": "at The Bayleaf for orders above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "Enjoy 20% Savings at at The Bayleaf for orders above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 28th February 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/42c67435-231c-43dd-8194-89e0f32c259d/Bayleaf.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-bayleaf-restaurant",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-the-sponge",
+   "bank": "DFCC",
+   "merchant": "Sponge Pastry",
+   "discount": "",
+   "description": "Buy One Get One Free on the High Tea Platter at Sponge Pastry. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 28th February 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/eacb057f-68b2-4fdf-acdb-46fd1eb899b7/SpongeLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-sponge",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-the-emperor-s-den-2",
+   "bank": "DFCC",
+   "merchant": "The Emperor's Den with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at The Emperor's Den with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a09a7fd5-92ec-4ded-9a4b-3f200eff9f39/TheEmperorsDen-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-emperor-s-den-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-the-love-bar-at-flamingo-house",
+   "bank": "DFCC",
+   "merchant": "The Love Bar Flamingo House",
+   "discount": "25%",
+   "description": "25% Savings on Total Bill at The Love Bar Flamingo House. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 28th February 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8a6c0a7a-f67d-468f-984d-625479e0af52/LoveBarLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-love-bar-at-flamingo-house",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-bommu-rooftop-radisson-hotel-kandy",
+   "bank": "DFCC",
+   "merchant": "Bommu Rooftop, Radisson Hotel Kandy",
+   "discount": "20%",
+   "description": "20% Savings on Food & Soft Beverages at Bommu Rooftop, Radisson Hotel Kandy. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/68c24d60-97c7-4893-ba0b-3ecaa4f7aa8c/BommuRooftop-Kandy.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bommu-rooftop-radisson-hotel-kandy",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-solo-bowl",
+   "bank": "DFCC",
+   "merchant": "Solo Bowl for bills above Rs. 2,500/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Solo Bowl for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Monday from 16th November to 28th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/e4301847-c50f-47d0-95d9-52ff3f450603/Solo-Bowl.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/solo-bowl",
+   "updated_at": "",
+   "end_date": "2026-12-28",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-arabian-vibes",
+   "bank": "DFCC",
+   "merchant": "Arabian Vibes",
+   "discount": "20%",
+   "description": "20% Savings on Total Bill at Arabian Vibes. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 28th February 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d830b9d4-e167-4205-9584-f2f5a506829d/Arabian-vibeslogo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/arabian-vibes",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-indian-affair",
+   "bank": "DFCC",
+   "merchant": "Indian Affair for bills above Rs. 2,500/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Indian Affair for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Monday from 16th November to 28th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f88e2331-9cfd-4b77-a337-2e2584f1eb63/Indian-Affair.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/indian-affair",
+   "updated_at": "",
+   "end_date": "2026-12-28",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-full-r-burger",
+   "bank": "DFCC",
+   "merchant": "Full'r Burgers for bills above Rs. 2,500/-",
+   "discount": "20%",
+   "description": "20% Savings on dine-in at Full'r Burgers for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Monday from 16th November to 28th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4b5be6db-68c7-4c73-9f14-cfb0d18f1f9a/Fullr-Web.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/full-r-burger",
+   "updated_at": "",
+   "end_date": "2026-12-28",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-autarch-colombo-2",
+   "bank": "DFCC",
+   "merchant": "Café Colombo with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at Café Colombo with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/57e3ec04-6c8a-4c53-aec2-920998dee1df/Autarch-Logo1.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/autarch-colombo-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-tabe-2",
+   "bank": "DFCC",
+   "merchant": "Tabe with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at Tabe with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a829fd77-ed99-43d4-aa8f-2ec11e6f4722/Tabe-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tabe-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-humans-negombo-2",
+   "bank": "DFCC",
+   "merchant": "Humans Negombo with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at Humans Negombo with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d6ebe8f4-d516-4662-9e63-2cd0a5483556/HumansNagombo-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/humans-negombo-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-indigo-bar-2",
+   "bank": "DFCC",
+   "merchant": "Indigo Bar with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at Indigo Bar with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d2383002-046c-4517-97a7-003d02be604c/IndigoBar-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/indigo-bar-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-fortyard-cafe-by-yara-2",
+   "bank": "DFCC",
+   "merchant": "FortYard Cafe by Yara with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at FortYard Cafe by Yara with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/eff71cb4-ea30-478a-91f1-0f24ec4c4865/FortYardCafebyYara-Logo1.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/fortyard-cafe-by-yara-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-catamaran-surf-and-karaoke-restaurant-2",
+   "bank": "DFCC",
+   "merchant": "Catamaran Surf & Karaoke Restaurant with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at Catamaran Surf & Karaoke Restaurant with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ad1b561c-1bd2-4c9d-8c4c-ab510b3941d9/CatamaranSurfKaraokeRestaurant-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/catamaran-surf-and-karaoke-restaurant-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-gloria-grand-restaurant-2",
+   "bank": "DFCC",
+   "merchant": "Gloria Grand Restaurant with DFCC Mastercard Credit Card",
+   "discount": "15%",
+   "description": "Enjoy 15% Savings dine-in at Gloria Grand Restaurant with DFCC Mastercard Credit Card.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dda19c5a-0da5-4e6a-9d86-4ee9cae2a93c/GloriaGrandRestaurant-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/gloria-grand-restaurant-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-a-and-m-cupcakes",
+   "bank": "DFCC",
+   "merchant": "A & M Cupcake",
+   "discount": "20%",
+   "description": "20% Savings on beverages at A & M Cupcake. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9cdc38e1-44b9-4091-8a1b-d17efe45d6bc/AM.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/a-and-m-cupcakes",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-the-commons-2",
+   "bank": "DFCC",
+   "merchant": "The Commons",
+   "discount": "15%",
+   "description": "15% savings on the total bill for bills above Rs. 4,000/- at The Commons. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1dcf6bda-12d1-4533-ba7d-6301b43b5f0c/TheCommonslogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-commons-2",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-menya-hanabi-colombo",
+   "bank": "DFCC",
+   "merchant": "Menya Hanabi - Colombo",
+   "discount": "20%",
+   "description": "20% Savings on total bill at Menya Hanabi - Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ab98fb1a-6013-4de4-a2fe-3f7c663d4560/MenyaHanabi.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/menya-hanabi-colombo",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-london-house-of-coffee-3",
+   "bank": "DFCC",
+   "merchant": "London House of Coffee with DFCC Mastercard Credit Cards",
+   "discount": "15%",
+   "description": "15% Savings dine-in at London House of Coffee with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cdc2b6d5-a0e5-48dd-a019-35300f367518/LondonHouseofCoffee-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/london-house-of-coffee-3",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-el-barrio-tapas-and-wine-bar-2",
+   "bank": "DFCC",
+   "merchant": "El Barrio - Tapas & Wine Bar with DFCC Mastercard Credit Cards",
+   "discount": "15%",
+   "description": "15% Savings dine-in at El Barrio - Tapas & Wine Bar with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecbae7b8-03cb-478e-a3b3-220d503f2062/ElBarrio-TapasWineBar-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/el-barrio-tapas-and-wine-bar-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-fusion-radisson-blu-resort-galle",
+   "bank": "DFCC",
+   "merchant": "Fusion, Radisson Blu Resort Galle",
+   "discount": "20%",
+   "description": "20% Savings on food and soft beverages at Fusion, Radisson Blu Resort Galle. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1c4cee11-d5ad-40ef-b8af-893c12df5d5a/Fusion14Logo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/fusion-radisson-blu-resort-galle",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-cafe-colombo",
+   "bank": "DFCC",
+   "merchant": "Café Colombo with DFCC Mastercard Credit Cards",
+   "discount": "20%",
+   "description": "20% Savings dine-in at Café Colombo with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9bd4b9c2-2905-4b45-8ea8-1c592ad42e6a/Cafe_Colombo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cafe-colombo",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-arabian-vibes-2",
+   "bank": "DFCC",
+   "merchant": "Arabian Vibes with DFCC Mastercard Credit Cards",
+   "discount": "15%",
+   "description": "15% Savings dine-in at Arabian Vibes with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/daa85223-d7a8-45a2-a5b3-48f0f083a40b/ArabianVibes-Logo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/arabian-vibes-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-hangla-the-ocean-lounge",
+   "bank": "DFCC",
+   "merchant": "HANGLA - The Ocean Lounge with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at HANGLA - The Ocean Lounge with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b42fd380-ca7c-432c-ab57-c41e2da276d7/Hangla-Logo.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/hangla-the-ocean-lounge",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-the-love-bar-at-flamingo-house-2",
+   "bank": "DFCC",
+   "merchant": "The Love Bar at Flamingo House with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at The Love Bar at Flamingo House with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8b5966e9-d848-40a4-9a87-93dfebd4d41a/TheLoveBar1.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-love-bar-at-flamingo-house-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-rhythm-and-blues",
+   "bank": "DFCC",
+   "merchant": "Rhythm & Blues with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Rhythm & Blues with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3c8ce6e1-252a-4cad-9c02-4259581abbf8/RB.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/rhythm-and-blues",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-blooming-breakfast-resto-bar-and-cafe",
+   "bank": "DFCC",
+   "merchant": "Blooming Breakfast Resto Bar & Café with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Blooming Breakfast Resto Bar & Café with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/89032ab7-f8e5-4805-92bc-ce27550bd2bb/BloomingBreakfast.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/blooming-breakfast-resto-bar-and-cafe",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-tilapiya-colombo-2",
+   "bank": "DFCC",
+   "merchant": "Tilapiya Colombo with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Tilapiya Colombo with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/3ff08120-64f3-41b6-b909-36502efced7c/Tilapiya.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tilapiya-colombo-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-sky-port-by-coronation",
+   "bank": "DFCC",
+   "merchant": "Sky Port by Coronation with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Sky Port by Coronation with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5f499f5b-6839-4412-ba86-4c2b11bc500b/Skyport.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sky-port-by-coronation",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-kami-maki-2",
+   "bank": "DFCC",
+   "merchant": "Kami Maki with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Kami Maki with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5fe95286-4525-4a05-9c70-e095eb68cd9f/KamiMaki.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/kami-maki-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-industri",
+   "bank": "DFCC",
+   "merchant": "Industri with DFCC Mastercard Credit Cards",
+   "discount": "10%",
+   "description": "10% Savings dine-in at Industri with DFCC Mastercard Credit Cards.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit",
+    "mastercard"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b95deb5c-fb5f-43a0-b76d-a012c66b8c3b/Industri.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/industri",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-lago-italian-bistro",
+   "bank": "DFCC",
+   "merchant": "Lago Italian Bistro on total bill above LKR 15,000",
+   "discount": "20%",
+   "description": "20% Savings at Lago Italian Bistro on total bill above LKR 15,000. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Every Thursday from 01st June 2026 to 31st May 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2aca5a3f-a845-4a80-83de-4c194a748fd5/LagoLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/lago-italian-bistro",
+   "updated_at": "",
+   "end_date": "2027-05-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-6-to-six-bakers",
+   "bank": "DFCC",
+   "merchant": "6 to Six Bakers for bills above Rs. 2,000/-",
+   "discount": "20%",
+   "description": "20% Savings at 6 to Six Bakers for bills above Rs. 2,000/-. Offer valid for DFCC Credit and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid till 31st December 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/22262acc-afd8-4861-a111-c13d5ae0bf7c/6tosixbakers.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/6-to-six-bakers",
+   "updated_at": "",
+   "end_date": "2027-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "dfcc-wasi-lk",
    "bank": "DFCC",
    "merchant": "www.wasi.lk",
@@ -41438,6 +41577,46 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-the-factory-outlet",
+   "bank": "DFCC",
+   "merchant": "The Factory Outlet for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at The Factory Outlet for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th & 29th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cb44240f-becc-4a8e-bccc-0c412f069fc7/THEFACTORY.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-factory-outlet",
+   "updated_at": "",
+   "end_date": "2026-12-29",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-evolve-clothing-credit",
+   "bank": "DFCC",
+   "merchant": "EVOLVE",
+   "discount": "15%",
+   "description": "15% Savings at EVOLVE. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "28th to 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6265d42d-a503-47db-a8b1-b5fbd39fbe67/evolve2.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/evolve-clothing-credit",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "dfcc-tony-pelle",
    "bank": "DFCC",
    "merchant": "TONY PELLE - Nugegoda",
@@ -41518,26 +41697,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-jiamoda-clothing-credit",
-   "bank": "DFCC",
-   "merchant": "JIA MODA",
-   "discount": "15%",
-   "description": "15% Savings at JIA MODA. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/81294246-c5b9-4877-9d74-79168de5fcc0/JIAMODA.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/jiamoda-clothing-credit",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "dfcc-thirteen-thirtyone",
    "bank": "DFCC",
    "merchant": "Thirteen Thirtyone",
@@ -41556,26 +41715,6 @@
    "updated_at": "",
    "end_date": "2026-12-29",
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-velona-2",
-   "bank": "DFCC",
-   "merchant": "Velona outlets",
-   "discount": "25%",
-   "description": "25% Savings at Velona outlets. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/483c0ba5-a8ed-4a31-8d01-4bdbd77d6523/Velona-Logo1.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/velona-2",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-26"
   },
   {
    "id": "dfcc-avirate",
@@ -41598,46 +41737,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-bella-clothing-gallery",
-   "bank": "DFCC",
-   "merchant": "Bella Clothing Gallery",
-   "discount": "15%",
-   "description": "15% Savings at Bella Clothing Gallery. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/31c184f2-7609-4056-8704-a71c2e3f0f2a/Bellaclothinggallery.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bella-clothing-gallery",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-bella-boutique",
-   "bank": "DFCC",
-   "merchant": "Bella Boutique",
-   "discount": "15%",
-   "description": "15% Savings at Bella Boutique. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th & 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/deb84781-e63c-4c6d-b8cb-c079f6598eca/Bellaboutique.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bella-boutique",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-celcius-luxury-bedding-3",
    "bank": "DFCC",
    "merchant": "Celcius Luxury Bedding",
@@ -41656,26 +41755,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/celcius-luxury-bedding-3",
    "updated_at": "",
    "end_date": "2027-01-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-richway-raja-garments",
-   "bank": "DFCC",
-   "merchant": "Richway Raja Garments for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Richway Raja Garments for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "25th & 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9783a83e-81d9-4dc7-a3e9-30c5f48fc8e5/Rajagarments.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/richway-raja-garments",
-   "updated_at": "",
-   "end_date": "2026-12-27",
    "first_seen": "2026-12-12"
   },
   {
@@ -41758,26 +41837,6 @@
    "updated_at": "",
    "end_date": "2026-12-28",
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-evolve-clothing-credit",
-   "bank": "DFCC",
-   "merchant": "EVOLVE",
-   "discount": "15%",
-   "description": "15% Savings at EVOLVE. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th to 30th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6265d42d-a503-47db-a8b1-b5fbd39fbe67/evolve2.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/evolve-clothing-credit",
-   "updated_at": "",
-   "end_date": "2026-12-30",
-   "first_seen": "2026-12-25"
   },
   {
    "id": "dfcc-celcius-luxury-bedding",
@@ -42020,26 +42079,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "dfcc-the-factory-outlet",
-   "bank": "DFCC",
-   "merchant": "The Factory Outlet for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at The Factory Outlet for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cb44240f-becc-4a8e-bccc-0c412f069fc7/THEFACTORY.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-factory-outlet",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-stripes-and-checks-3",
    "bank": "DFCC",
    "merchant": "Strips & Checks",
@@ -42183,46 +42222,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "dfcc-jungle-beach-trincomalee",
-   "bank": "DFCC",
-   "merchant": "Jungle Beach - Trincomalee",
-   "discount": "45%",
-   "description": "45% Savings on double & triple rooms bookings on half board & full board basis stays at Jungle Beach - Trincomalee. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Hotels",
-   "city": "",
-   "period": "30th June 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/00c10c24-540e-471f-8f68-70fb8a7fbcb0/AW_JungleBeach_Logo_Digital.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/jungle-beach-trincomalee",
-   "updated_at": "",
-   "end_date": "2027-06-30",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "dfcc-the-bay-an-uga-experience-passikudah",
-   "bank": "DFCC",
-   "merchant": "The Bay an Uga Experience - Passikudah",
-   "discount": "45%",
-   "description": "45% Savings on double & triple rooms bookings on half board & full board basis stays at The Bay an Uga Experience - Passikudah. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Hotels",
-   "city": "",
-   "period": "30th June 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/75a5cf93-e467-416e-b09b-90b771ba0fad/AW_TheBay_Logo_Digital.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-bay-an-uga-experience-passikudah",
-   "updated_at": "",
-   "end_date": "2027-06-30",
-   "first_seen": "2026-12-25"
   },
   {
    "id": "dfcc-singer-mega-2",
@@ -42881,26 +42880,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-thingz-lk",
-   "bank": "DFCC",
-   "merchant": "Thingz.lk - Colombo",
-   "discount": "10%",
-   "description": "10% Savings for bills above Rs. 7,500/- at Thingz.lk - Colombo. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Shopping",
-   "city": "",
-   "period": "Every Saturday & Sunday from 06th to 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7370d7e5-2881-4b33-bc92-770402ed7e78/things.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thingz-lk",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-siddhalepa-clinics",
    "bank": "DFCC",
    "merchant": "Siddhalepa Clinics",
@@ -43381,26 +43360,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-tiesh",
-   "bank": "DFCC",
-   "merchant": "Tiesh",
-   "discount": "Up to 40%",
-   "description": "Up to 40% Savings and 12 & 24 Months 0% Easy Payment Plans at Tiesh. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Jewellery",
-   "city": "",
-   "period": "21st to 27th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/0792dd2d-07f5-4d4c-975a-8ac29f80ecad/Tiesh-Web-Banners_760-X-6001.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tiesh",
-   "updated_at": "",
-   "end_date": "2026-12-27",
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "dfcc-swarnamahal-jewellers",
    "bank": "DFCC",
    "merchant": "Up to 30% Savings and 12 & 24 Months 0% Easy Payment Plans w",
@@ -43541,25 +43500,164 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-umrah-travel",
+   "id": "dfcc-www-crazyjets-com-2",
    "bank": "DFCC",
-   "merchant": "Umrah Travel",
-   "discount": "Up to 35%",
-   "description": "Enjoy up to 35% Savings on flights, hotels & dining at Umrah Travel. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Hotels",
+   "merchant": "www.crazyjets.com",
+   "discount": "Up to 15%",
+   "description": "Up to 15% Savings on the base fare to any destination and 12 & 24 months 0% Easy Payment Plans at www.crazyjets.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Travel",
    "city": "",
-   "period": "Valid till 26th January 2027",
+   "period": "Valid till 31st December 2026",
    "card_types": [
-    "credit",
-    "visa"
+    "credit"
    ],
    "details": "",
    "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/656e2583-b7ea-443c-b8c2-c72869bd9f99/umrahtravelslogo.png",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fad8d388-4811-487f-9adc-81590d4528e8/Crazyjets.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-crazyjets-com-2",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-crazyjets-credit",
+   "bank": "DFCC",
+   "merchant": "www.crazyjets.com",
+   "discount": "",
+   "description": "Enjoy Chennai Travel Packages starting from Rs. 140,990/- per person and up to 24 months Easy Payment Plans at www.crazyjets.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Travel",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/fad8d388-4811-487f-9adc-81590d4528e8/Crazyjets.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crazyjets-credit",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-www-findmyfare-com",
+   "bank": "DFCC",
+   "merchant": "www.findmyfare.com",
+   "discount": "20%",
+   "description": "Flat 20% Savings with 12 & 24 months 0% Easy Payment Plans on base fare to any destination on any airline at www.findmyfare.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Travel",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/46ed79ba-e170-48d7-ae6a-8a4aea49716c/Find-My-Fare.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/www-findmyfare-com",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-umrah-travel",
+   "bank": "DFCC",
+   "merchant": "Umrah Travel",
+   "discount": "up to 35%",
+   "description": "Enjoy up to 35% Savings on flights, hotels & dining at Umrah Travel. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Travel",
+   "city": "",
+   "period": "Valid till 26th January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b57f54e9-7756-4f52-970c-96e002346c85/Screenshotumrahtravel.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/umrah-travel",
    "updated_at": "",
    "end_date": "2027-01-26",
    "first_seen": ""
+  },
+  {
+   "id": "dfcc-toyotsu-lanka",
+   "bank": "DFCC",
+   "merchant": "Toyotsu Lanka",
+   "discount": "Up to 40%",
+   "description": "Up to 40% Savings with 06 & 12 Months 0% Easy Payment Plans at Toyotsu Lanka. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Auto",
+   "city": "",
+   "period": "01st September to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/31295f62-333f-4a9e-978f-896031ebd924/Toyotsu.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/toyotsu-lanka",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-toyota-lanka",
+   "bank": "DFCC",
+   "merchant": "Toyota Lanka",
+   "discount": "Up to 70%",
+   "description": "Up to 70% Savings with 06 & 12 Months 0% Easy Payment Plans at Toyota Lanka. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/af50ca1e-aa9b-46dd-b38d-76afd3cad858/Toyota.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/toyota-lanka",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-u-and-h-wheels",
+   "bank": "DFCC",
+   "merchant": "U & H Wheels with DFCC Credit Cards",
+   "discount": "Up to 50%",
+   "description": "Up to 50% Savings and 06 & 12 Months 0% Easy Payment Plans at U & H Wheels with DFCC Credit Cards.",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid till 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d9a446f8-ae2c-41e1-8e42-eed645b2b448/UHWheels.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/u-and-h-wheels",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "dfcc-motor-world",
+   "bank": "DFCC",
+   "merchant": "Motor World - Jaffna",
+   "discount": "15%",
+   "description": "15% Savings on selected products at Motor World - Jaffna. Offer valid for DFCC Credit and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid from 01st to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7764c04a-2454-4faa-a5f2-015a9535c78e/Motorworld1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/motor-world",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "dfcc-casa-alba-ristorante",
@@ -43919,69 +44017,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-cocktail-bar-and-restaurant",
-   "bank": "DFCC",
-   "merchant": "at Shoulders Cocktail Bar & Restaurant for orders above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "Enjoy 20% Savings at at Shoulders Cocktail Bar & Restaurant for orders above Rs. 5,000/-. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Thursday from 01st March 2026 to 28th February 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dc3ed01f-9b45-4531-8ab8-3c21e58c3a5e/ShouldersLogo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/cocktail-bar-and-restaurant",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-the-bayleaf-restaurant",
-   "bank": "DFCC",
-   "merchant": "at The Bayleaf for orders above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "Enjoy 20% Savings at at The Bayleaf for orders above Rs. 5,000/-. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Other",
-   "city": "",
-   "period": "Every Thursday from 01st March 2026 to 28th February 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/f12944fd-729f-47b0-b79f-432f9e5f4f78/61.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-bayleaf-restaurant",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-the-sponge",
-   "bank": "DFCC",
-   "merchant": "Sponge Pastry",
-   "discount": "",
-   "description": "Buy One Get One Free on the High Tea Platter at Sponge Pastry. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Thursday from 01st March 2026 to 28th February 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2747fb39-b54f-4a11-b66b-e9749e268379/3.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-sponge",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-1-0-a-k",
    "bank": "DFCC",
    "merchant": "1.0.A.K",
@@ -44003,27 +44038,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-the-love-bar-at-flamingo-house",
-   "bank": "DFCC",
-   "merchant": "The Love Bar Flamingo House",
-   "discount": "25%",
-   "description": "25% Savings on Total Bill at The Love Bar Flamingo House. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Other",
-   "city": "",
-   "period": "Every Thursday from 01st March 2026 to 28th February 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/e45dcf25-1ee5-4488-9075-e206c8e1ac20/Untitled-2-071.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-love-bar-at-flamingo-house",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-thirteen-thirty-one",
    "bank": "DFCC",
    "merchant": "Thirteen Thirty One",
@@ -44040,48 +44054,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8fe14e2c-4b06-437b-ba8b-823ebdb5ba87/ThirteenThirtyOne.png",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/thirteen-thirty-one",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-mitsi-s-delicacies",
-   "bank": "DFCC",
-   "merchant": "Mitsi’s Delicacies",
-   "discount": "20%",
-   "description": "20% Savings on Total Bill at Mitsi’s Delicacies. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Other",
-   "city": "",
-   "period": "Every Thursday from 01st March 2026 to 28th February 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/38dba52a-cacd-4c54-b437-77abe1742d99/Mitsislogo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/mitsi-s-delicacies",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-arabian-vibes",
-   "bank": "DFCC",
-   "merchant": "Arabian Vibes",
-   "discount": "20%",
-   "description": "20% Savings on Total Bill at Arabian Vibes. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
-   "category": "Other",
-   "city": "",
-   "period": "Every Thursday from 01st March 2026 to 28th February 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d830b9d4-e167-4205-9584-f2f5a506829d/Arabian-vibeslogo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/arabian-vibes",
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": ""
@@ -45178,48 +45150,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-menya-hanabi-colombo",
-   "bank": "DFCC",
-   "merchant": "Menya Hanabi - Colombo",
-   "discount": "20%",
-   "description": "20% Savings on total bill at Menya Hanabi - Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Other",
-   "city": "",
-   "period": "01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ab98fb1a-6013-4de4-a2fe-3f7c663d4560/MenyaHanabi.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/menya-hanabi-colombo",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-a-and-m-cupcakes",
-   "bank": "DFCC",
-   "merchant": "A & M Cupcake",
-   "discount": "20%",
-   "description": "20% Savings on beverages at A & M Cupcake. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Dining",
-   "city": "",
-   "period": "01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/9cdc38e1-44b9-4091-8a1b-d17efe45d6bc/AM.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/a-and-m-cupcakes",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-the-commons",
    "bank": "DFCC",
    "merchant": "The Commons",
@@ -45238,174 +45168,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-commons",
    "updated_at": "",
    "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-bommu-rooftop-radisson-hotel-kandy",
-   "bank": "DFCC",
-   "merchant": "Bommu Rooftop, Radisson Hotel Kandy",
-   "discount": "20%",
-   "description": "20% Savings on Food & Soft Beverages at Bommu Rooftop, Radisson Hotel Kandy. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/68c24d60-97c7-4893-ba0b-3ecaa4f7aa8c/BommuRooftop-Kandy.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/bommu-rooftop-radisson-hotel-kandy",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-fusion-radisson-blu-resort-galle",
-   "bank": "DFCC",
-   "merchant": "Fusion, Radisson Blu Resort Galle",
-   "discount": "20%",
-   "description": "20% Savings on food and soft beverages at Fusion, Radisson Blu Resort Galle. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1c4cee11-d5ad-40ef-b8af-893c12df5d5a/Fusion14Logo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/fusion-radisson-blu-resort-galle",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-the-secret-garden-ramada-by-wyndham-colombo",
-   "bank": "DFCC",
-   "merchant": "The Secret Garden, Ramada by Wyndham Colombo",
-   "discount": "20%",
-   "description": "20% Savings on food and beverage at The Secret Garden, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2b508f86-5501-442d-81d7-d6ef65bbfa25/SecretGardenLogo1.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-secret-garden-ramada-by-wyndham-colombo",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-gardenia-coffeshop-ramada-by-wyndham-colombo",
-   "bank": "DFCC",
-   "merchant": "Gardenia Coffeshop, Ramada by Wyndham Colombo",
-   "discount": "20%",
-   "description": "20% Savings on food and beverage at Gardenia Coffeshop, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/706004a2-5cc6-4825-9a8d-c2b7660e8dc3/GardeniaCoffeeShop1.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/gardenia-coffeshop-ramada-by-wyndham-colombo",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-shangri-la-colombo",
-   "bank": "DFCC",
-   "merchant": "Central Restaurant, Shangri-La Colombo",
-   "discount": "20%",
-   "description": "20% Savings on the lunch and dinner buffet at Central Restaurant, Shangri-La Colombo. Offer valid on DFCC Visa Signature, Visa Infinite Credit Cards and Standard Chartered Visa Infinite Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid every Thursday from 01st June 2026 to 31st May 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c1e25b7f-0d62-45a4-9fdd-d0b69485dcfc/ShangriLacolombo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/shangri-la-colombo",
-   "updated_at": "",
-   "end_date": "2027-05-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-mizu-japnese-fusion-ramada-by-wyndham-colombo",
-   "bank": "DFCC",
-   "merchant": "Mizu Japnese Fusion, Ramada by Wyndham Colombo",
-   "discount": "20%",
-   "description": "20% Savings on Food & Beverages at Mizu Japnese Fusion, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid every Thursday from 01st Aug 2026 to 31st Jan 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7eb27bda-7f47-4b71-8bba-fd54b2b98e8d/MizuJapaneseFusion.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/mizu-japnese-fusion-ramada-by-wyndham-colombo",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-oasis-lounge-ramada-by-wyndham-colombo",
-   "bank": "DFCC",
-   "merchant": "Oasis Lounge, Ramada by Wyndham Colombo",
-   "discount": "20%",
-   "description": "20% Savings on food and beverage at Oasis Lounge, Ramada by Wyndham Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Travel",
-   "city": "",
-   "period": "Valid every Thursday from 01st Aug 2026 to 31st Jan 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1b9ca160-048d-4602-a684-4ff865ad1447/OasisLounge.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/oasis-lounge-ramada-by-wyndham-colombo",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-lago-italian-bistro",
-   "bank": "DFCC",
-   "merchant": "Lago Italian Bistro",
-   "discount": "20%",
-   "description": "20% Savings on total bill above LKR 15,000 at Lago Italian Bistro. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid every Thursday from 01st June 2026 to 31st May 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2aca5a3f-a845-4a80-83de-4c194a748fd5/LagoLogo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/lago-italian-bistro",
-   "updated_at": "",
-   "end_date": "2027-05-31",
    "first_seen": ""
   },
   {
@@ -45908,27 +45670,6 @@
    "terms": "",
    "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6979f560-ce4b-4a54-8c76-1fde377a7420/MitsisCafe-Logo.jpg",
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/mitsi-s-cafe",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-arabian-vibes-2",
-   "bank": "DFCC",
-   "merchant": "Arabian Vibes with DFCC Mastercard Credit Card",
-   "discount": "15%",
-   "description": "Enjoy 15% Savings dine-in at Arabian Vibes with DFCC Mastercard Credit Card.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid till 31st December 2026",
-   "card_types": [
-    "credit",
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d830b9d4-e167-4205-9584-f2f5a506829d/Arabian-vibeslogo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/arabian-vibes-2",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
