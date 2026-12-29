@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T22:56:17Z",
- "offer_count": 2258,
+ "generated_at": "2026-12-29T07:04:04Z",
+ "offer_count": 2259,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -8581,6 +8581,26 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "hnb-2402",
+   "bank": "HNB",
+   "merchant": "SPAR Supermarkets",
+   "discount": "20% off",
+   "description": "20% off on Fresh Vegetables & Fruits for bills above LKR 5,000 at SPAR Supermarkets",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On (Wednesday) 2027-01-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SPAR%20Supermarkets/SPARSupermarkets.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2402",
+   "updated_at": "",
+   "end_date": "2027-01-13",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "hnb-4315",
    "bank": "HNB",
    "merchant": "Softlogic Stores",
@@ -14369,7 +14389,7 @@
    "description": "Up to 06 months 0% installments at Watsans.lk",
    "category": "Online",
    "city": "",
-   "period": "Valid Until 2027-02-28",
+   "period": "Valid From 2027-01-01 to 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -41191,6 +41211,46 @@
    "first_seen": "2026-12-25"
   },
   {
+   "id": "dfcc-prasad-textiles",
+   "bank": "DFCC",
+   "merchant": "Prasad Textiles for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Prasad Textiles for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "29th & 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/df96c2bd-6581-4b40-aea7-d891efd01263/Prasad.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/prasad-textiles",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "id": "dfcc-prasad-fashion-square",
+   "bank": "DFCC",
+   "merchant": "Prasad Fashion Square for bills above Rs. 5,000/-",
+   "discount": "20%",
+   "description": "20% Savings at Prasad Fashion Square for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Fashion",
+   "city": "",
+   "period": "29th & 30th December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/980907ea-6646-4e56-a44e-0492947f334a/PrasadFQ.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/prasad-fashion-square",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "dfcc-tiyana-fashion",
    "bank": "DFCC",
    "merchant": "Tiyana Fashion – Pelmadulla for bills above Rs. 5,000/-",
@@ -41510,46 +41570,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/linsa-super-fashion",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-prasad-textiles",
-   "bank": "DFCC",
-   "merchant": "Prasad Textiles for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Prasad Textiles for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "29th & 30th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/df96c2bd-6581-4b40-aea7-d891efd01263/Prasad.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/prasad-textiles",
-   "updated_at": "",
-   "end_date": "2026-12-30",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-prasad-fashion-square",
-   "bank": "DFCC",
-   "merchant": "Prasad Fashion Square for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at Prasad Fashion Square for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "29th & 30th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/980907ea-6646-4e56-a44e-0492947f334a/PrasadFQ.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/prasad-fashion-square",
-   "updated_at": "",
-   "end_date": "2026-12-30",
    "first_seen": "2026-12-12"
   },
   {
