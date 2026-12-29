@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T07:04:04Z",
- "offer_count": 2259,
+ "generated_at": "2026-12-29T20:25:01Z",
+ "offer_count": 2211,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -671,29 +671,6 @@
    "updated_at": "2026-11-16T05:11:16.000Z",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "sampath-3814",
-   "bank": "Sampath Bank",
-   "merchant": "PickMe",
-   "discount": "20% Discount",
-   "description": "Offer: 20% Discount for PickMe Pass Users on PickMe Food Every Tuesday for all Sampath Mastercard & Visa Credit and Debit Cardholders",
-   "category": "Online",
-   "city": "",
-   "period": "2026-11-23 to 2026-12-29",
-   "card_types": [
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "*Offer will be valid only for orders above Rs.2,000/-. *Max discount will be capped at Rs.1,000/- per transaction. *Max 01 transaction will be allowed per cardholder, per offer day. *Offer applicable only for the PickMe Pass Users. *Offer is applicable only for a limited time.",
-   "terms": "1. This offer is valid only for Sampath Mastercard/Visa Credit & Debit Cardholders (Excluding Sampath Coperate Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Mastercard/Visa Credit or Debit Card. 3. Offer *Offer will be valid only for orders above Rs.2,000/-. *Max discount will be capped at Rs.1,000/- per transaction. *Max 01 transaction will be allowed per cardholder, per offer day. *Offer applicable only for the PickMe Pass Users. *Offer is applicable only for a limited time. 4. This offer cannot be combined with any other existing offers or vouchers. 5. The Bank accepts no responsibility in any way for any goods or services purchased and any dispute relating to same should be resolved by the cardholder directly with the partner and any claim by the cardholder against the partner will not relive the cardholder from his/ her obligation or repayment to the Bank. 6. Spending made under above promotion will not qualify for the accumulation of Ultra Rewards Loyalty points. 7. The general terms & conditions of Sampath Bank PLC & PickMe shall apply. 8. In the event of any dispute, the decision of the Bank shall be final. 9. The Bank reserves the right to modify or change the terms & conditions of the offer. 10. The Bank reserves the right to amend/ withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_8dc571e3c9_8a6e259daa_0ae01ccee1",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-26T09:11:51.000Z",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-27"
   },
   {
    "id": "sampath-3659",
@@ -1532,78 +1509,6 @@
    "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
    "updated_at": "2026-11-05T03:30:08.000Z",
    "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3576",
-   "bank": "Sampath Bank",
-   "merchant": "Radisson Hotel Kandy",
-   "discount": "20% Discount",
-   "description": "Offer: 20% OFF on Buffets at DINE Restaurant - Radisson Hotel Kandy for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
-   "category": "Dining",
-   "city": "Kandy",
-   "period": "2026-11-01 to 2026-12-29",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "*Offer applicable up to a maximum bill value of Rs.50,000/- per Cardholder. *Offer valid only for Dine in and applicable to Food only. *Offer valid only for Buffets. *Offer not valid on beverages or tobacco products. *Offer is not valid on 30th and 31st December 2026. *Blackout dates may apply. *Reservations must be made in advance.",
-   "terms": "1. This offer will be valid for Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Credit Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with Sampath Visa/Mastercard Credit/Debit Card or Sampath Bank American Express Platinum Ultramiles Credit Card. 3. Offer applicable up to a maximum bill value of Rs.50,000/- per Cardholder. 4. Offer valid only for Dine in and applicable to Food only. 5. Offer valid only for Buffets. 6. Offer not valid on beverages or tobacco products. 7. Offer is not valid on 30th and 31st December 2026. 8. Blackout dates may apply. 9. Reservations must be made in advance. 10. All reservations are subject to availability at the time of booking. 11. Offers are not valid for corporate events/functions. 12. Offers does not apply to gift vouchers, pre-confirmed bookings or reservations made through other platforms and cannot be combined with other offers or promotions. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under the above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 15. The general terms & conditions of Sampath Bank & SINO Lanka Hotels (Pvt) Ltd shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the terms & conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_2fbd68cb36_acfa5e3ac6_cd5b173eaf",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-04T03:41:48.000Z",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3575",
-   "bank": "Sampath Bank",
-   "merchant": "Radisson Blu Resort Galle",
-   "discount": "20% Discount",
-   "description": "Offer: 20% OFF on Buffets at FUSION Restaurant - Radisson Blu Resort Galle for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
-   "category": "Dining",
-   "city": "Galle",
-   "period": "2026-11-01 to 2026-12-29",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "*Offer applicable up to a maximum bill value of Rs.50,000/- per Cardholder. *Offer valid only for Dine in and applicable to Food only. *Offer valid only for Buffets. *Offer not valid on beverages or tobacco products. *Offer is not valid on 30th and 31st December 2026. *Blackout dates may apply. *Reservations must be made in advance.",
-   "terms": "1. This offer will be valid for Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Credit Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with Sampath Visa/Mastercard Credit/Debit Card or Sampath Bank American Express Platinum Ultramiles Credit Card. 3. Offer applicable up to a maximum bill value of Rs.50,000/- per Cardholder. 4. Offer valid only for Dine in and applicable to Food only. 5. Offer valid only for Buffets. 6. Offer not valid on beverages or tobacco products. 7. Offer is not valid on 30th and 31st December 2026. 8. Blackout dates may apply. 9. Reservations must be made in advance. 10. All reservations are subject to availability at the time of booking. 11. Offers are not valid for corporate events/functions. 12. Offers does not apply to gift vouchers, pre-confirmed bookings or reservations made through other platforms and cannot be combined with other offers or promotions. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under the above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 15. The general terms & conditions of Sampath Bank & SINO Lanka Hotels (Pvt) Ltd shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the terms & conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_ff90c50cc3_5c02bd1e4a_f895d7ff22",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-04T03:41:41.000Z",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "sampath-3574",
-   "bank": "Sampath Bank",
-   "merchant": "Radisson Hotel Colombo",
-   "discount": "20% Discount",
-   "description": "Offer: 20% OFF on Buffets at DINE Restaurant - Radisson Hotel Colombo for all Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers",
-   "category": "Dining",
-   "city": "Colombo 04",
-   "period": "2026-11-01 to 2026-12-29",
-   "card_types": [
-    "amex",
-    "credit",
-    "debit",
-    "mastercard",
-    "visa"
-   ],
-   "details": "*Offer applicable up to a maximum bill value of Rs.50,000/- per Cardholder. *Offer valid only for Dine in and applicable to Food only. *Offer valid only for Buffets. *Offer not valid on beverages or tobacco products. *Offer is not valid on 30th and 31st December 2026. *Blackout dates may apply. *Reservations must be made in advance.",
-   "terms": "1. This offer will be valid for Sampath Mastercard, Visa Credit & Debit Cardholders and Sampath Bank American Express Platinum Ultramiles Credit Cardmembers (Excluding Sampath Corporate Credit Cards). 2. In order to enjoy the promotion, the full payment needs to be settled with Sampath Visa/Mastercard Credit/Debit Card or Sampath Bank American Express Platinum Ultramiles Credit Card. 3. Offer applicable up to a maximum bill value of Rs.50,000/- per Cardholder. 4. Offer valid only for Dine in and applicable to Food only. 5. Offer valid only for Buffets. 6. Offer not valid on beverages or tobacco products. 7. Offer is not valid on 30th and 31st December 2026. 8. Blackout dates may apply. 9. Reservations must be made in advance. 10. All reservations are subject to availability at the time of booking. 11. Offers are not valid for corporate events/functions. 12. Offers does not apply to gift vouchers, pre-confirmed bookings or reservations made through other platforms and cannot be combined with other offers or promotions. 13. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the partner and any claim by the Cardholder against the partner will not relieve the Cardholder from his/her obligation or repayment to the Bank. 14. Spending made under the above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards Loyalty points. 15. The general terms & conditions of Sampath Bank & SINO Lanka Hotels (Pvt) Ltd shall apply. 16. In the event of any dispute, the decision of the Bank shall be final. 17. The Bank reserves the right to modify or change the terms & conditions of the offer. 18. The Bank reserves the right to amend/withdraw this offer at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_80f89db617_93ab4dfa8e_7dceeb13aa",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-11-04T03:41:35.000Z",
-   "end_date": "2026-12-29",
    "first_seen": ""
   },
   {
@@ -2898,24 +2803,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "combank-satisfy-your-sweet-tooth-this-christmas-with-imorich-using-combank-mastercards",
-   "bank": "Commercial Bank",
-   "merchant": "Satisfy your sweet tooth this Christmas with IMORICH using ComBank Mastercards",
-   "discount": "Up to 20% Off",
-   "description": "Satisfy your sweet tooth this Christmas with IMORICH using ComBank Mastercards",
-   "category": "Dining",
-   "city": "",
-   "period": "Offer valid from 15th to 29th December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/December/Thumbnail%20OffesImporich.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/food-restaurants/satisfy-your-sweet-tooth-this-christmas-with-imorich-using-combank-mastercards",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "combank-make-your-next-sub-even-more-satisfying-with-combank-mastercards",
    "bank": "Commercial Bank",
    "merchant": "Make Your Next Sub Even More Satisfying with ComBank Mastercards",
@@ -3544,26 +3431,6 @@
    "source_url": "https://www.combank.lk/rewards-promotion/supermarket/unwrap-the-seasonal-magic-at-spar-supermarket-hampers-with-combank-credit-cards",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "combank-enjoy-the-best-supermarket-fresh-deals-at-spar-supermarket-with-combank-credit-cards",
-   "bank": "Commercial Bank",
-   "merchant": "Enjoy the best supermarket fresh deals at Spar Supermarket with ComBank Credit Cards",
-   "discount": "Up to 20% Off",
-   "description": "Enjoy the best supermarket fresh deals at Spar Supermarket with ComBank Credit Cards",
-   "category": "Supermarkets",
-   "city": "",
-   "period": "Offer valid on every Tuesday till 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.combank.cloud/photos/shares/Offers/Thumb%20Images/2026/July/Spar-Fresh-offer-for-combank-credit-cards-thumb.jpg",
-   "source_url": "https://www.combank.lk/rewards-promotion/supermarket/enjoy-the-best-supermarket-fresh-deals-at-spar-supermarket-with-combank-credit-cards",
-   "updated_at": "",
-   "end_date": "2026-12-29",
    "first_seen": ""
   },
   {
@@ -4614,7 +4481,7 @@
    "description": "20% OFF ON DINE-IN AT RAMADA HOTEL RESTAURANTS",
    "category": "Premium",
    "city": "",
-   "period": "Valid Until 2026-12-30",
+   "period": "Valid From 2027-01-01 to 2027-01-31",
    "card_types": [
     "credit"
    ],
@@ -4623,7 +4490,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/ramada-colombo-logo.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=58",
    "updated_at": "",
-   "end_date": "2026-12-30",
+   "end_date": "2027-01-31",
    "first_seen": "2026-12-01"
   },
   {
@@ -7994,26 +7861,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "hnb-1367",
-   "bank": "HNB",
-   "merchant": "Solo Bowl",
-   "discount": "20% off",
-   "description": "20% off on take-away at Solo Bowl (Every Tuesday)",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid (Every Tuesday) Until 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/solo-bowl.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1367",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "hnb-856",
    "bank": "HNB",
    "merchant": "Indian Affair",
@@ -8417,6 +8264,26 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "hnb-4954",
+   "bank": "HNB",
+   "merchant": "Cinnamon Red New",
+   "discount": "20% discount",
+   "description": "Celebrate New Year's Eve at Cinnamon Red with a 20% discount",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2026-12-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cinnamon-red-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4954",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "hnb-1365",
    "bank": "HNB",
    "merchant": "CARGILLS FOOD CITY",
@@ -8599,6 +8466,46 @@
    "updated_at": "",
    "end_date": "2027-01-13",
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "hnb-1253",
+   "bank": "HNB",
+   "merchant": "Glomark - Softlogic Supermarkets",
+   "discount": "25% off",
+   "description": "Get 25% off on bills above LKR 7,500 at Glomark - Softlogic Supermarkets (In-store & Online)",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On (Friday) 2027-01-15 & 2027-01-29",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/glomark-softlogic.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1253",
+   "updated_at": "",
+   "end_date": "2027-01-29",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "hnb-1254",
+   "bank": "HNB",
+   "merchant": "Glomark - Softlogic Supermarkets",
+   "discount": "15% off",
+   "description": "Get 15% off on bills above LKR 7,500 at Glomark - Softlogic Supermarkets (In-store & Online)",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On (Friday) 2027-01-15 & 2027-01-29",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/glomark-softlogic.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1254",
+   "updated_at": "",
+   "end_date": "2027-01-29",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "hnb-4315",
@@ -17514,67 +17421,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "hnb-4797",
-   "bank": "HNB",
-   "merchant": "SF Elegance",
-   "discount": "20% off",
-   "description": "20% off at SF Elegance",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SF%20Elegance/SFElegance.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4797",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4798",
-   "bank": "HNB",
-   "merchant": "SF Elegance",
-   "discount": "10% off",
-   "description": "10% off at SF Elegance",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SF%20Elegance/SFElegance.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4798",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4884",
-   "bank": "HNB",
-   "merchant": "thirtyteen thirtyone",
-   "discount": "25% off",
-   "description": "25% off at Thirteen Thirtyone",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 2026-12-26 to 2026-12-29",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/thirtyteen-thirtyone-logo.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4884",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "hnb-4399",
    "bank": "HNB",
    "merchant": "Tavy Elegance",
@@ -17675,86 +17521,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "hnb-4862",
-   "bank": "HNB",
-   "merchant": "Tiyana Big City",
-   "discount": "20% off",
-   "description": "20% off at Tiyana Big City",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tiyana%20Big%20City/TiyanaBigCity.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4862",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4863",
-   "bank": "HNB",
-   "merchant": "Tiyana Big City",
-   "discount": "10% off",
-   "description": "10% off at Tiyana Big City",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tiyana%20Big%20City/TiyanaBigCity.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4863",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4864",
-   "bank": "HNB",
-   "merchant": "Tiyana Fashion",
-   "discount": "20% off",
-   "description": "20% off at Tiyana Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-21 & 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tiyana%20Fashion/TiyanaFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4864",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "hnb-4865",
-   "bank": "HNB",
-   "merchant": "Tiyana Fashion",
-   "discount": "10% off",
-   "description": "10% off at Tiyana Fashion",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid on 2026-12-21 & 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Tiyana%20Fashion/TiyanaFashion.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4865",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "hnb-4759",
    "bank": "HNB",
    "merchant": "Stripes & Checks",
@@ -17816,46 +17582,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-11-21"
-  },
-  {
-   "id": "hnb-4665",
-   "bank": "HNB",
-   "merchant": "Urban Kids Studio",
-   "discount": "20% off",
-   "description": "20% off at Urban Kids Studio",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Urban%20Kids%20Studio/UrbanKidsStudio.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4665",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4666",
-   "bank": "HNB",
-   "merchant": "Urban Kids Studio",
-   "discount": "10% off",
-   "description": "10% off at Urban Kids Studio",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Urban%20Kids%20Studio/UrbanKidsStudio.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4666",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "hnb-4501",
@@ -18201,206 +17927,6 @@
    "updated_at": "",
    "end_date": "2026-12-30",
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "hnb-4587",
-   "bank": "HNB",
-   "merchant": "BE DAPPER",
-   "discount": "20% off",
-   "description": "20% off at Be Dapper",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/BE%20DAPPER/BEDAPPER.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4587",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4588",
-   "bank": "HNB",
-   "merchant": "BE DAPPER",
-   "discount": "10% off",
-   "description": "10% off at Be Dapper",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/BE%20DAPPER/BEDAPPER.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4588",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4589",
-   "bank": "HNB",
-   "merchant": "Be Desi",
-   "discount": "20% off",
-   "description": "20% off at Be Desi",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Be%20Desi/BeDesi.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4589",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4590",
-   "bank": "HNB",
-   "merchant": "Be Desi",
-   "discount": "10% off",
-   "description": "10% off at Be Desi",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Be%20Desi/BeDesi.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4590",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "id": "hnb-4661",
-   "bank": "HNB",
-   "merchant": "Sultan",
-   "discount": "20% off",
-   "description": "20% off at sultan",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sultan/Sultan.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4661",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4662",
-   "bank": "HNB",
-   "merchant": "Sultan",
-   "discount": "10% off",
-   "description": "10% off at sultan",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Sultan/Sultan.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4662",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4663",
-   "bank": "HNB",
-   "merchant": "Raja & Rani",
-   "discount": "20% off",
-   "description": "20% off at Raja & Rani by Be Desi",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Raja%20%26%20Rani%20/Raja%26Rani.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4663",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4664",
-   "bank": "HNB",
-   "merchant": "Raja & Rani",
-   "discount": "10% off",
-   "description": "10% off at Raja & Rani by Be Desi",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Raja%20%26%20Rani%20/Raja%26Rani.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4664",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4667",
-   "bank": "HNB",
-   "merchant": "Giggles.lk",
-   "discount": "20% off",
-   "description": "20% off at Giggles.lk",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Giggles.lk%20/Giggles.lk.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4667",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "hnb-4668",
-   "bank": "HNB",
-   "merchant": "Giggles.lk",
-   "discount": "10% off",
-   "description": "10% off at Giggles.lk",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid On 2026-12-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Giggles.lk%20/Giggles.lk.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4668",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
   },
   {
    "id": "hnb-4848",
@@ -25141,84 +24667,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-mritsa-handlooms-batik-1",
-   "bank": "Seylan Bank",
-   "merchant": "Mritsa Handlooms & Batik",
-   "discount": "20% Discount",
-   "description": "20% Discount for all Credit & 10% for Debit Cards Holders...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-01 to 2026-12-29",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1796105604_6b0e6584cb86f_New-Project---2026-12-01T112718.120.jpg",
-   "source_url": "https://www.seylan.lk/mritsa-handlooms-batik-1",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "seylan-thirteen-thirty-one-1",
-   "bank": "Seylan Bank",
-   "merchant": "THIRTEEN THIRTY ONE",
-   "discount": "25% off",
-   "description": "25% off with your Seylan Credit & Debit Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-26 to 2026-12-29",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/1791868259_6acdbd632eeeb_New-Project---2026-10-13T103350.164.jpg",
-   "source_url": "https://www.seylan.lk/thirteen-thirty-one-1",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-burleys-restaurant-2",
-   "bank": "Seylan Bank",
-   "merchant": "BURLEYS RESTAURANT",
-   "discount": "15% Off",
-   "description": "Upto 15% Off with your Seylan Cards...",
-   "category": "Dining",
-   "city": "",
-   "period": "2026-12-28 to 2026-12-29",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/BURLEYS.jpg",
-   "source_url": "https://www.seylan.lk/burleys-restaurant-2",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "seylan-zuzi-1",
-   "bank": "Seylan Bank",
-   "merchant": "ZUZI",
-   "discount": "20% off",
-   "description": "Upto 20% off for Seylan Cards...",
-   "category": "Other",
-   "city": "",
-   "period": "2026-12-13 to 2026-12-29",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/zuzi-new.jpg",
-   "source_url": "https://www.seylan.lk/zuzi-1",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "seylan-zara-redhi-store-1",
    "bank": "Seylan Bank",
    "merchant": "Zara",
@@ -28973,24 +28421,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "ntb-25-savings-11",
-   "bank": "Nations Trust",
-   "merchant": "Thirteen. Thirtyone",
-   "discount": "25% Savings",
-   "description": "25% Savings at Thirteen. Thirtyone",
-   "category": "Fashion",
-   "city": "",
-   "period": "Valid from 26 to 29 December 2026",
-   "card_types": [],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.nationstrust.com/3526/New-Project-(99).jpg",
-   "source_url": "https://www.nationstrust.com/promotions/25-savings-11",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
   },
   {
    "id": "ntb-15-savings-27",
@@ -32751,26 +32181,6 @@
    "first_seen": ""
   },
   {
-   "id": "boc-imorich",
-   "bank": "BOC",
-   "merchant": "IMORICH",
-   "discount": "20% OFF*",
-   "description": "20% Off IMORICH 1L Ice Cream Tubs at Keells Supermarkets for BOC Mastercard Cardholders",
-   "category": "Supermarkets",
-   "city": "Keells Supermarkets",
-   "period": "Until 29 Dec 2026",
-   "card_types": [
-    "mastercard"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://s3.ap-southeast-1.amazonaws.com/static.boc.lk/9783/media-261204110834.jpg",
-   "source_url": "https://www.boc.lk/personal-banking/card-offers/mastercard-offers/imorich/product",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-07"
-  },
-  {
    "id": "boc-noelines-wellness",
    "bank": "BOC",
    "merchant": "Noeline's Wellness",
@@ -34000,26 +33410,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "ndb-25",
-   "bank": "NDB",
-   "merchant": "Special IPP Promotions",
-   "discount": "0%",
-   "description": "Up to 12 Months 0% installment plans on Hospital, Insurance & Auto Mobile Services",
-   "category": "Health",
-   "city": "",
-   "period": "Until 31st December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1f7bdecc-cebe-40d3-be77-87c82a385ce4-12-months-ipp.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/25",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
    "id": "ndb-253",
    "bank": "NDB",
    "merchant": "Wickramarachchi Opticians",
@@ -34078,6 +33468,46 @@
    "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10628",
    "updated_at": "",
    "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "ndb-76",
+   "bank": "NDB",
+   "merchant": "Special IPP Promotions",
+   "discount": "0%",
+   "description": "25 months 0% Installment Plan Offer",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Every Thursday till 28th January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/71b97e73-046c-4319-ac6a-2f6f3100255b_thursday-promotion.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/76",
+   "updated_at": "",
+   "end_date": "2027-01-28",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "ndb-25",
+   "bank": "NDB",
+   "merchant": "Special IPP Promotions",
+   "discount": "0%",
+   "description": "Up to 12 Months 0% installment plans on Hospital, Insurance & Auto Mobile Services",
+   "category": "Health",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/1f7bdecc-cebe-40d3-be77-87c82a385ce4-12-months-ipp.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/25",
+   "updated_at": "",
+   "end_date": "2027-01-31",
    "first_seen": ""
   },
   {
@@ -35363,27 +34793,6 @@
    "first_seen": ""
   },
   {
-   "id": "ndb-176",
-   "bank": "NDB",
-   "merchant": "Sting",
-   "discount": "20% savings",
-   "description": "20% savings on Credit & 10% Savings on Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/ae529f71-e01b-4d84-ae40-d9219d1e9b31_whatsapp-image-2024-11-20-at-10.23.49-am-(11).jpeg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/176",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "ndb-91",
    "bank": "NDB",
    "merchant": "SLEEP MAKERS (PVT) LTD",
@@ -35701,27 +35110,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
-  },
-  {
-   "id": "ndb-10648",
-   "bank": "NDB",
-   "merchant": "JIA MODA",
-   "discount": "15% Savings",
-   "description": "15% Savings on Credit & Debit cards",
-   "category": "Other",
-   "city": "",
-   "period": "13th & 29th December 2026",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/690a86d4-9cef-4092-aa1d-898ac7766e40-jezza-fashion.jpg",
-   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10648",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-11"
   },
   {
    "id": "ndb-174",
@@ -38024,26 +37412,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-fashion-enuli-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Fashion Enuli",
-   "discount": "30% off",
-   "description": "30% off at Fashion Enuli with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(21th,22th,28th & 29th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/Enuli_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/fashion-enuli-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-saman-mal-30-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Saman Mal",
@@ -38161,26 +37529,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/cool-planet-20-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-30",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-rich-look-20-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Rich Look",
-   "discount": "20% off",
-   "description": "20% off at Rich Look with Peoples Bank credit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(20th & 29th December 2026)",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Rich_Look-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/rich-look-20-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-29",
    "first_seen": ""
   },
   {
@@ -38325,26 +37673,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-fashion-enuli-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Fashion Enuli",
-   "discount": "15% off",
-   "description": "15% off at Fashion Enuli with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(21th,22th,28th & 29th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2022/03/Enuli_Fashion.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/fashion-enuli-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-saman-mal-10-off-debit",
    "bank": "Peoples Bank",
    "merchant": "Saman Mal",
@@ -38422,26 +37750,6 @@
    "source_url": "https://www.peoplesbank.lk/promotion/cotton-island-10-off-debit/",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "peoples-rich-look-10-off-debit",
-   "bank": "Peoples Bank",
-   "merchant": "Rich Look",
-   "discount": "10% off",
-   "description": "10% off at Rich Look with Peoples Bank debit cards",
-   "category": "Fashion",
-   "city": "",
-   "period": "(20th & 29th December 2026)",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/03/Rich_Look-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/rich-look-10-off-debit/",
-   "updated_at": "",
-   "end_date": "2026-12-29",
    "first_seen": ""
   },
   {
@@ -39777,126 +39085,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "dfcc-crystal-jade",
-   "bank": "DFCC",
-   "merchant": "Crystal Jade - One Galle Face Mall",
-   "discount": "25%",
-   "description": "25% Savings at Crystal Jade - One Galle Face Mall. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Tuesday from 01st to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8bc6c0dc-85bc-43ee-8b0b-e99fb4467c48/Crystal-Jade.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/crystal-jade",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "dfcc-burger-king",
-   "bank": "DFCC",
-   "merchant": "Burger King",
-   "discount": "25%",
-   "description": "25% Savings at Burger King. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Tuesday from 01st to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/8d13f3af-eb69-48ad-bc6c-12b315fe00d4/Burger-King.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/burger-king",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "dfcc-baskin-robbins",
-   "bank": "DFCC",
-   "merchant": "Baskin Robbins",
-   "discount": "25%",
-   "description": "25% Savings at Baskin Robbins. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Tuesday from 01st to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/dfdda8c1-22e1-42fc-b412-bf4ea1178c76/Baskin-Robbins.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/baskin-robbins",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "dfcc-popeyes",
-   "bank": "DFCC",
-   "merchant": "POPEYES",
-   "discount": "25%",
-   "description": "25% Savings at POPEYES. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Tuesday from 01st to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6d72ba78-0fe1-49a0-957f-5ccc960e5360/Popeyes.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/popeyes",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "dfcc-delifrance",
-   "bank": "DFCC",
-   "merchant": "Delifrance for bills above Rs. 2,500/-",
-   "discount": "25%",
-   "description": "25% Savings at Delifrance for bills above Rs. 2,500/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Tuesday from 01st to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5ad8a3b7-267e-41ba-8e43-0b6bf4780886/Delifrance.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/delifrance",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-28"
-  },
-  {
-   "id": "dfcc-subway",
-   "bank": "DFCC",
-   "merchant": "Subway",
-   "discount": "25%",
-   "description": "25% Savings at Subway. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Every Tuesday from 01st to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/42c7e0bb-74aa-4cb0-acae-28bc80ce89d1/Subway.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/subway",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-28"
-  },
-  {
    "id": "dfcc-domino-s-pizza",
    "bank": "DFCC",
    "merchant": "Domino’s Pizza for bills above Rs. 5,000/-",
@@ -40893,26 +40081,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-tofo",
-   "bank": "DFCC",
-   "merchant": "tofo - City of Dreams Shoppes outlet and www.lovetofo.com",
-   "discount": "20%",
-   "description": "20% Savings at tofo - City of Dreams Shoppes outlet and www.lovetofo.com. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Online",
-   "city": "",
-   "period": "24th November to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/e88db98a-16b0-4e84-a1d5-c4a7a59f6440/tofologoagainsttropicalpeachbackground.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tofo",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
    "id": "dfcc-green-ev",
    "bank": "DFCC",
    "merchant": "20% Bonus on all EV charging top-ups",
@@ -41171,26 +40339,6 @@
    "first_seen": ""
   },
   {
-   "id": "dfcc-the-factory-outlet",
-   "bank": "DFCC",
-   "merchant": "The Factory Outlet for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at The Factory Outlet for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cb44240f-becc-4a8e-bccc-0c412f069fc7/THEFACTORY.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-factory-outlet",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "dfcc-evolve-clothing-credit",
    "bank": "DFCC",
    "merchant": "EVOLVE",
@@ -41288,126 +40436,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/tiyana-big-city",
    "updated_at": "",
    "end_date": "2026-12-30",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-tony-pelle",
-   "bank": "DFCC",
-   "merchant": "TONY PELLE - Nugegoda",
-   "discount": "25%",
-   "description": "25% Savings at TONY PELLE - Nugegoda. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a50a72c5-a379-4906-82f2-6d12f8fbbbd1/Tony.jpeg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tony-pelle",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-27"
-  },
-  {
-   "id": "dfcc-the-kids-warehouse",
-   "bank": "DFCC",
-   "merchant": "The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-",
-   "discount": "20%",
-   "description": "20% Savings at The Kids Warehouse - Colombo 04 for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/59d27d80-2e0d-4d74-9aeb-8fdec21ecc4a/Mataratraders2.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-kids-warehouse",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "dfcc-super-kids",
-   "bank": "DFCC",
-   "merchant": "Super Kids - Panadura",
-   "discount": "25%",
-   "description": "25% Savings at Super Kids - Panadura. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ecb61158-79ae-48ed-920f-380c068d750e/Superkids.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/super-kids",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-enuli-fashion",
-   "bank": "DFCC",
-   "merchant": "Enuli Fashion - Matugama",
-   "discount": "15%",
-   "description": "15% Savings at Enuli Fashion - Matugama. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "28th & 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2dad43cc-51f0-4185-84ed-23c9cccf9f8f/EnuliFashionlogo.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/enuli-fashion",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-thirteen-thirtyone",
-   "bank": "DFCC",
-   "merchant": "Thirteen Thirtyone",
-   "discount": "25%",
-   "description": "25% Savings at Thirteen Thirtyone. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "26th to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/85065f3a-4485-4b4c-932e-79224a710212/Thirteenthirtyone.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/thirteen-thirtyone",
-   "updated_at": "",
-   "end_date": "2026-12-29",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "dfcc-avirate",
-   "bank": "DFCC",
-   "merchant": "Avirate and www.aviratefashion.com for bills above Rs. 5,000/-",
-   "discount": "25%",
-   "description": "25% Savings at Avirate and www.aviratefashion.com for bills above Rs. 5,000/-. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Fashion",
-   "city": "",
-   "period": "27th to 29th December 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/cd0bcfac-34f9-46c7-8c56-75602aa8ac40/Avirate.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/avirate",
-   "updated_at": "",
-   "end_date": "2026-12-29",
    "first_seen": "2026-12-12"
   },
   {
