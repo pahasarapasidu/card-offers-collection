@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T20:25:01Z",
- "offer_count": 2211,
+ "generated_at": "2026-12-30T06:19:55Z",
+ "offer_count": 2215,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -5039,7 +5039,7 @@
    "description": "35% off BB, HB & FB basis at Tropical Life Resort and Spa, Dambulla",
    "category": "Hotels",
    "city": "",
-   "period": "Valid From 2026-10-01 to 2026-12-31",
+   "period": "Valid From 2027-01-01 to 2027-02-28",
    "card_types": [
     "credit",
     "debit"
@@ -5049,7 +5049,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Tropical%20Life%20Resort%20and%20Spa%2C%20Dambulla/TropicalLifeResortandSpa%2CDambulla.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4122",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -6600,7 +6600,7 @@
    "description": "Up to 12 months 0% installments at Trip it holidays (Pvt) Ltd",
    "category": "Travel",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -6609,7 +6609,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/trip-it-holidays.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3551",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -6620,7 +6620,7 @@
    "description": "Up to 12 months 0% installments at Travel Hunter",
    "category": "Travel",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -6629,7 +6629,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/travel-hunter.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3552",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -6640,7 +6640,7 @@
    "description": "Up to 12 months 0% installments at 2nd Chance Travels Pvt Ltd",
    "category": "Travel",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -6649,7 +6649,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/2nd-chance-travels-new-logo.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3553",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8324,6 +8324,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "hnb-2402",
+   "bank": "HNB",
+   "merchant": "SPAR Supermarkets",
+   "discount": "20% off",
+   "description": "20% off on Fresh Vegetables & Fruits for bills above LKR 5,000 at SPAR Supermarkets",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On (Wednesday) 2027-01-13",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SPAR%20Supermarkets/SPARSupermarkets.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2402",
+   "updated_at": "",
+   "end_date": "2027-01-13",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "hnb-2374",
    "bank": "HNB",
    "merchant": "LAUGFS Supermarket",
@@ -8342,6 +8362,46 @@
    "updated_at": "",
    "end_date": "2027-01-28",
    "first_seen": ""
+  },
+  {
+   "id": "hnb-1253",
+   "bank": "HNB",
+   "merchant": "Glomark - Softlogic Supermarkets",
+   "discount": "25% off",
+   "description": "Get 25% off on bills above LKR 7,500 at Glomark - Softlogic Supermarkets (In-store & Online)",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On (Friday) 2027-01-15 & 2027-01-29",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/glomark-softlogic.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1253",
+   "updated_at": "",
+   "end_date": "2027-01-29",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "hnb-1254",
+   "bank": "HNB",
+   "merchant": "Glomark - Softlogic Supermarkets",
+   "discount": "15% off",
+   "description": "Get 15% off on bills above LKR 7,500 at Glomark - Softlogic Supermarkets (In-store & Online)",
+   "category": "Shopping",
+   "city": "",
+   "period": "Valid On (Friday) 2027-01-15 & 2027-01-29",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/glomark-softlogic.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1254",
+   "updated_at": "",
+   "end_date": "2027-01-29",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "hnb-2522",
@@ -8446,66 +8506,6 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": "hnb-2402",
-   "bank": "HNB",
-   "merchant": "SPAR Supermarkets",
-   "discount": "20% off",
-   "description": "20% off on Fresh Vegetables & Fruits for bills above LKR 5,000 at SPAR Supermarkets",
-   "category": "Shopping",
-   "city": "",
-   "period": "Valid On (Wednesday) 2027-01-13",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/SPAR%20Supermarkets/SPARSupermarkets.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2402",
-   "updated_at": "",
-   "end_date": "2027-01-13",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "id": "hnb-1253",
-   "bank": "HNB",
-   "merchant": "Glomark - Softlogic Supermarkets",
-   "discount": "25% off",
-   "description": "Get 25% off on bills above LKR 7,500 at Glomark - Softlogic Supermarkets (In-store & Online)",
-   "category": "Shopping",
-   "city": "",
-   "period": "Valid On (Friday) 2027-01-15 & 2027-01-29",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/glomark-softlogic.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1253",
-   "updated_at": "",
-   "end_date": "2027-01-29",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "id": "hnb-1254",
-   "bank": "HNB",
-   "merchant": "Glomark - Softlogic Supermarkets",
-   "discount": "15% off",
-   "description": "Get 15% off on bills above LKR 7,500 at Glomark - Softlogic Supermarkets (In-store & Online)",
-   "category": "Shopping",
-   "city": "",
-   "period": "Valid On (Friday) 2027-01-15 & 2027-01-29",
-   "card_types": [
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/glomark-softlogic.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1254",
-   "updated_at": "",
-   "end_date": "2027-01-29",
-   "first_seen": "2026-12-30"
   },
   {
    "id": "hnb-4315",
@@ -20678,7 +20678,7 @@
    "description": "Up to 24 months 0% installments at Any solar Merchant",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -20687,7 +20687,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/HNB%20Credit%20Cards%20New/HNBCreditCardsNew.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3585",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -36571,6 +36571,46 @@
    "first_seen": ""
   },
   {
+   "id": "peoples-flavoured-at-cinnamon-red-colombo-30-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Flavoured at Cinnamon Red Colombo",
+   "discount": "30% off",
+   "description": "30% off at Flavoured at Cinnamon Red Colombo with Peoples Bank credit cards",
+   "category": "Dining",
+   "city": "",
+   "period": "(31st December 2026)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/10/Flavoured.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/flavoured-at-cinnamon-red-colombo-30-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "peoples-cloud-red-at-cinnamon-red-colombo-30-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Cloud Red at Cinnamon Red Colombo",
+   "discount": "30% off",
+   "description": "30% off at Cloud Red at Cinnamon Red Colombo with Peoples Bank credit cards",
+   "category": "Dining",
+   "city": "",
+   "period": "(31st December 2026)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2025/10/CloudRed.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/cloud-red-at-cinnamon-red-colombo-30-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "peoples-boardwalk-by-waters-edge-20-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Boardwalk - By Waters Edge",
@@ -36631,26 +36671,6 @@
    "first_seen": ""
   },
   {
-   "id": "peoples-oasis-lounge-at-ramada-by-wyndham-colombo-30-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Oasis Lounge (At Ramada By Wyndham Colombo)",
-   "discount": "30% off",
-   "description": "30% off at Oasis Lounge (At Ramada By Wyndham Colombo) with Peoples Bank credit cards",
-   "category": "Dining",
-   "city": "",
-   "period": "Till December 31, 2026",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/01/Oasis-Lounge-1.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/oasis-lounge-at-ramada-by-wyndham-colombo-30-off-credit/",
-   "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
    "id": "peoples-alhambra-at-ramada-by-wyndham-colombo-30-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Alhambra (At Ramada By Wyndham Colombo)",
@@ -36686,6 +36706,26 @@
    "terms": "",
    "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/01/Gardenia-Coffee-Shop-1.jpg",
    "source_url": "https://www.peoplesbank.lk/promotion/the-gardenia-coffee-shopat-ramada-by-wyndham-colombo-30-off-credit/",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": ""
+  },
+  {
+   "id": "peoples-oasis-lounge-at-ramada-by-wyndham-colombo-30-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Oasis Lounge (At Ramada By Wyndham Colombo)",
+   "discount": "30% off",
+   "description": "30% off at Oasis Lounge (At Ramada By Wyndham Colombo) with Peoples Bank credit cards",
+   "category": "Dining",
+   "city": "",
+   "period": "Till December 31, 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/01/Oasis-Lounge-1.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/oasis-lounge-at-ramada-by-wyndham-colombo-30-off-credit/",
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
@@ -37370,6 +37410,46 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "peoples-pizza-hut",
+   "bank": "Peoples Bank",
+   "merchant": "Pizza Hut",
+   "discount": "",
+   "description": "Pizza Hut with Peoples Bank credit cards",
+   "category": "Dining",
+   "city": "",
+   "period": "(30th December 2026)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/07/pizzahut.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/pizza-hut/",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "id": "peoples-taco-bell",
+   "bank": "Peoples Bank",
+   "merchant": "Taco Bell",
+   "discount": "",
+   "description": "Taco Bell with Peoples Bank credit cards",
+   "category": "Dining",
+   "city": "",
+   "period": "(30th December 2026)",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2024/10/TacoBell.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/taco-bell/",
+   "updated_at": "",
+   "end_date": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "peoples-about-us",
