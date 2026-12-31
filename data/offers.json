@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T23:55:41Z",
- "offer_count": 2121,
+ "generated_at": "2026-12-31T06:19:26Z",
+ "offer_count": 2143,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -4062,7 +4062,7 @@
    "description": "20% off on room rate for in-door patients at Siddhalepa Ayurveda Hospital",
    "category": "Hotels",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid From 2027-01-01 to 2027-04-30",
    "card_types": [
     "credit"
    ],
@@ -4071,7 +4071,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Siddhalepa%20Ayurveda%20Hospital/SiddhalepaAyurvedaHospital.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2183",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-04-30",
    "first_seen": ""
   },
   {
@@ -4770,7 +4770,8 @@
    "city": "",
    "period": "Valid From 2027-01-01 to 2027-03-31",
    "card_types": [
-    "credit"
+    "credit",
+    "debit"
    ],
    "details": "",
    "terms": "",
@@ -7995,7 +7996,7 @@
    "description": "Up to 24 months 0% installments at Singer showroom & Singer.lk",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8004,7 +8005,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/singer-and-singerlk-new.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3587",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8015,7 +8016,7 @@
    "description": "Up to 24 months 0% installments at Abans & Buyabans.com",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8024,7 +8025,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/abans-and-buy-abans.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3588",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8035,7 +8036,7 @@
    "description": "Up to 24 months 0% installments at Singhagiri",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8044,7 +8045,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/singhagiri.JPG",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3591",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8408,24 +8409,24 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-2443",
+   "id": "hnb-1035",
    "bank": "HNB",
    "merchant": "CameraLK",
    "discount": "0%",
-   "description": "Up to 24 months 0% installments at CameraLK",
+   "description": "Up to 24 months 0% installments at CameraLK (Pvt) Ltd",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/cameralk.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2443",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1035",
    "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "end_date": "2027-02-28",
+   "first_seen": ""
   },
   {
    "id": "hnb-1429",
@@ -8435,7 +8436,7 @@
    "description": "Up to 24 months 0% installments for EV Chargers at Ceynergy dynamic holdings",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8444,7 +8445,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/ceynergy-dynamic-holdings-logo.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1429",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8635,7 +8636,7 @@
    "description": "Up to 24 months with 0% Installments at Softlogic",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8644,7 +8645,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Softlogic%20%26%20Odel%20%26%20Cotton/Softlogic%26Odel%26Cotton.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3705",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8655,7 +8656,7 @@
    "description": "Up to 12 months 0% installments at Ranga shopping Centre",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8664,7 +8665,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/ranga-shopping-centre.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3759",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -8715,7 +8716,7 @@
    "description": "Up to 12 months 0% installments at Fuji Airconditioning",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -8724,7 +8725,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/fujicool-logo.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=835",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -10055,7 +10056,7 @@
    "description": "Up to 12 months 0% installments at Tech xpert technology",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -10064,7 +10065,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/techxpert.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=958",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -10315,7 +10316,7 @@
    "description": "Up to 12 months 0% installments at GQ mobile stores",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -10324,7 +10325,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/gq-mobile-phones.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=888",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -11295,7 +11296,7 @@
    "description": "Up to 12 months 0% installments at Slim Touch",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -11304,7 +11305,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Slim%20Touch/SlimTouch.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2197",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -11335,7 +11336,7 @@
    "description": "Up to 12 months 0% installments at Christo Trading",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -11344,7 +11345,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Christo%20Trading%20%28PVT%29%20Ltd/ChristoTrading%28PVT%29Ltd.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3785",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -11355,7 +11356,7 @@
    "description": "Up to 12 months 0% installments at The Spark Tech Solutions",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -11364,7 +11365,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/the-sparktech.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3688",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -11375,7 +11376,7 @@
    "description": "Up to 12 months 0% installments at Gnext",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -11384,28 +11385,28 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/generation-next.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3842",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
-   "id": "hnb-319",
+   "id": "hnb-1397",
    "bank": "HNB",
    "merchant": "Browns & Company",
    "discount": "0%",
-   "description": "Up to 12 months 0% installments at Browns & Company",
-   "category": "Instalment Plans",
+   "description": "Up to 12 months 0% installments at Browns store & www.brownsdeals.com",
+   "category": "Online",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
    "details": "",
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/browns-group-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=319",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1397",
    "updated_at": "",
-   "end_date": "2026-12-31",
-   "first_seen": "2026-12-29"
+   "end_date": "2027-02-28",
+   "first_seen": ""
   },
   {
    "id": "hnb-2396",
@@ -11415,7 +11416,7 @@
    "description": "Up to 12 months 0% installments at Quantum Fitness",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -11424,7 +11425,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/quantum-fitness.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2396",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -11435,7 +11436,7 @@
    "description": "Up to 12 months 0% installments at Luxury X",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -11444,7 +11445,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Luxury%20X/LuxuryX.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3680",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -12135,7 +12136,7 @@
    "description": "Up to 24 months 0% installments at Damro",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid Until 2027-02-28",
    "card_types": [
     "credit"
    ],
@@ -12144,7 +12145,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/damro-logo.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3590",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-02-28",
    "first_seen": ""
   },
   {
@@ -13744,26 +13745,6 @@
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/My%20Tickets%20/MyTickets.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2515",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-1397",
-   "bank": "HNB",
-   "merchant": "Browns & Company",
-   "discount": "0%",
-   "description": "Up to 12 months 0% installments at Browns store & www.brownsdeals.com",
-   "category": "Online",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/browns-group-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1397",
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": ""
@@ -15663,7 +15644,7 @@
    "description": "15% off on bills above LKR 10,000 at Siddhalepa Clinic",
    "category": "Health",
    "city": "",
-   "period": "Valid Until 2026-12-31",
+   "period": "Valid From 2027-01-01 to 2027-04-30",
    "card_types": [
     "credit"
    ],
@@ -15672,7 +15653,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/SIDDHALEPA%20CLINIC/SIDDHALEPACLINIC.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2188",
    "updated_at": "",
-   "end_date": "2026-12-31",
+   "end_date": "2027-04-30",
    "first_seen": ""
   },
   {
@@ -17408,6 +17389,106 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "hnb-4957",
+   "bank": "HNB",
+   "merchant": "Be Dapper",
+   "discount": "15% off",
+   "description": "15% off at Be Dapper",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Be%20Dapper/BeDapper.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4957",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "hnb-4958",
+   "bank": "HNB",
+   "merchant": "Be Dapper",
+   "discount": "10% off",
+   "description": "10% off at Be Dapper",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Be%20Dapper/BeDapper.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4958",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "hnb-4959",
+   "bank": "HNB",
+   "merchant": "Be Desi",
+   "discount": "15% off",
+   "description": "15% off at Be Desi",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Be%20Desi/BeDesi.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4959",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "hnb-4961",
+   "bank": "HNB",
+   "merchant": "Raja & Rani",
+   "discount": "15% off",
+   "description": "15% off at Raja & Rani by Be Desi",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Raja%20%26%20Rani%20/Raja%26Rani.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4961",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "hnb-4962",
+   "bank": "HNB",
+   "merchant": "Raja & Rani",
+   "discount": "10% off",
+   "description": "10% off at Raja & Rani by Be Desi",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Raja%20%26%20Rani%20/Raja%26Rani.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4962",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "hnb-3640",
@@ -20830,26 +20911,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-1035",
-   "bank": "HNB",
-   "merchant": "CameraLK",
-   "discount": "0%",
-   "description": "Up to 24 months 0% installments at CameraLK (Pvt) Ltd",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/cameralk.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1035",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-1038",
    "bank": "HNB",
    "merchant": "Enricher Holdings",
@@ -22517,7 +22578,7 @@
    "description": "Up to 60 months 0% ECIP at Hayleys Solar",
    "category": "Instalment Plans",
    "city": "",
-   "period": "Valid Until 2027-02-28",
+   "period": "Valid Until 2027-01-31",
    "card_types": [
     "credit"
    ],
@@ -22526,7 +22587,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Hayleys%20Solar/HayleysSolar.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4007",
    "updated_at": "",
-   "end_date": "2027-02-28",
+   "end_date": "2027-01-31",
    "first_seen": ""
   },
   {
@@ -36525,6 +36586,86 @@
    "first_seen": ""
   },
   {
+   "id": "peoples-be-dapper-15-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Be Dapper",
+   "discount": "15% off",
+   "description": "15% off at Be Dapper with Peoples Bank credit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/03/Be-Dapper.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/be-dapper-15-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "peoples-sultan-15-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Sultan By Bedesi",
+   "discount": "15% off",
+   "description": "15% off at Sultan By Bedesi with Peoples Bank credit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/05/Sultan.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/sultan-15-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "peoples-raja-rani-15-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Raja & Rani",
+   "discount": "15% off",
+   "description": "15% off at Raja & Rani with Peoples Bank credit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/05/Raja_Rani.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/raja-rani-15-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "peoples-urban-kids-studio-20-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Urban Kids Studio",
+   "discount": "15% off",
+   "description": "15% off at Urban Kids Studio with Peoples Bank credit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/10/Urban-Kids-studio.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/urban-kids-studio-20-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "peoples-nithijaya-clothing-store-10-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Nithijaya Clothing Store",
@@ -36624,6 +36765,86 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "peoples-be-dapper-10-off-debit",
+   "bank": "Peoples Bank",
+   "merchant": "Be Dapper",
+   "discount": "10% off",
+   "description": "10% off at Be Dapper with Peoples Bank debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/03/Be-Dapper.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/be-dapper-10-off-debit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "peoples-sultan-10-off-debit",
+   "bank": "Peoples Bank",
+   "merchant": "Sultan By Bedesi",
+   "discount": "10% off",
+   "description": "10% off at Sultan By Bedesi with Peoples Bank debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/05/Sultan.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/sultan-10-off-debit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "peoples-raja-rani-10-off-debit",
+   "bank": "Peoples Bank",
+   "merchant": "Raja & Rani",
+   "discount": "10% off",
+   "description": "10% off at Raja & Rani with Peoples Bank debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/05/Raja_Rani.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/raja-rani-10-off-debit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "peoples-urban-kids-studio-10-off-debit",
+   "bank": "Peoples Bank",
+   "merchant": "Urban Kids Studio",
+   "discount": "10% off",
+   "description": "10% off at Urban Kids Studio with Peoples Bank debit cards",
+   "category": "Fashion",
+   "city": "",
+   "period": "From January 13, 2027 to January 14, 2027 (9th & 28th December 2026)",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2026/10/Urban-Kids-studio.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/urban-kids-studio-10-off-debit/",
+   "updated_at": "",
+   "end_date": "2027-01-14",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "peoples-the-central-fashion-10-off-debit",
@@ -39076,6 +39297,149 @@
    "first_seen": ""
   },
   {
+   "id": "dfcc-radisson-blu-resort-galle-2461",
+   "bank": "DFCC",
+   "merchant": "Radisson Blu Resort Galle",
+   "discount": "20%",
+   "description": "20% Savings on flexible room rates at Radisson Blu Resort Galle. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/d4ae3075-fd03-4b98-93e9-f9686d0a03fa/RadissonBluResortGalle1.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-blu-resort-galle-2461",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-radisson-hotel-kandy-2462",
+   "bank": "DFCC",
+   "merchant": "Radisson Hotel Kandy",
+   "discount": "20%",
+   "description": "20% Savings on flexible room rates at Radisson Hotel Kandy. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c3c3238c-e397-4ee7-b776-68f1bee0d6b2/RadissonHotelKandy.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-hotel-kandy-2462",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-radisson-hotel-colombo-3",
+   "bank": "DFCC",
+   "merchant": "Radisson Hotel Colombo",
+   "discount": "20%",
+   "description": "20% Savings on flexible room rates at Radisson Hotel Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "Every Thursday from 01st August 2026 to 31st January 2027",
+   "card_types": [
+    "credit",
+    "visa"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5b404dac-c836-4320-a571-40752783964e/RadissonHotelColombo.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-hotel-colombo-3",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": ""
+  },
+  {
+   "id": "dfcc-trio-lodge-habarana",
+   "bank": "DFCC",
+   "merchant": "Trio Lodge - Habarana",
+   "discount": "35%",
+   "description": "35% Savings on double & triple room bookings on full board basis stays at Trio Lodge - Habarana. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/4af65c19-3b59-4eb5-95d4-cc623f1ce826/PHOTO-2026-02-03-15-44-24.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/trio-lodge-habarana",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-tropical-life-resort-and-spa-dambulla",
+   "bank": "DFCC",
+   "merchant": "on double & triple rooms bookings on half board & full board basis stays at Tropical Life Dambulla",
+   "discount": "35%",
+   "description": "35% Savings at on double & triple rooms bookings on half board & full board basis stays at Tropical Life Dambulla. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/bc2e88fb-788e-407c-a257-b93cefafa7ac/Tropical-Life.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tropical-life-resort-and-spa-dambulla",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-jungle-beach-trincomalee",
+   "bank": "DFCC",
+   "merchant": "Jungle Beach - Trincomalee",
+   "discount": "45%",
+   "description": "45% Savings on double & triple rooms bookings on half board & full board basis stays at Jungle Beach - Trincomalee. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "15th November 2026 to 30th June 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/00c10c24-540e-471f-8f68-70fb8a7fbcb0/AW_JungleBeach_Logo_Digital.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/jungle-beach-trincomalee",
+   "updated_at": "",
+   "end_date": "2027-06-30",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-the-bay-an-uga-experience-passikudah",
+   "bank": "DFCC",
+   "merchant": "The Bay an Uga Experience - Passikudah",
+   "discount": "45%",
+   "description": "45% Savings on double & triple rooms bookings on half board & full board basis stays at The Bay an Uga Experience - Passikudah. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "15th November 2026 to 30th June 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/aed0e1c4-bf15-4336-9e0f-51143df720c9/UgaBayLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/the-bay-an-uga-experience-passikudah",
+   "updated_at": "",
+   "end_date": "2027-06-30",
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "dfcc-singer-mega-2",
    "bank": "DFCC",
    "merchant": "Singer Mega",
@@ -40170,6 +40534,146 @@
    "updated_at": "",
    "end_date": "2026-12-31",
    "first_seen": ""
+  },
+  {
+   "id": "dfcc-swarnamahal-jewellers",
+   "bank": "DFCC",
+   "merchant": "Up to 30% Savings and 12 & 24 Months 0% Easy Payment Plans w",
+   "discount": "30%",
+   "description": "Up to 30% Savings and 12 & 24 Months 0% Easy Payment Plans with Swarnamahal Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid from 15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/aba59bbd-6536-480f-8fba-892b897b3f88/SwarnamahaJewellers1.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/swarnamahal-jewellers",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-aminra-jewellers",
+   "bank": "DFCC",
+   "merchant": "Up to 45% Savings and 12 & 24 Months 0% Easy Payment Plans w",
+   "discount": "Up to 45%",
+   "description": "Up to 45% Savings and 12 & 24 Months 0% Easy Payment Plans with DFCC Credit Cards. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid until 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/2850f259-0171-4cd6-b303-f6837e3574e7/Aminra-Web-Banners_760-X-600.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/aminra-jewellers",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-chamathka-jewellers",
+   "bank": "DFCC",
+   "merchant": "20% Savings and 12 & 24 Months 0% Easy Payment Plans with Ch",
+   "discount": "20%",
+   "description": "20% Savings and 12 & 24 Months 0% Easy Payment Plans with Chamathka Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/a67af6f1-f34e-4427-8a5b-615c82e77d73/Chamathka.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/chamathka-jewellers",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-dinidu-promotions",
+   "bank": "DFCC",
+   "merchant": "10% Savings and 12 & 24 Months 0% Easy Payment Plans with DI",
+   "discount": "10%",
+   "description": "10% Savings and 12 & 24 Months 0% Easy Payment Plans with DINIDU. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/147c587f-94d7-40b3-aa0a-32ad32e7a3dc/Dinidu.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/dinidu-promotions",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-mallika-hemachandra-jewellers",
+   "bank": "DFCC",
+   "merchant": "Up to 40% Savings and 12 & 24 Months 0% Easy Payment Plans w",
+   "discount": "Up to 40%",
+   "description": "Up to 40% Savings and 12 & 24 Months 0% Easy Payment Plans with Mallika Hemachandra Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/6c33f14a-7522-4008-9f7f-45947a7871d0/Mallikajewellers.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/mallika-hemachandra-jewellers",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-premadasa-and-co-jewellers",
+   "bank": "DFCC",
+   "merchant": "Up to 50% Savings and 12 & 24 Months 0% Easy Payment Plans w",
+   "discount": "Up to 50%",
+   "description": "Up to 50% Savings and 12 & 24 Months 0% Easy Payment Plans with Premadasa & Co Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "15th November to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/ab653890-2ed4-482f-b809-0a819d19702d/Premadasa.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/premadasa-and-co-jewellers",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-alankara-jewellery",
+   "bank": "DFCC",
+   "merchant": "25% Savings and 12 & 24 Months 0% Easy Payment Plans with Ch",
+   "discount": "25%",
+   "description": "25% Savings and 12 & 24 Months 0% Easy Payment Plans with Chamathka Jewellers. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Jewellery",
+   "city": "",
+   "period": "01st to 31st December 2026",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/841d0c2f-8ce5-43d7-8366-9b4fb52a7d6f/newlogo002.JPG",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/alankara-jewellery",
+   "updated_at": "",
+   "end_date": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "dfcc-www-crazyjets-com-2",
@@ -41777,69 +42281,6 @@
    "source_url": "https://www.dfcc.lk/cards/cards-promotions/cha-for-tea-2",
    "updated_at": "",
    "end_date": "2026-12-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-radisson-blu-resort-galle-2461",
-   "bank": "DFCC",
-   "merchant": "Radisson Blu Resort Galle",
-   "discount": "20%",
-   "description": "20% Savings on flexible room rates at Radisson Blu Resort Galle. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions.",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/af28ada3-fc14-4e6b-83ff-dddee45365e2/RadissonBluResortGalle.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-blu-resort-galle-2461",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-radisson-hotel-kandy-2462",
-   "bank": "DFCC",
-   "merchant": "Radisson Hotel Kandy",
-   "discount": "20%",
-   "description": "20% Savings on flexible room rates at Radisson Hotel Kandy. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c3c3238c-e397-4ee7-b776-68f1bee0d6b2/RadissonHotelKandy.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-hotel-kandy-2462",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": ""
-  },
-  {
-   "id": "dfcc-radisson-hotel-colombo-3",
-   "bank": "DFCC",
-   "merchant": "Radisson Hotel Colombo",
-   "discount": "20%",
-   "description": "20% Savings on flexible room rates at Radisson Hotel Colombo. Offer valid on DFCC Visa Credit Cards and Standard Chartered Visa Credit Cards now serviced by DFCC Bank. Applicable only on Tap to Pay Transactions",
-   "category": "Hotels",
-   "city": "",
-   "period": "Valid every Thursday from 01st August 2026 to 31st January 2027",
-   "card_types": [
-    "credit",
-    "visa"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/5b404dac-c836-4320-a571-40752783964e/RadissonHotelColombo.jpg",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/radisson-hotel-colombo-3",
-   "updated_at": "",
-   "end_date": "2027-01-31",
    "first_seen": ""
   },
   {
