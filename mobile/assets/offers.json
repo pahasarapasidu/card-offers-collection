@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T20:18:57Z",
- "offer_count": 593,
+ "generated_at": "2027-01-01T06:51:34Z",
+ "offer_count": 600,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -1074,7 +1074,7 @@
    "description": "35% off BB, HB & FB basis at Tropical Life Resort and Spa, Dambulla",
    "category": "Hotels",
    "city": "",
-   "period": "Valid From 2027-01-01 to 2027-02-28",
+   "period": "Valid Until 2027-05-31",
    "card_types": [
     "credit",
     "debit"
@@ -1084,7 +1084,7 @@
    "image_url": "https://assets.hnb.lk/atdi/merchants/Tropical%20Life%20Resort%20and%20Spa%2C%20Dambulla/TropicalLifeResortandSpa%2CDambulla.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4122",
    "updated_at": "",
-   "end_date": "2027-02-28",
+   "end_date": "2027-05-31",
    "first_seen": ""
   },
   {
@@ -1781,6 +1781,27 @@
    "updated_at": "",
    "end_date": "2027-03-31",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "hnb-4963",
+   "bank": "HNB",
+   "merchant": "Sheraton Kosgoda Turtle Beach Resort",
+   "discount": "",
+   "description": "Special discount on BB, HB & FB basis at Sheraton Kosgoda Turtle Beach Resort",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid From 2027-01-01 to 2027-01-30",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sheraton-kosgoda-turtle-beach-resort.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4963",
+   "updated_at": "",
+   "end_date": "2027-01-30",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "hnb-3573",
@@ -3346,6 +3367,146 @@
    "updated_at": "",
    "end_date": "2027-01-29",
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "hnb-4268",
+   "bank": "HNB",
+   "merchant": "SEGAFREDO CAFFE",
+   "discount": "20% off",
+   "description": "20% off at Segafredo Caffè",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SEGAFREDO%20CAFFE/SEGAFREDOCAFFE.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4268",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-4269",
+   "bank": "HNB",
+   "merchant": "SEGAFREDO CAFFE",
+   "discount": "15% off",
+   "description": "15% off at Segafredo Caffè",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SEGAFREDO%20CAFFE/SEGAFREDOCAFFE.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4269",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-4281",
+   "bank": "HNB",
+   "merchant": "Subway",
+   "discount": "15% off",
+   "description": "15% off at Subway outlets",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Subway/Subway.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4281",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-4280",
+   "bank": "HNB",
+   "merchant": "Subway",
+   "discount": "20% off",
+   "description": "20% off at Subway outlets",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Subway/Subway.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4280",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-3730",
+   "bank": "HNB",
+   "merchant": "NCC - Nondescripts Cricket Club",
+   "discount": "10% off",
+   "description": "10% off on Dine-in @ NCC (Club members only)",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-04-30",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ncc-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3730",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-1280",
+   "bank": "HNB",
+   "merchant": "PappaRich",
+   "discount": "20% off",
+   "description": "20% off on food and beverages at PappaRich",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/PappaRich/PappaRich.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1280",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-61",
+   "bank": "HNB",
+   "merchant": "Maharaja Palace",
+   "discount": "20% off",
+   "description": "20% off on Dine-In, Delivery and Take-Away Orders at Maharaja Palace Restaurant",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/maharaja-palace-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=61",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "hnb-1365",
@@ -10469,26 +10630,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "id": "peoples-amaya-lake-dambulla-25-off-credit",
-   "bank": "Peoples Bank",
-   "merchant": "Amaya Lake - Dambulla",
-   "discount": "Up to 32% off",
-   "description": "Up to 32% off at Amaya Lake - Dambulla with Peoples Bank credit cards",
-   "category": "Hotels",
-   "city": "",
-   "period": "From November 25, 2026 to January 31, 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2023/10/Amaya-Lake.jpg",
-   "source_url": "https://www.peoplesbank.lk/promotion/amaya-lake-dambulla-25-off-credit/",
-   "updated_at": "",
-   "end_date": "2027-01-31",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "peoples-oak-ray-sky-terrace-up-to-35-off-credit",
    "bank": "Peoples Bank",
    "merchant": "Oak Ray Sky Terrace - Kandy",
@@ -10526,6 +10667,26 @@
    "source_url": "https://www.peoplesbank.lk/promotion/tribe-yala-credit/",
    "updated_at": "",
    "end_date": "2027-12-20",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "peoples-amaya-lake-dambulla-25-off-credit",
+   "bank": "Peoples Bank",
+   "merchant": "Amaya Lake - Dambulla",
+   "discount": "Up to 32% off",
+   "description": "Up to 32% off at Amaya Lake - Dambulla with Peoples Bank credit cards",
+   "category": "Hotels",
+   "city": "",
+   "period": "From November 25, 2026 to January 31, 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://www.peoplesbank.lk/wp-content/uploads/2023/10/Amaya-Lake.jpg",
+   "source_url": "https://www.peoplesbank.lk/promotion/amaya-lake-dambulla-25-off-credit/",
+   "updated_at": "",
+   "end_date": "2027-01-31",
    "first_seen": "2026-12-03"
   },
   {
@@ -11140,26 +11301,6 @@
    "updated_at": "",
    "end_date": "2027-05-31",
    "first_seen": ""
-  },
-  {
-   "id": "dfcc-6-to-six-bakers",
-   "bank": "DFCC",
-   "merchant": "6 to Six Bakers for bills above Rs. 2,000/-",
-   "discount": "20%",
-   "description": "20% Savings at 6 to Six Bakers for bills above Rs. 2,000/-. Offer valid for DFCC Credit and Standard Chartered Credit Cards now serviced by DFCC Bank.",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid till 31st December 2027",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/22262acc-afd8-4861-a111-c13d5ae0bf7c/6tosixbakers.png",
-   "source_url": "https://www.dfcc.lk/cards/cards-promotions/6-to-six-bakers",
-   "updated_at": "",
-   "end_date": "2027-12-31",
-   "first_seen": "2026-12-28"
   },
   {
    "id": "dfcc-celcius-luxury-bedding-3",
