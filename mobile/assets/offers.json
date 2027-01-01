@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T06:51:34Z",
- "offer_count": 600,
+ "generated_at": "2027-01-01T20:20:04Z",
+ "offer_count": 796,
  "banks": [
   "BOC",
   "Commercial Bank",
@@ -652,24 +652,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": "sampath-3927",
-   "bank": "Sampath Bank",
-   "merchant": "Radisson Collection Resort & Spa, Galle",
-   "discount": "Enjoy 20% Discount",
-   "description": "20% Discount On The Events at Radisson Collection Resort & Spa, Galle",
-   "category": "Hotels",
-   "city": "",
-   "period": "2026-12-17 to 2027-01-01",
-   "card_types": [],
-   "details": "20% discount on all the Christmas & New Year events at Radisson Collection Resort & Spa, Galle for all Sampath Bank Visa Infinite Metal, COYLE Mastercard World Metal, Visa Infinite, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers · Christmas Tree Lighting – 18th December · Christmas Eve Dinner- 24th December · Christmas Eve Dinner + Wine Pairing · Christmas Day Dining - Hybrid Buffet · Christmas Day Dining - Buffet + 4 Hour Beverage Package · Christmas Day Picnic- 25th December · New Year's Eve Gala Buffet- 31st December · New Year's Eve Gala Buffet + 4-Hour Beverage Package · New Year's Day Pool Pass- 1st January",
-   "terms": "1. The offer will be valid only for Sampath Bank Visa Infinite Metal, COYLE Mastercard World Metal, Visa Infinite, Visa Signature, Mastercard World Credit Cardholders and Sampath Bank American Express® Platinum Ultramiles Credit Cardmembers. 2. In order to enjoy the promotion, the full payment needs to be settled with a Sampath Bank Visa Infinite Metal, COYLE Mastercard World Metal, Visa Infinite, Visa Signature, Mastercard World Credit card or Sampath Bank American Express® Platinum Ultramiles Credit Card. 3. Reservations must be made in advance and are subject to availability. 4. This offer cannot be exchanged for cash or used in conjunction with other promotional programs or offers conducted by the Bank or the Hotel or to acquire gift vouchers. 5. Cardholder shall present the Sampath Bank credit card used for booking and a valid NIC/Passport (Sri Lankan) upon check-in for verification. 6. The offer is not valid for corporate events / functions. 7. 100% of payment is required at point of booking to confirm the reservation. 8. The general terms & conditions of Sampath Bank PLC & Serenia Limited shall apply. 9. Discounts /Offer will not be applicable for extras & meals other than those entitled for on the basis booked, child or other supplements. 10. The Bank accepts no responsibility in any way for any goods/services purchased and any dispute relating to same should be resolved by the Cardholder directly with the Hotel and any claim by the Cardholder against the Hotel will not relieve the Cardholder from his/her obligation or repayment to the Bank. 11. Spending made under above promotion will not qualify for the accumulation of Ultramiles & Ultra Rewards loyalty points. 12. In the event of any dispute, the decision of the Bank shall be final. 13. The Bank reserves the right to amend/ withdraw or change the terms & conditions of the offers at its sole discretion.",
-   "image_url": "https://www.sampath.lk/api/uploads/blob_e20bb17464_d3b9da79b2_e149669b23.jpeg",
-   "source_url": "https://www.sampath.lk/sampath-cards/credit-card-offer",
-   "updated_at": "2026-12-24T23:19:35.393Z",
-   "end_date": "2027-01-01",
-   "first_seen": "2026-12-25"
-  },
-  {
    "id": "sampath-2751",
    "bank": "Sampath Bank",
    "merchant": "Ishq Luxury Villas",
@@ -1004,6 +986,26 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "hnb-3874",
+   "bank": "HNB",
+   "merchant": "New Hilton Colombo",
+   "discount": "Up to 25% off",
+   "description": "Up to 25% off for dine-in @ Hilton Colombo",
+   "category": "Premium",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/new-hilton-colombo-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3874",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-2183",
@@ -1802,6 +1804,107 @@
    "updated_at": "",
    "end_date": "2027-01-30",
    "first_seen": "2027-01-01"
+  },
+  {
+   "id": "hnb-4126",
+   "bank": "HNB",
+   "merchant": "Aavya Cove Villas",
+   "discount": "15% off",
+   "description": "15% off on FB basis at Aavya Cove Villas, Balapitiya",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Aavya%20Cove%20Villas/AavyaCoveVillas.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4126",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4138",
+   "bank": "HNB",
+   "merchant": "Aarunya Nature Resort & Spa Kandy",
+   "discount": "15% off",
+   "description": "15% off on FB basis at Aarunya Nature Resort, Kandy",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Aarunya%20Nature%20Resort%20%26%20Spa%20Kandy/AarunyaNatureResort%26SpaKandy.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4138",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4148",
+   "bank": "HNB",
+   "merchant": "Aadya Tea Bungalows",
+   "discount": "15% off",
+   "description": "15% off on FB basis at Aadya Tea Bungalows, Maskeliya",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Aadya%20Tea%20Bungalows/AadyaTeaBungalows.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4148",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4966",
+   "bank": "HNB",
+   "merchant": "Otherland Galle",
+   "discount": "25% off",
+   "description": "25% off on Half board basis at Otherland Galle",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid From 2027-01-01 to 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Otherland%20Galle/OtherlandGalle.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4966",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4971",
+   "bank": "HNB",
+   "merchant": "Grand Udawalawe Safari Resort",
+   "discount": "Up to 30% off",
+   "description": "Up to 30% off on FB basis at Grand Udawalawe Safari Resort",
+   "category": "Hotels",
+   "city": "",
+   "period": "Valid From 2027-01-01 to 2027-03-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Grand%20Udawalawe%20Safari%20Resort/GrandUdawalaweSafariResort.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4971",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-3573",
@@ -2904,6 +3007,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "hnb-4297",
+   "bank": "HNB",
+   "merchant": "Crazyjets.com",
+   "discount": "Up to 15% off",
+   "description": "Up to 15% off on selected flight bookings + Up to 12 months 0% installments at Crazyjets.com",
+   "category": "Travel",
+   "city": "",
+   "period": "Valid Until 2027-01-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/crazyjets-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4297",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "hnb-854",
    "bank": "HNB",
    "merchant": "Jade Restaurant",
@@ -3024,27 +3147,6 @@
    "updated_at": "",
    "end_date": "2027-01-31",
    "first_seen": ""
-  },
-  {
-   "id": "hnb-4524",
-   "bank": "HNB",
-   "merchant": "PEPERONE BYOB",
-   "discount": "20% off",
-   "description": "20% off on dine-in at Peperone Colombo",
-   "category": "Dining",
-   "city": "",
-   "period": "Valid From 2026-11-25 to 2027-01-01",
-   "card_types": [
-    "credit",
-    "debit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/peperone-byob-logo.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4524",
-   "updated_at": "",
-   "end_date": "2027-01-01",
-   "first_seen": "2026-11-25"
   },
   {
    "id": "hnb-4720",
@@ -3509,6 +3611,27 @@
    "first_seen": "2027-01-01"
   },
   {
+   "id": "hnb-4302",
+   "bank": "HNB",
+   "merchant": "Red Orchids",
+   "discount": "20% off",
+   "description": "20% off on bills above LKR 5,000 for din-in at Red Orchids",
+   "category": "Dining",
+   "city": "",
+   "period": "Valid From 2027-01-01 to 2027-01-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/red-orchid-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4302",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "hnb-1365",
    "bank": "HNB",
    "merchant": "CARGILLS FOOD CITY",
@@ -3516,7 +3639,7 @@
    "description": "20% Off On 300 + Dairy Items For Bills Above LKR 4,000 At Cargills Food City, Express & Food Hall Outlets",
    "category": "Shopping",
    "city": "",
-   "period": "Valid On (Monday) 2026-12-28, 2027-01-11 & 2027-01-25",
+   "period": "Valid On (Monday) 2027-01-11 & 2027-01-25",
    "card_types": [
     "credit"
    ],
@@ -3729,6 +3852,26 @@
    "first_seen": ""
   },
   {
+   "id": "hnb-307",
+   "bank": "HNB",
+   "merchant": "Celltronics",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Celltronics",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/celltronics-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=307",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "hnb-882",
    "bank": "HNB",
    "merchant": "Apple Asia (Pvt) Ltd",
@@ -3767,6 +3910,26 @@
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": ""
+  },
+  {
+   "id": "hnb-892",
+   "bank": "HNB",
+   "merchant": "M.L.C. Caderamanpulle (Pvt) Ltd - Yamaha Music Centre",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Yamaha Music Centre",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/yamaha-music-centre.jpeg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=892",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-1035",
@@ -4107,6 +4270,466 @@
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "hnb-2636",
+   "bank": "HNB",
+   "merchant": "Trustek Solutions (Pvt) Ltd New",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Trustek Solutions (Pvt) Ltd",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Trustek%20Solutions%20%28Pvt%29%20Ltd%20New/TrustekSolutions%28Pvt%29LtdNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2636",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-921",
+   "bank": "HNB",
+   "merchant": "Colombo Coffee Company",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Colombo Coffee Company",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/colombo-coffee-company.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=921",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-758",
+   "bank": "HNB",
+   "merchant": "Arpico Furniture",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installment at Arpico Furniture",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/arpico-furniture-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=758",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-2619",
+   "bank": "HNB",
+   "merchant": "S N Computers",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at S N Computers",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/S%20N%20Computers/SNComputers.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2619",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-643",
+   "bank": "HNB",
+   "merchant": "Chamara Hardware",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Chamara Hardware",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/chamara-hardware.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=643",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-2055",
+   "bank": "HNB",
+   "merchant": "DMS Electronics",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at DMS Electronics",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/DMS%20Electronics/DMSElectronics.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2055",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-1051",
+   "bank": "HNB",
+   "merchant": "Crystalstone (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Crystalstone",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Crystalstone%20%28Pvt%29%20Ltd/Crystalstone%28Pvt%29Ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1051",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-2923",
+   "bank": "HNB",
+   "merchant": "Craft Lanka Engineers (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Craft Lanka Engineers (PVT) Ltd",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Craft%20Lanka%20Engineers/CraftLankaEngineers.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2923",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-65",
+   "bank": "HNB",
+   "merchant": "Eric Rajapakse Opticians",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Eric Rajapakse Opticians",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/eric-rajapakse-opticians-new.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=65",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-47",
+   "bank": "HNB",
+   "merchant": "W. A. De Silva & Co",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at W. A. De Silva & Co",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/w-a-de-silva-company-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=47",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-926",
+   "bank": "HNB",
+   "merchant": "Rainbow Furniture & Electricals",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Rainbow Furniture & Electricals",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Rainbow%20Furniture%20%26%20Electricals/RainbowFurniture%26Electricals.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=926",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-1790",
+   "bank": "HNB",
+   "merchant": "Hetko.lk (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Hekto.lk",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Hetko.lk%20%28Pvt%29%20Ltd/Hetko.lk%28Pvt%29Ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1790",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-891",
+   "bank": "HNB",
+   "merchant": "Vision Electronics Lanka",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Vision Electronics Lanka",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/vision-electronics.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=891",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-893",
+   "bank": "HNB",
+   "merchant": "Xtreme Car Audio",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Xtreme Car Audio",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/xtreme-car-audio.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=893",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-222",
+   "bank": "HNB",
+   "merchant": "Lucky Optical",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Lucky Optical",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/lucky-optical-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=222",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-956",
+   "bank": "HNB",
+   "merchant": "Touch Solution systems (PVT) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Touch Solution systems",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/touch-solution-systems.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=956",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-755",
+   "bank": "HNB",
+   "merchant": "Samson Rajarata Tiles (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Samson Rajarata Tiles",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/samson-rajarata-tiles-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=755",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-751",
+   "bank": "HNB",
+   "merchant": "Comfort World International",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Comfort World International",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/comfort-world.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=751",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-2930",
+   "bank": "HNB",
+   "merchant": "Good Life Super Center",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Good Life Super Center",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Good%20Life%20Super%20Center/GoodLifeSuperCenter.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=2930",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-750",
+   "bank": "HNB",
+   "merchant": "Centrepoint Homes (PVT) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Centrepoint Homes",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/centrepoint-homes.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=750",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-659",
+   "bank": "HNB",
+   "merchant": "Sleep Makers",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at sleep makers",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sleep-makers-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=659",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3783",
+   "bank": "HNB",
+   "merchant": "I CONNECT ASIA",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at I CONNECT ASIA",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/I%20CONNECT%20ASIA/ICONNECTASIA.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3783",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-330",
+   "bank": "HNB",
+   "merchant": "Neth Mobile",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Neth Mobile",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/neth-mobile.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=330",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-4918",
@@ -4769,6 +5392,88 @@
    "first_seen": "2026-12-31"
   },
   {
+   "id": "hnb-3911",
+   "bank": "HNB",
+   "merchant": "Wasi.lk",
+   "discount": "10% off",
+   "description": "10% off + up to 06 months 0% installments at Wasi.lk",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2027-04-30",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/wasi-lk-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3911",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3912",
+   "bank": "HNB",
+   "merchant": "Wasi.lk",
+   "discount": "10% off",
+   "description": "10% off at Wasi.lk",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until 2027-04-30",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/wasi-lk-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3912",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4972",
+   "bank": "HNB",
+   "merchant": "Tudo.LK",
+   "discount": "10% off",
+   "description": "10% off at Tudo.lk (Cyber Monday Promotion)",
+   "category": "Online",
+   "city": "",
+   "period": "Valid On (Mondays) 2027-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/tudo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4972",
+   "updated_at": "",
+   "end_date": "2027-12-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4973",
+   "bank": "HNB",
+   "merchant": "Tudo.LK",
+   "discount": "10% off",
+   "description": "10% off at Tudo.lk (Salary Week Promotion)",
+   "category": "Online",
+   "city": "",
+   "period": "Valid Until (23rd to 30th of every month) 2027-12-31",
+   "card_types": [
+    "credit",
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/tudo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4973",
+   "updated_at": "",
+   "end_date": "2027-12-31",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "hnb-4218",
    "bank": "HNB",
    "merchant": "Access Motors (Pvt) Ltd – Jaguar Land Rover",
@@ -4787,6 +5492,1066 @@
    "updated_at": "",
    "end_date": "2027-03-31",
    "first_seen": ""
+  },
+  {
+   "id": "hnb-4967",
+   "bank": "HNB",
+   "merchant": "U & H Wheel Service (Pvt) Ltd",
+   "discount": "Up to 50% off",
+   "description": "Up to 50% off on selected items and services + Up to 06 months 0% installments at U & H Wheel Service",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-04-30",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/u-h-wheel.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4967",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4968",
+   "bank": "HNB",
+   "merchant": "U & H Wheel Service (Pvt) Ltd",
+   "discount": "Up to 50% off",
+   "description": "Up to 50% off on selected items and services at U & H Wheel Service",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-04-30",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/u-h-wheel.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4968",
+   "updated_at": "",
+   "end_date": "2027-04-30",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-447",
+   "bank": "HNB",
+   "merchant": "Iranga Tyre Center (PVT) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Iranga Tyre Center",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/iranga-tyres.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=447",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-811",
+   "bank": "HNB",
+   "merchant": "United Motors Lanka PLC",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at United Motors",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/United%20Motors%20Lanka%20PLC/UnitedMotorsLankaPLC.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=811",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-96",
+   "bank": "HNB",
+   "merchant": "Bodyshop by Access Motors",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installment plan at Bodyshop by Access Motors",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/bodyshop-by-access.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=96",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-64",
+   "bank": "HNB",
+   "merchant": "Auto Bavaria",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Auto Bavaria",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/auto-bavaria-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=64",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-107",
+   "bank": "HNB",
+   "merchant": "Indra Service Park",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Indra Service Park",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/indra-service-park.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=107",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-133",
+   "bank": "HNB",
+   "merchant": "RIOTOP",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT RIOTOP",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/riyotop-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=133",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-202",
+   "bank": "HNB",
+   "merchant": "Sazuki Auto Engineering (Pvt) Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Sazuki Auto Engineering (Pvt) Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sazuki-auto-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=202",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-247",
+   "bank": "HNB",
+   "merchant": "Indra Traders",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Indra Traders",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/indra-traders.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=247",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-243",
+   "bank": "HNB",
+   "merchant": "Accmart Motors (Pvt) Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Accmart Motors (Pvt) Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/accmart-tyres-logo-new.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=243",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-249",
+   "bank": "HNB",
+   "merchant": "Drive & Shine",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Drive & Shine",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/drive-and-shine.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=249",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-244",
+   "bank": "HNB",
+   "merchant": "Stevans International (Pvt)Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Stevans International (Pvt)Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/stevans.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=244",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-206",
+   "bank": "HNB",
+   "merchant": "Tergo Auto Care",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Tergo Auto Care",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/tergo-auto-care-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=206",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-229",
+   "bank": "HNB",
+   "merchant": "Olympic Tyre House",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Olympic Tyre House",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/olympic-tyre-house.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=229",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-198",
+   "bank": "HNB",
+   "merchant": "Dream Bikes",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Dream Bikes",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/dream-bikes-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=198",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-220",
+   "bank": "HNB",
+   "merchant": "The Tyre Stop - Stevans International",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT The Tyre Stop - Stevans International",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/the-tyre-shop-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=220",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-227",
+   "bank": "HNB",
+   "merchant": "The Blue Tyre Hub",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at The Blue Tyre Hub",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/the-blue-tyre-hub-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=227",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-238",
+   "bank": "HNB",
+   "merchant": "Auto Miraj",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Auto Miraj",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/auto-miraj-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=238",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-241",
+   "bank": "HNB",
+   "merchant": "Ideal First Choice (Pvt) Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Ideal First Choice (Pvt) Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ideal-motors-first-choice.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=241",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-246",
+   "bank": "HNB",
+   "merchant": "Merc-Stop",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Merc-Stop",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/merc-stop.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=246",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-336",
+   "bank": "HNB",
+   "merchant": "Stafford Motor Company",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installment plans at Stafford Motor Company",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/stafford-motor-co-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=336",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-309",
+   "bank": "HNB",
+   "merchant": "Mount Wheel Tyre Center",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Mount Wheel Tyre Center",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mount-wheel-tyre-center.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=309",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-252",
+   "bank": "HNB",
+   "merchant": "Eurocars (Pvt) Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Eurocars (Pvt) Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/porsche-eurocars-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=252",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-255",
+   "bank": "HNB",
+   "merchant": "Ideal Motors (Pvt) Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Ideal Motors (Pvt) Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ideal-motors.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=255",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-442",
+   "bank": "HNB",
+   "merchant": "Erosha Traders (PVT ) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Erosha Traders",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/erosha-traders-ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=442",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-258",
+   "bank": "HNB",
+   "merchant": "Smart Drive",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Smart Drive",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/smart-drive-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=258",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-250",
+   "bank": "HNB",
+   "merchant": "Auto Glance",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Auto Glance",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/auto-glance.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=250",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-253",
+   "bank": "HNB",
+   "merchant": "Micro Cars",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Micro Cars",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/micro-cars.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=253",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-256",
+   "bank": "HNB",
+   "merchant": "Muthugala Auto Service",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Muthugala Auto Service",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/muthugala-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=256",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-257",
+   "bank": "HNB",
+   "merchant": "Prince Tyre Service",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT Prince Tyre Service",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/prince-tyre-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=257",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-314",
+   "bank": "HNB",
+   "merchant": "Open Road Equipe (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Open Road Equipe Colombo 05",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/open-road-equipe.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=314",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-404",
+   "bank": "HNB",
+   "merchant": "AutoStop",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at AutoStop",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/autostop.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=404",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-408",
+   "bank": "HNB",
+   "merchant": "The Autodrome",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at The Autodrome",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/autodrome-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=408",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-417",
+   "bank": "HNB",
+   "merchant": "Driveline",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Driveline",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/driveline-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=417",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-419",
+   "bank": "HNB",
+   "merchant": "U & H Wheel Service (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at U & H Wheel Service",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/u-h-wheel.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=419",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-532",
+   "bank": "HNB",
+   "merchant": "Bara Stereos (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installment at bara stereos",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/bara-stereos-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=532",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-551",
+   "bank": "HNB",
+   "merchant": "Mag City (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Mag City",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mag-city.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=551",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-584",
+   "bank": "HNB",
+   "merchant": "Chamila Tyre Works & Wheel Alignment Services",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Chamila Tyre Works & Wheel Alignment Services",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/chamila-tyre.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=584",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-579",
+   "bank": "HNB",
+   "merchant": "Kusum Tyre Traders",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Kusum Tyre Traders",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/kusum-tyres.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=579",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-1630",
+   "bank": "HNB",
+   "merchant": "Paramount Traders",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Paramount Traders",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Paramount%20Traders%20/ParamountTraders.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1630",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-633",
+   "bank": "HNB",
+   "merchant": "Sri Lanka State Trading (General) Corporation - STC",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at STC",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sri-lanka-state-trading-corporation.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=633",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-839",
+   "bank": "HNB",
+   "merchant": "David Pieris Motor Company (Pvt) Ltd - Parts and Accessories Division",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT DAVID PIERIS MOTOR COMPANY (PVT) LTD",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/david-pieris-motor-company.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=839",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-636",
+   "bank": "HNB",
+   "merchant": "Makumburua Auto Hub",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Makumburua Auto Hub",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/makumbura-auto-hub-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=636",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4910",
+   "bank": "HNB",
+   "merchant": "Golden Wing Lanka International (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at (TYRE) Golden Wing Lanka International",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/golden-wing-lanka-international-pvt-ltd-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4910",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-673",
+   "bank": "HNB",
+   "merchant": "Kadawatha Tyre Centre",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Kadawatha Tyre Centre",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/kadawatha-tyre-center.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=673",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-840",
+   "bank": "HNB",
+   "merchant": "TVS Lanka (Pvt) Ltd",
+   "discount": "0%",
+   "description": "UP TO 06 MONTHS 0% INSTALLMENTS AT TVS Lanka (Pvt) Ltd",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/tvs-new-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=840",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-841",
+   "bank": "HNB",
+   "merchant": "LAUGFS Lubricants",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installment at LAUGFS Lubricants",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/laugfs-lubricants.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=841",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-1773",
+   "bank": "HNB",
+   "merchant": "Nalaka Tyre Agencies (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Nalaka Tyre Agencies",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Nalaka%20Tyre%20Agencies%20%28Pvt%29%20Ltd%20/NalakaTyreAgencies%28Pvt%29Ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1773",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3712",
+   "bank": "HNB",
+   "merchant": "Access Motors (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 06 months 0% installments at Access Motors",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Access%20Motors%20%28Pvt%29%20Ltd/AccessMotors%28Pvt%29Ltd.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3712",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-126",
+   "bank": "HNB",
+   "merchant": "Dimo",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Dimo",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/dimo-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=126",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-1268",
+   "bank": "HNB",
+   "merchant": "Global Star Mark (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Global Star Mark",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Global%20Star%20Mark%20%28Pvt%29%20Ltd%20%20/GlobalStarMark%28Pvt%29Ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1268",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-761",
+   "bank": "HNB",
+   "merchant": "Toyota",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Toyota Lanka",
+   "category": "Auto",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/toyotalanka-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=761",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-4081",
@@ -5032,26 +6797,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-917",
-   "bank": "HNB",
-   "merchant": "Hameedia",
-   "discount": "0%",
-   "description": "Up to 06 months 0% installments plans for selected grooms wedding packages at Hameedia",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/hameedia-envoy-mansion-logo-new.png",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=917",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-1194",
    "bank": "HNB",
    "merchant": "Ceylon City Mart Fashion",
@@ -5147,26 +6892,6 @@
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/dentz-avenue.jpg",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=901",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-1636",
-   "bank": "HNB",
-   "merchant": "Namal Balachandra",
-   "discount": "0%",
-   "description": "Up to 06 months 0% installments at Namal Balachandra",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/Namal%20Balachandra%20/NamalBalachandra.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1636",
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": ""
@@ -5632,26 +7357,6 @@
    "first_seen": ""
   },
   {
-   "id": "hnb-1033",
-   "bank": "HNB",
-   "merchant": "DSI",
-   "discount": "0%",
-   "description": "03 months 0% installments at DSI - Premier, Dsifootcandy.lk, DSI - International Brands and DSI Showrooms",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/DSI/DSI.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=1033",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
    "id": "hnb-3635",
    "bank": "HNB",
    "merchant": "Stars Sports",
@@ -5667,46 +7372,6 @@
    "terms": "",
    "image_url": "https://assets.hnb.lk/atdi/merchants/Stars%20Sports/StarsSports.png",
    "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3635",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-3938",
-   "bank": "HNB",
-   "merchant": "BOSS",
-   "discount": "0%",
-   "description": "03 months 0% instalments at BOSS - OGF",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/BOSS/BOSS.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3938",
-   "updated_at": "",
-   "end_date": "2027-02-28",
-   "first_seen": ""
-  },
-  {
-   "id": "hnb-3920",
-   "bank": "HNB",
-   "merchant": "CIB Shopping Centres | Wijaya Saree Mandiraya | CIB Curtains | AriElle | House of Tailors",
-   "discount": "0%",
-   "description": "03 months 0% installment at CIB Shopping Centres | Wijaya Saree Mandiraya | CIB Curtains | AriElle | House of Tailors",
-   "category": "Instalment Plans",
-   "city": "",
-   "period": "Valid Until 2027-02-28",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://assets.hnb.lk/atdi/merchants/CIB%20Shopping%20Centres%20%7C%20Wijaya%20Saree%20Mandiraya%20%7C%20CIB%20Curtains%20%7C%20AriElle%20%7C%20House%20of%20Tailors/CIBShoppingCentres%7CWijayaSareeMandiraya%7CCIBCurtains%7CAriElle%7CHouseofTailors.jpg",
-   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3920",
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": ""
@@ -5772,6 +7437,26 @@
    "updated_at": "",
    "end_date": "2027-01-03",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "hnb-4974",
+   "bank": "HNB",
+   "merchant": "Pearl Bay - SplashBay",
+   "discount": "25% off",
+   "description": "25% off on entrance packages at Pearl Bay",
+   "category": "Other",
+   "city": "",
+   "period": "Valid Until 2027-03-31",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/splashbay.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4974",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-4399",
@@ -5933,6 +7618,86 @@
    "updated_at": "",
    "end_date": "2027-01-11",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "hnb-4964",
+   "bank": "HNB",
+   "merchant": "Urban Kids Studio",
+   "discount": "15% off",
+   "description": "15% off at Urban Kids Studio",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Urban%20Kids%20Studio/UrbanKidsStudio.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4964",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4965",
+   "bank": "HNB",
+   "merchant": "Urban Kids Studio",
+   "discount": "10% off",
+   "description": "10% off at Urban Kids Studio",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Urban%20Kids%20Studio/UrbanKidsStudio.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4965",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4969",
+   "bank": "HNB",
+   "merchant": "Sultan by Be Desi",
+   "discount": "15% off",
+   "description": "15% off at Sultan",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sultan-by-be-desi.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4969",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4970",
+   "bank": "HNB",
+   "merchant": "Sultan by Be Desi",
+   "discount": "10% off",
+   "description": "10% off at Sultan",
+   "category": "Fashion",
+   "city": "",
+   "period": "Valid On 2027-01-09 & 2027-01-11",
+   "card_types": [
+    "debit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sultan-by-be-desi.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4970",
+   "updated_at": "",
+   "end_date": "2027-01-11",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-3640",
@@ -6333,6 +8098,1966 @@
    "updated_at": "",
    "end_date": "2027-02-28",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "hnb-3427",
+   "bank": "HNB",
+   "merchant": "Diamond Dreams (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Diamond Dreams (Pvt) Ltd",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/diamond-dreams.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3427",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3424",
+   "bank": "HNB",
+   "merchant": "Shri Nadika Gem & Jewellery",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Shri Nadika Gem & Jewellery",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/shri-nadika-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3424",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3426",
+   "bank": "HNB",
+   "merchant": "New Saravanas Jewellers (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at New Saravanas Jewellers (Pvt) Ltd",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/new-saravanas-logo.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3426",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3437",
+   "bank": "HNB",
+   "merchant": "The Gold Avenue Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at The Gold Avenue Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/the-gold-avenue.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3437",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3463",
+   "bank": "HNB",
+   "merchant": "Flawless Diamond Jewellery",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Flawless Diamond Jewellery",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Flawless%20Diamond%20Jewellery/FlawlessDiamondJewellery.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3463",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3434",
+   "bank": "HNB",
+   "merchant": "Beverly Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Beverly Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/beverly-jewellers-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3434",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3422",
+   "bank": "HNB",
+   "merchant": "Ashadi Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Ashadi Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ashadi-jewellers-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3422",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3470",
+   "bank": "HNB",
+   "merchant": "Arthur De Silva Jewellery",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Arthur De Silva Jewellery",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/arthur-de-silva-logo-new.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3470",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3530",
+   "bank": "HNB",
+   "merchant": "Swarnamahal Jewellers New",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Swarnamahal Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Swarnamahal%20Jewellers%20New/SwarnamahalJewellersNew.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3530",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3438",
+   "bank": "HNB",
+   "merchant": "New Jayalalitha Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at New Jayalalitha Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/new-jayalalitha-jewlery.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3438",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3455",
+   "bank": "HNB",
+   "merchant": "Abdeen Jewellers (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Abdeen Jewellers (Pvt) Ltd",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/abdeen-jewellers.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3455",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3454",
+   "bank": "HNB",
+   "merchant": "Mallika Hemachandra Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Mallika Hemachandra Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mallika-hemachandra-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3454",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3525",
+   "bank": "HNB",
+   "merchant": "Vogue Jewellers (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Vogue Jewellers (Pvt) Ltd",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/vogue-jewellers-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3525",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3423",
+   "bank": "HNB",
+   "merchant": "Ambals Jewel House",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Ambals Jewel House",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ambals-jewellers%20logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3423",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3461",
+   "bank": "HNB",
+   "merchant": "Gitano Collection",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Gitano Collection",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/gitano-collection.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3461",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3460",
+   "bank": "HNB",
+   "merchant": "Raja Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Raja Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/raja-jewellers-eliyapura-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3460",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3436",
+   "bank": "HNB",
+   "merchant": "Bullion Exchange Jeweller",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Bullion Exchange Jeweller",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/bullion-exchange-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3436",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3541",
+   "bank": "HNB",
+   "merchant": "Aminra Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Aminra Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/aminra-jewellers.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3541",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3481",
+   "bank": "HNB",
+   "merchant": "Amila Gold House",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Amila Gold House",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/amila-gold-house-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3481",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3435",
+   "bank": "HNB",
+   "merchant": "Colombo Jewellery Stores",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Colombo Jewellery Stores",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/colombo-jewellery-stores-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3435",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3453",
+   "bank": "HNB",
+   "merchant": "New Nadiyaa Jewellery Mart",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at New Nadiyaa Jewellery Mart",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/new-nadiyaa-jewellery-mart-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3453",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3456",
+   "bank": "HNB",
+   "merchant": "Stone N String",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Stone N String",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/stone-and-string-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3456",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3457",
+   "bank": "HNB",
+   "merchant": "Serendip Gems International (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Serendip Gems International (Pvt) Ltd",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/serendip-gems-international-limited.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3457",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3462",
+   "bank": "HNB",
+   "merchant": "Ganesha Jewellery Mart",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Ganesha Jewellery Mart",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ganesha-jewellery-mart.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3462",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3466",
+   "bank": "HNB",
+   "merchant": "Premadasa & Co. (Jewellers) NEW",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Premadasa & Co. (Jewellers)",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Premadasa%20%26%20Co.%20%28Jewellers%29%20NEW/Premadasa%26Co.%28Jewellers%29NEW.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3466",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3477",
+   "bank": "HNB",
+   "merchant": "Arujuna Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Arujuna Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/arujuna-jewellers-new.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3477",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3538",
+   "bank": "HNB",
+   "merchant": "Zam Gems",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Zam Gems",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Zam%20Gems/ZamGems.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3538",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3458",
+   "bank": "HNB",
+   "merchant": "Jewel Exchange",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Jewel Exchange",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/jewel-exchange.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3458",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3459",
+   "bank": "HNB",
+   "merchant": "Miniature Works Of Art - MWOA",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Miniature Works Of Art - MWOA",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mwoa-new-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3459",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3452",
+   "bank": "HNB",
+   "merchant": "Kahandawela Gems",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Kahandawela Gems",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/kahandawela-gems-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3452",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3433",
+   "bank": "HNB",
+   "merchant": "Pure Gold by Tiesh",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Pure Gold by Tiesh",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/pure-gold-by-tiesh-jewellery-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3433",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3425",
+   "bank": "HNB",
+   "merchant": "Lalitha Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Lalitha Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/lalitha-jewellers-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3425",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3451",
+   "bank": "HNB",
+   "merchant": "Punchihewa Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Punchihewa Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/punchihewa-jewellers.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3451",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3464",
+   "bank": "HNB",
+   "merchant": "Fior Drissage Jewellers Limited",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Fior Drissage Jewellers Limited",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/fior-drissage-logo-new-2024.jpg.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3464",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4442",
+   "bank": "HNB",
+   "merchant": "The Luxury Watch & Jewellery (Pvt) Ltd - SWC -Swiss Watch Company",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at SWC -Swiss Watch Company",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/The%20Luxury%20Watch%20%26%20Jewellery%20%28Pvt%29%20Ltd%20-%20SWC%20-Swiss%20Watch%20Company/TheLuxuryWatch%26Jewellery%28Pvt%29Ltd-SWC-SwissWatchCompany.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4442",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3480",
+   "bank": "HNB",
+   "merchant": "AVA Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at AVA Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ava-jewellers.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3480",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3943",
+   "bank": "HNB",
+   "merchant": "Avroma Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Avroma Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Avroma%20Jewellers/AvromaJewellers.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3943",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3942",
+   "bank": "HNB",
+   "merchant": "ARIYAWANSA JEWELLERS",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Ariyawansa Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ARIYAWANSA%20JEWELLERS/ARIYAWANSAJEWELLERS.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3942",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3473",
+   "bank": "HNB",
+   "merchant": "Devi Jewellers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Devi Jewellers",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/devi-jewellers.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3473",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3465",
+   "bank": "HNB",
+   "merchant": "Pl.Mtt. Muthukaruppan Chetti",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Pl.Mtt. Muthukaruppan Chetti",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/pl-mtt-muthukaruppan-chettiar-jewellers.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3465",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3518",
+   "bank": "HNB",
+   "merchant": "Alankara Jewellery (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Alankara Jewellery (Pvt) Ltd",
+   "category": "Jewellery",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/alankara-jewellery-pvt-ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3518",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3447",
+   "bank": "HNB",
+   "merchant": "Zante Consultancy",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Zante Consultancy",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/success-zante-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3447",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3445",
+   "bank": "HNB",
+   "merchant": "British Council",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at British Council",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/british-council.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3445",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3446",
+   "bank": "HNB",
+   "merchant": "CIMA",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at CIMA",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cima-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3446",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3468",
+   "bank": "HNB",
+   "merchant": "Royal college",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Royal College",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/royal-college-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3468",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3449",
+   "bank": "HNB",
+   "merchant": "Metropolitan College (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Metropolitan College (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/metropolitan-college.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3449",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3448",
+   "bank": "HNB",
+   "merchant": "Alethea International School",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Alethea International School",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/alethea-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3448",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3450",
+   "bank": "HNB",
+   "merchant": "Talkative Parents Education Technology Platform - Yara Technologies (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Talkative Parents Education Technology Platform",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/talkative-parents.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3450",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3467",
+   "bank": "HNB",
+   "merchant": "Amrak Institute of Medical Science (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Amrak Institute of Medical Science (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/amrak.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3467",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3469",
+   "bank": "HNB",
+   "merchant": "ACCA",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at ACCA",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/acca-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3469",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3471",
+   "bank": "HNB",
+   "merchant": "A.P.I.I.T",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at A.P.I.I.T",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/apiit-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3471",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3489",
+   "bank": "HNB",
+   "merchant": "Aspire College Of Higher Education",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Aspire College Of Higher Education",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/aspire.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3489",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3488",
+   "bank": "HNB",
+   "merchant": "IMC Education (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at IMC Education (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/imc.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3488",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3482",
+   "bank": "HNB",
+   "merchant": "Nawaloka College of Higher Studies - NCHS",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Nawaloka College of Higher Studies - NCHS",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/nawalola-college.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3482",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3472",
+   "bank": "HNB",
+   "merchant": "Mercury Institute of Management",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Mercury Institute of Management",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mercury-graduate-campus.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3472",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3490",
+   "bank": "HNB",
+   "merchant": "NIBM",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at NIBM",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/nibm-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3490",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3485",
+   "bank": "HNB",
+   "merchant": "Management and Science University",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Management and Science University",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/msu.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3485",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3487",
+   "bank": "HNB",
+   "merchant": "American International Campus",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at American International Campus",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/american-international-campus.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3487",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3484",
+   "bank": "HNB",
+   "merchant": "Horizon Campus",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Horizon Campus",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/horizon-campus.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3484",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3474",
+   "bank": "HNB",
+   "merchant": "BCI Campus",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at BCI Campus",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/bci-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3474",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3475",
+   "bank": "HNB",
+   "merchant": "ESOFT Metro Campus",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at ESOFT Metro Campus",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/esoft-metro-campus-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3475",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3476",
+   "bank": "HNB",
+   "merchant": "AAT",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at AAT",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/AAT/AAT.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3476",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3478",
+   "bank": "HNB",
+   "merchant": "CINEC Campus",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at CINEC Campus",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cinec-campus-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3478",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3479",
+   "bank": "HNB",
+   "merchant": "CIPM",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at CIPM",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cipm.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3479",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3483",
+   "bank": "HNB",
+   "merchant": "Royal Institute",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Royal Institute",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/royal-institute.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3483",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3486",
+   "bank": "HNB",
+   "merchant": "CFA Society Sri Lanka",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at CFA Society Sri Lanka",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cfa-sri-lanka.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3486",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3492",
+   "bank": "HNB",
+   "merchant": "Modern Learning Studio",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Modern Learning Studio",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/modern-learning-school-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3492",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3504",
+   "bank": "HNB",
+   "merchant": "APEX Institute of Management Services",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at APEX Institute of Management Services",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/aims-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3504",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3505",
+   "bank": "HNB",
+   "merchant": "CLTC Higher Education",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at CLTC Higher Education",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cltc-higher-education-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3505",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3493",
+   "bank": "HNB",
+   "merchant": "SLIM",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at SLIM",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/slim-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3493",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3500",
+   "bank": "HNB",
+   "merchant": "OKI International (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at OKI International (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/oki-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3500",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3494",
+   "bank": "HNB",
+   "merchant": "UCL - University College Lanka",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at UCL - University College Lanka",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ucl.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3494",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3491",
+   "bank": "HNB",
+   "merchant": "ICBT Campus",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at ICBT Campus",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/icbt-campus-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3491",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3495",
+   "bank": "HNB",
+   "merchant": "AOD - Academy of Design",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at AOD - Academy of Design",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/aod.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3495",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3496",
+   "bank": "HNB",
+   "merchant": "ACHE - American College of higher Education",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at ACHE - American College of higher Education",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/american-college.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3496",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3497",
+   "bank": "HNB",
+   "merchant": "Achievers",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Achievers",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/achievers-business-school.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3497",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3498",
+   "bank": "HNB",
+   "merchant": "Imperial college of business studies",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Imperial college of business studies",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/imperial-collage-of-business-studies.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3498",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3499",
+   "bank": "HNB",
+   "merchant": "IJSE Institute - Institute of Software Engineering (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at IJSE Institute - Institute of Software Engineering (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/ijse-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3499",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3501",
+   "bank": "HNB",
+   "merchant": "NSBM - National school of Business Management",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at NSBM - National school of Business Management",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/nsbm-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3501",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3502",
+   "bank": "HNB",
+   "merchant": "Rathnaloka College Mathugama",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Rathnaloka College Mathugama",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/rathnaloka-college-mathugama-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3502",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3503",
+   "bank": "HNB",
+   "merchant": "Hunter Holdings (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Hunter Holdings (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/edu-hunter.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3503",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3508",
+   "bank": "HNB",
+   "merchant": "BMS - Business Management School",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at BMS - Business Management School",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/bms-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3508",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3506",
+   "bank": "HNB",
+   "merchant": "PTE Labs",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at PTE Labs",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/pte-labs-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3506",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3507",
+   "bank": "HNB",
+   "merchant": "Miracle Hands - Preschool (Centre for Early Childhood Education)",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Miracle Hands - Preschool (Centre for Early Childhood Education)",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/mh-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3507",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3516",
+   "bank": "HNB",
+   "merchant": "Ceylon Bar Academy",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Ceylon Bar Academy",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Ceylon%20Bar%20Academy/CeylonBarAcademy.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3516",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3902",
+   "bank": "HNB",
+   "merchant": "KOPS Pre School",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at KOPS Pre School",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/KOPS%20Pre%20School/KOPSPreSchool.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3902",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3509",
+   "bank": "HNB",
+   "merchant": "AAOPS - Advance Academy of Professional Studies (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at AAOPS - Advance Academy of Professional Studies (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/aaops.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3509",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3514",
+   "bank": "HNB",
+   "merchant": "CPA Australia",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at CPA Australia",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/CPA%20Australia/CPAAustralia.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3514",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3901",
+   "bank": "HNB",
+   "merchant": "Gateway College",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Gateway College",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Gateway%20College/GatewayCollege.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3901",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-4423",
+   "bank": "HNB",
+   "merchant": "International Academy of Beauticians (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at International Academy of Beauticians",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/International%20Academy%20of%20Beauticians%20%28Pvt%29%20Ltd%20/InternationalAcademyofBeauticians%28Pvt%29Ltd.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=4423",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3903",
+   "bank": "HNB",
+   "merchant": "SCS Learning Center",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at SCS Learning Center",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/SCS%20Learning%20Center/SCSLearningCenter.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3903",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3510",
+   "bank": "HNB",
+   "merchant": "Wisdom Business Academy (Pvt ) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Wisdom Business Academy (Pvt ) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/wisdom-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3510",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3511",
+   "bank": "HNB",
+   "merchant": "College of General Practitioners of Sri Lanka",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at College of General Practitioners of Sri Lanka",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/cgpsl-logo.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3511",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3512",
+   "bank": "HNB",
+   "merchant": "Eduscope (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Eduscope (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/eduscpoe.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3512",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3513",
+   "bank": "HNB",
+   "merchant": "SLTC",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at SLTC",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/sltc.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3513",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3515",
+   "bank": "HNB",
+   "merchant": "Colombo International Campus (Pvt) Ltd",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Colombo International Campus (Pvt) Ltd",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Colombo%20International%20Campus%20%28Pvt%29%20Ltd/ColomboInternationalCampus%28Pvt%29Ltd.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3515",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3517",
+   "bank": "HNB",
+   "merchant": "S. Thomas' College",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at S. Thomas' College",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/st-thomes-college.jpg",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3517",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "hnb-3900",
+   "bank": "HNB",
+   "merchant": "Springfield College",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installments at Springfield College",
+   "category": "Education",
+   "city": "",
+   "period": "Valid Until 2027-02-28",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://assets.hnb.lk/atdi/merchants/Springfield%20College/SpringfieldCollege.png",
+   "source_url": "https://www.hnb.lk/personal/promotions/card-promotion/card-offers?id=3900",
+   "updated_at": "",
+   "end_date": "2027-02-28",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "hnb-3585",
@@ -8775,26 +12500,6 @@
    "first_seen": ""
   },
   {
-   "id": "seylan-browns-hotels-resorts-1",
-   "bank": "Seylan Bank",
-   "merchant": "BROWNS HOTELS & RESORTS",
-   "discount": "15% off",
-   "description": "15% off on Bed & Breakfast, Half Board and Full Board Basis with your Seylan Credit Cards...",
-   "category": "Hotels",
-   "city": "",
-   "period": "2026-12-20 to 2027-01-01",
-   "card_types": [
-    "credit"
-   ],
-   "details": "",
-   "terms": "",
-   "image_url": "https://www.seylan.lk/uploads/BROWNS-HOTELS.jpg",
-   "source_url": "https://www.seylan.lk/browns-hotels-resorts-1",
-   "updated_at": "",
-   "end_date": "2027-01-01",
-   "first_seen": ""
-  },
-  {
    "id": "seylan-amaya-resorts-spas_",
    "bank": "Seylan Bank",
    "merchant": "AMAYA RESORTS & SPAS",
@@ -9641,6 +13346,26 @@
    "first_seen": "2026-12-03"
   },
   {
+   "id": "ndb-10654",
+   "bank": "NDB",
+   "merchant": "InsureMe",
+   "discount": "0%",
+   "description": "Up to 12 months 0% installment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/9814039a-8b61-493a-ac82-90661ea1f5ce-insureme.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/10654",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "ndb-10637",
    "bank": "NDB",
    "merchant": "Oak Ray Sky Terrace",
@@ -9717,6 +13442,26 @@
    "updated_at": "",
    "end_date": "2027-06-30",
    "first_seen": ""
+  },
+  {
+   "id": "ndb-247",
+   "bank": "NDB",
+   "merchant": "findmyfare.com",
+   "discount": "Up to 20% Savings",
+   "description": "Up to 20% Savings (on Base Fare) to Any Destination on Selected Airlines with Up to 36 Months 0% installment plans",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Booking Validity: 01st - 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/e6b939e8-b876-41b9-9b40-92da41e3f053_travel.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/247",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "ndb-10643",
@@ -10085,6 +13830,26 @@
    "updated_at": "",
    "end_date": "2027-04-30",
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "ndb-358",
+   "bank": "NDB",
+   "merchant": "iCanFly",
+   "discount": "0%",
+   "description": "Upto 36 months 0% Instalment plans (Call & Convert)",
+   "category": "Instalment Plans",
+   "city": "",
+   "period": "Until 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://ndbbankweb.ndbbank.com/cardoffer/images/db7bc47e-56dd-41a1-9efc-b9be107e0650_travel.jpg",
+   "source_url": "https://www.ndbbank.com/cards/card-offers/offer-details/358",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "ndb-70",
@@ -11488,6 +15253,166 @@
    "updated_at": "",
    "end_date": "2027-06-30",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "dfcc-anantaya-resorts-and-spa-chillaw",
+   "bank": "DFCC",
+   "merchant": "Anantaya Resorts & Spa, Chilaw on double & triple room bookings on half board & full board basis stays",
+   "discount": "Up to 40%",
+   "description": "Up to 40% Savings at Anantaya Resorts & Spa, Chilaw on double & triple room bookings on half board & full board basis stays. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st to 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/7a8afc7c-4125-4925-a8e8-9173fdf1c1e5/Anantaya-Chillaw-logo_760-X-6001.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/anantaya-resorts-and-spa-chillaw",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-anantaya-resorts-and-spa-pasikudah",
+   "bank": "DFCC",
+   "merchant": "Anantaya Resorts & Spa, Pasikudah on double & triple room bookings on half board & full board basis stays",
+   "discount": "Up to 40%",
+   "description": "Up to 40% Savings at Anantaya Resorts & Spa, Pasikudah on double & triple room bookings on half board & full board basis stays. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st to 31st January 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/c39085c8-ead6-42a5-a9f6-3090aa202660/AnantayaPasikudah.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/anantaya-resorts-and-spa-pasikudah",
+   "updated_at": "",
+   "end_date": "2027-01-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-tropical-life-resort-and-spa-dambulla",
+   "bank": "DFCC",
+   "merchant": "on double & triple rooms bookings on half board & full board basis stays at Tropical Life Dambulla",
+   "discount": "35%",
+   "description": "35% Savings at on double & triple rooms bookings on half board & full board basis stays at Tropical Life Dambulla. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st January to 31st May 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/bc2e88fb-788e-407c-a257-b93cefafa7ac/Tropical-Life.jpg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/tropical-life-resort-and-spa-dambulla",
+   "updated_at": "",
+   "end_date": "2027-05-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-araliya-green-city-nuwara-eliya",
+   "bank": "DFCC",
+   "merchant": "Araliya Green City",
+   "discount": "30%",
+   "description": "30% Savings on double & triple room bookings on half board & full board basis stays at Araliya Green City. Offer valid on DFCC Credit Cards & Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st January to 31st March 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/043c0ca3-8a71-49de-8366-e798379e9b52/AraliyaGreenCityLogo1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/araliya-green-city-nuwara-eliya",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-araliya-green-hills-nuwara-eliya",
+   "bank": "DFCC",
+   "merchant": "Araliya Green Hills",
+   "discount": "30%",
+   "description": "30% Savings on double & triple room bookings on half board & full board basis stays at Araliya Green Hills. Offer valid on DFCC Credit Cards & Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st January to 31st March 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/b6350419-75e1-4924-94aa-afc4d5324506/AraliyaGreenHillsLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/araliya-green-hills-nuwara-eliya",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-araliya-red-nuwara-eliya",
+   "bank": "DFCC",
+   "merchant": "Araliya Red",
+   "discount": "30%",
+   "description": "30% Savings on double & triple room bookings on half board & full board basis stays at Araliya Red. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st January to 31st March 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/03831dbc-dd6e-46da-8583-ca47393ea847/AraliyaRedLogo.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/araliya-red-nuwara-eliya",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-sudu-araliya-polonnaruwa",
+   "bank": "DFCC",
+   "merchant": "Sudu Araliya Polonnaruwa",
+   "discount": "35%",
+   "description": "35% Savings on double & triple room bookings on half board & full board basis stays at Sudu Araliya Polonnaruwa. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st January to 31st March 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/1904dc09-a621-4a0d-8831-f558a2592fdf/HotelSuduAraliyaLogo1.png",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sudu-araliya-polonnaruwa",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "dfcc-sigiriya-king-s-resort-by-araliya",
+   "bank": "DFCC",
+   "merchant": "Sigiriya King's resort By Araliya",
+   "discount": "35%",
+   "description": "35% Savings on double & triple room bookings on half board & full board basis stays at Sigiriya King's resort By Araliya. Offer valid on DFCC Credit Cards and Standard Chartered Credit Cards now serviced by DFCC Bank.",
+   "category": "Hotels",
+   "city": "",
+   "period": "01st January to 31st March 2027",
+   "card_types": [
+    "credit"
+   ],
+   "details": "",
+   "terms": "",
+   "image_url": "https://properties.dfcc.lk/dfccweb/uploads/38c66d90-fbe8-4bfd-95e6-c07fb456bd94/Sigiriya.jpg.jpeg",
+   "source_url": "https://www.dfcc.lk/cards/cards-promotions/sigiriya-king-s-resort-by-araliya",
+   "updated_at": "",
+   "end_date": "2027-03-31",
+   "first_seen": "2027-01-02"
   },
   {
    "id": "dfcc-lh-warnapola-brothers",
